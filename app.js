@@ -55,6 +55,8 @@
 
     studioSection: document.getElementById('studioSection'),
     studioGrid: document.getElementById('studioGrid'),
+    extrasSection: document.getElementById('extrasSection'),
+    extrasGrid: document.getElementById('extrasGrid'),
     singlesSection: document.getElementById('singlesSection'),
     singlesGrid: document.getElementById('singlesGrid'),
 
@@ -492,26 +494,40 @@
     }
 
     const studioMetas = state.albumsIndex.filter((a) => a.type === 'studio');
+    const extraMetas = state.albumsIndex.filter((a) => a.type === 'cw' || a.type === 'rarities');
     const singleMetas = state.albumsIndex.filter((a) => a.type === 'singles');
 
     const filteredStudio = isSearching
       ? studioMetas.filter((a) => a.title.toLowerCase().includes(query) || a.year.includes(query))
       : studioMetas;
+    const filteredExtras = isSearching
+      ? extraMetas.filter((a) => a.title.toLowerCase().includes(query) || a.year.includes(query) || a.type.includes(query))
+      : extraMetas;
     const filteredSingles = isSearching
       ? singleMetas.filter((a) => a.title.toLowerCase().includes(query) || a.year.includes(query))
       : singleMetas;
 
     el.studioSection.hidden =
+      state.filter === 'extras' ||
       state.filter === 'singles' ||
       state.filter === 'favorites' ||
       (isSearching && filteredStudio.length === 0);
+    el.extrasSection.hidden =
+      state.filter === 'studio' ||
+      state.filter === 'singles' ||
+      state.filter === 'favorites' ||
+      (isSearching && filteredExtras.length === 0);
     el.singlesSection.hidden =
       state.filter === 'studio' ||
+      state.filter === 'extras' ||
       state.filter === 'favorites' ||
       (isSearching && filteredSingles.length === 0);
 
     el.studioGrid.innerHTML = '';
     filteredStudio.forEach((meta) => el.studioGrid.appendChild(buildAlbumCard(meta)));
+
+    el.extrasGrid.innerHTML = '';
+    filteredExtras.forEach((meta) => el.extrasGrid.appendChild(buildAlbumCard(meta)));
 
     el.singlesGrid.innerHTML = '';
     filteredSingles.forEach((meta) => el.singlesGrid.appendChild(buildAlbumCard(meta)));
@@ -521,10 +537,18 @@
     const meta = getAlbumMeta(album.id);
     const readyCount = album.tracks.filter((t) => getEffectiveLyrics(album.id, t).length > 0).length;
 
+    const badgeLabels = {
+      studio: 'Studio Album',
+      singles: 'Non-Album Singles',
+      cw: 'B-Sides / c/w',
+      rarities: 'Rarities'
+    };
+    const badgeText = badgeLabels[album.type] || 'Collection';
+
     el.albumHero.innerHTML = `
       ${buildAlbumArtMarkup(meta, album.title, album.year)}
       <div class="album-hero-info">
-        <span class="album-hero-badge">${album.type === 'singles' ? 'Non-Album Singles' : 'Studio Album'}</span>
+        <span class="album-hero-badge">${escapeHtml(badgeText)}</span>
         <h1 class="album-hero-title">${escapeHtml(album.title)}</h1>
         <p class="album-hero-meta">${escapeHtml(album.year)} · ${album.tracks.length} lagu · ${readyCount} lirik tersedia offline</p>
       </div>

@@ -167,5 +167,31 @@
     ],
     "data_file": "./data/singles.json",
     "cover": "./assets/covers/singles.webp"
+  },
+  {
+    "id": "cw",
+    "title": "The Best of L'Arc-en-Ciel c/w",
+    "year": "2003",
+    "type": "cw",
+    "track_count": 10,
+    "accent": [
+      "#38bdf8",
+      "#4c1d95"
+    ],
+    "data_file": "./data/cw.json",
+    "cover": "./assets/covers/cw.webp"
+  },
+  {
+    "id": "rarities",
+    "title": "Rarities & Other Tracks",
+    "year": "1992–2010",
+    "type": "rarities",
+    "track_count": 5,
+    "accent": [
+      "#f59e0b",
+      "#312e81"
+    ],
+    "data_file": "./data/rarities.json",
+    "cover": "./assets/covers/rarities.webp"
   }
 ]

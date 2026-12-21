@@ -1,0 +1,624 @@
+{
+  "id": "rarities",
+  "title": "Rarities & Other Tracks",
+  "year": "1992–2010",
+  "type": "rarities",
+  "tracks": [
+    {
+      "track": 1,
+      "title_original": "Floods of tears",
+      "title_romaji": "",
+      "year": "1992",
+      "lyrics": [
+        {
+          "romaji": "gareki no atata tazumu mono ha",
+          "id": "Yang berdiri di reruntuhan"
+        },
+        {
+          "romaji": "daremo ga damatsu te sora wo miage teiru",
+          "id": "Semua orang diam dan menatap ke langit"
+        },
+        {
+          "romaji": "kanashii iro no kumo ga ame no otozure wo tsutae",
+          "id": "Awan berwarna sedih mengumumkan datangnya hujan"
+        },
+        {
+          "romaji": "yagate watashi ni furi sosogu",
+          "id": "Pada akhirnya itu akan dicurahkan padaku"
+        },
+        {
+          "romaji": "menomae dekuri kaesu uragiri no kotae",
+          "id": "Jawaban atas pengkhianatan terulang kembali di depan mataku"
+        },
+        {
+          "romaji": "fukaku shizumu joukei ni tachi tsukusu floods of tears",
+          "id": "floods of tears berdiri diam dalam pemandangan yang tenggelam"
+        },
+        {
+          "romaji": "shinji teiru kimochi ga ame ni nagasa resoude",
+          "id": "Aku merasa perasaan imanku akan tersapu oleh hujan"
+        },
+        {
+          "romaji": "omoide ni miwo korosu",
+          "id": "bunuh dirimu dengan kenangan"
+        },
+        {
+          "romaji": "kodomotachi ha kini mo tome zu ame wo shitagae te",
+          "id": "Anak-anak mengikuti hujan tanpa memperhatikannya."
+        },
+        {
+          "romaji": "osore zu ashita wo yumemi teiru",
+          "id": "Memimpikan hari esok tanpa rasa takut"
+        },
+        {
+          "romaji": "menomae dekuri kaesu uragiri no kotae",
+          "id": "Jawaban atas pengkhianatan terulang kembali di depan mataku"
+        },
+        {
+          "romaji": "fukaku shizumu joukei ni tachi tsukusu floods of tears",
+          "id": "floods of tears berdiri diam dalam pemandangan yang tenggelam"
+        },
+        {
+          "romaji": "nanimo mie nai omone ta shinjitsu mo",
+          "id": "Saya tidak dapat melihat apa pun, bahkan kebenaran yang berlapis-lapis"
+        },
+        {
+          "romaji": "nanimo mie nai anata iru nokasae",
+          "id": "Aku tidak bisa melihat apa pun, apakah kamu ada di sana?"
+        },
+        {
+          "romaji": "moumoku nasono omoi ha kuzure te",
+          "id": "Perasaan buta itu hancur"
+        },
+        {
+          "romaji": "munashiku unmei ni kizami tsukeru",
+          "id": "Ukir nasibmu dengan sia-sia"
+        },
+        {
+          "romaji": "menomae dekuri kaesu uragiri no kotae",
+          "id": "Jawaban atas pengkhianatan terulang kembali di depan mataku"
+        },
+        {
+          "romaji": "fukaku shizumu joukei ni tachi tsukusu",
+          "id": "Berdiri diam dalam adegan tenggelamnya yang dalam"
+        },
+        {
+          "romaji": "tachi tsukusu floods of tears",
+          "id": "Berdiri diam floods of tears"
+        },
+        {
+          "romaji": "nanimo mie nai omone ta shinjitsu mo",
+          "id": "Saya tidak dapat melihat apa pun, bahkan kebenaran yang berlapis-lapis"
+        },
+        {
+          "romaji": "nanimo mie nai anata iru nokasae",
+          "id": "Aku tidak bisa melihat apa pun, apakah kamu ada di sana?"
+        },
+        {
+          "romaji": "nanimo mie nai togire ta ito ga doko da",
+          "id": "Saya tidak dapat melihat apa pun, di mana benang yang putus?"
+        },
+        {
+          "romaji": "ame ni furue nagara te saguride sagashi teiru",
+          "id": "Menggigil di tengah hujan, aku mencarinya dengan tanganku"
+        },
+        {
+          "romaji": "moumoku nasono omoi ha kuzure te",
+          "id": "Perasaan buta itu hancur"
+        },
+        {
+          "romaji": "munashiku unmei ni kizami tsukeru",
+          "id": "Ukir nasibmu dengan sia-sia"
+        },
+        {
+          "romaji": "moumoku nasono omoi ha kuzure te",
+          "id": "Perasaan buta itu hancur"
+        },
+        {
+          "romaji": "munashiku unmei ni kizami tsukeru",
+          "id": "Ukir nasibmu dengan sia-sia"
+        }
+      ]
+    },
+    {
+      "track": 2,
+      "title_original": "夜想花",
+      "title_romaji": "Yasouka",
+      "year": "1992",
+      "lyrics": [
+        {
+          "romaji": "Yuremau hana wa chuu ni saki",
+          "id": "Bunga yang bergoyang menari mekar di udara"
+        },
+        {
+          "romaji": "omoide no saigetsu o irodoru",
+          "id": "Mewarnai hari-hari dan kenangan yang telah berlalu"
+        },
+        {
+          "romaji": "kasuka na kaori ishiki no naka ni",
+          "id": "Aroma yang samar di dalam kesadaran"
+        },
+        {
+          "romaji": "fukai nemuri ni sasowareteru",
+          "id": "Mengundangku masuk ke dalam tidur yang lelap"
+        },
+        {
+          "romaji": "Soba ni kite kikasete",
+          "id": "Datanglah ke sisiku dan biarkan aku mendengar"
+        },
+        {
+          "romaji": "sono koe o tsureteyuku kara",
+          "id": "Suara itu, karena akan membawaku pergi"
+        },
+        {
+          "romaji": "Furueteru ude ni fureteite",
+          "id": "Sentuhlah lenganku yang gemetar ini"
+        },
+        {
+          "romaji": "itami ga kasanaridashita kara",
+          "id": "Karena rasa sakit mulai menumpuk"
+        },
+        {
+          "romaji": "obieteiru me o mitsumeteite",
+          "id": "Tataplah mataku yang ketakutan ini"
+        },
+        {
+          "romaji": "hitori dewa sabishii kara",
+          "id": "Karena terasa sepi jika sendirian"
+        },
+        {
+          "romaji": "Soba ni kite kikasete",
+          "id": "Datanglah ke sisiku dan biarkan aku mendengar"
+        },
+        {
+          "romaji": "sono koe o",
+          "id": "Suaramu itu"
+        },
+        {
+          "romaji": "kikasete me o tojiru kara",
+          "id": "Biarkan aku mendengarnya, karena aku akan memejamkan mata"
+        },
+        {
+          "romaji": "kikasete sukoshi no aida",
+          "id": "Biarkan aku mendengarnya untuk sejenak"
+        },
+        {
+          "romaji": "todaeru mae ni",
+          "id": "Sebelum semuanya terputus dan menghilang"
+        },
+        {
+          "romaji": "Yuremau hana wa chuu ni saki",
+          "id": "Bunga yang bergoyang menari mekar di udara"
+        },
+        {
+          "romaji": "omoide no saigetsu o irodoru",
+          "id": "Mewarnai hari-hari dan kenangan yang telah berlalu"
+        },
+        {
+          "romaji": "Soba ni kite kikasete",
+          "id": "Datanglah ke sisiku dan biarkan aku mendengar"
+        },
+        {
+          "romaji": "sono koe o",
+          "id": "Suaramu itu"
+        },
+        {
+          "romaji": "kikasete me o tojiru kara",
+          "id": "Biarkan aku mendengarnya, karena aku akan memejamkan mata"
+        },
+        {
+          "romaji": "kikasete sukoshi no aida",
+          "id": "Biarkan aku mendengarnya untuk sejenak"
+        },
+        {
+          "romaji": "todaeru mae ni",
+          "id": "Sebelum semuanya terputus dan menghilang"
+        },
+        {
+          "romaji": "Kasuka na kaori ishiki no naka ni",
+          "id": "Aroma yang samar di dalam kesadaran"
+        },
+        {
+          "romaji": "fukai nemuri ni sasowareteru",
+          "id": "Mengundangku masuk ke dalam tidur yang lelap"
+        },
+        {
+          "romaji": "Sasowareteru...",
+          "id": "Terus mengundangku..."
+        }
+      ]
+    },
+    {
+      "track": 3,
+      "title_original": "予感",
+      "title_romaji": "Yokan",
+      "year": "1993",
+      "lyrics": [
+        {
+          "romaji": "tsuyoku moe ru taiyou ga watashi to daichi wo koga su",
+          "id": "Teriknya sinar matahari menghanguskan aku dan bumi"
+        },
+        {
+          "romaji": "ooki na sora ni chikarazuyoku daka rete toke te iku noga wakaru",
+          "id": "Saya bisa merasakan diri saya dipeluk dengan kuat oleh langit luas dan melebur."
+        },
+        {
+          "romaji": "haru no nichi anataha kaze ni miwo makase",
+          "id": "Pada suatu hari di musim semi, Anda membiarkan diri Anda tertiup angin"
+        },
+        {
+          "romaji": "mawari mai kono sora nisotto kie teitta",
+          "id": "Ia berputar dan diam-diam menghilang ke langit ini"
+        },
+        {
+          "romaji": "kaze ga shizumi kotoba ha hiroga ru koto naku kuchi motode domari",
+          "id": "Angin bertiup kencang, dan kata-kata tidak menyebar, melainkan berhenti di bibirku"
+        },
+        {
+          "romaji": "honoo ga chikara womashita naze taiyou ha moe kotogotoki nainodarou",
+          "id": "Nyala api telah memperoleh kekuatan. Mengapa matahari tidak padam?"
+        },
+        {
+          "romaji": "haru no nichi anataha kaze ni miwo makase",
+          "id": "Pada suatu hari di musim semi, Anda membiarkan diri Anda tertiup angin"
+        },
+        {
+          "romaji": "mawari mai kono sora nisotto kie teitta",
+          "id": "Ia berputar dan diam-diam menghilang ke langit ini"
+        },
+        {
+          "romaji": "souanataniha watashi ga kagerou no nakani",
+          "id": "Ya, Anda melihat saya dalam kabut"
+        },
+        {
+          "romaji": "mie teitanokamoshirenai",
+          "id": "mungkin itu terlihat"
+        },
+        {
+          "romaji": "ima araware te sono meni mata watashi wo utsushi tekuretara",
+          "id": "Jika kamu muncul sekarang dan melihatku lagi di matamu"
+        },
+        {
+          "romaji": "ooki na sora ni chikarazuyoku daka rete toke te iku noga wakaru",
+          "id": "Saya bisa merasakan diri saya dipeluk dengan kuat oleh langit luas dan melebur."
+        },
+        {
+          "romaji": "kaze gasukoshizutsu ugoki hajime ta watashi no tokoro he",
+          "id": "Angin mulai bergerak sedikit demi sedikit ke arahku"
+        },
+        {
+          "romaji": "haru no nichi anataha kaze ni miwo makase",
+          "id": "Pada suatu hari di musim semi, Anda membiarkan diri Anda tertiup angin"
+        },
+        {
+          "romaji": "mawari mai kono sora nisotto kie teitta",
+          "id": "Ia berputar dan diam-diam menghilang ke langit ini"
+        },
+        {
+          "romaji": "souanataniha watashi ga kagerou no nakani",
+          "id": "Ya, Anda melihat saya dalam kabut"
+        },
+        {
+          "romaji": "mie teitanokamoshirenai",
+          "id": "mungkin itu terlihat"
+        },
+        {
+          "romaji": "ima araware te sono meni mata watashi wo utsushi tekuretara",
+          "id": "Jika kamu muncul sekarang dan melihatku lagi di matamu"
+        },
+        {
+          "romaji": "ano goro anataniha watashi ga kagerou no nakani",
+          "id": "Saat itu, Anda melihat saya dalam kabut."
+        },
+        {
+          "romaji": "mie teitanokamoshirenai",
+          "id": "mungkin itu terlihat"
+        },
+        {
+          "romaji": "demo anatagamousugukono michi no mukou ni",
+          "id": "Namun Anda akan segera berada di sisi lain jalan ini"
+        },
+        {
+          "romaji": "yatte kuru youna kiga shiteiru",
+          "id": "Saya merasa itu akan datang"
+        },
+        {
+          "romaji": "anataniha watashi ga kagerou no nakani",
+          "id": "Anda melihat saya dalam kabut"
+        },
+        {
+          "romaji": "mie teitanokamoshirenai",
+          "id": "mungkin itu terlihat"
+        }
+      ]
+    },
+    {
+      "track": 4,
+      "title_original": "Spirit dreams inside -another dream-",
+      "title_romaji": "",
+      "year": "2001",
+      "lyrics": [
+        {
+          "romaji": "mezamete mo mada akumu kara wa nogarerarenai",
+          "id": "Meski telah terbangun, aku masih tak bisa lepas dari mimpi buruk"
+        },
+        {
+          "romaji": "hikisakaretetta kioku ga natsukashii",
+          "id": "Kenangan yang terkoyak terasa begitu dirindukan"
+        },
+        {
+          "romaji": "kanojo wa kaze ni kami o yurashi genkaku majiri",
+          "id": "Rambutnya berkibar tertiup angin, berbaur dengan halusinasi"
+        },
+        {
+          "romaji": "tada waratteta take the pain away",
+          "id": "Ia hanya tersenyum take the pain away"
+        },
+        {
+          "romaji": "Lead me with your light",
+          "id": "Lead me with your light"
+        },
+        {
+          "romaji": "me ga kuramu you na kimi no subete ga kono shunkan ni",
+          "id": "Segalanya tentangmu yang menyilaukan mata pada saat ini"
+        },
+        {
+          "romaji": "sore wa kawaita mune ni fureta",
+          "id": "Menyentuh dadaku yang terasa kering"
+        },
+        {
+          "romaji": "moshi kanau nara ore o tomete yo take the pain away",
+          "id": "Jika mungkin, hentikanlah aku take the pain away"
+        },
+        {
+          "romaji": "Hear me as I cry",
+          "id": "Hear me as I cry"
+        },
+        {
+          "romaji": "negai o koe yubi no saki made tsuranuiteku",
+          "id": "Melampaui harapan, menembus hingga ke ujung jari"
+        },
+        {
+          "romaji": "Deep inside I go",
+          "id": "Deep inside I go"
+        },
+        {
+          "romaji": "Spirit dreams inside",
+          "id": "Spirit dreams inside"
+        },
+        {
+          "romaji": "What can I do, I ask?",
+          "id": "What can I do, I ask?"
+        },
+        {
+          "romaji": "There's nothing left to say",
+          "id": "There's nothing left to say"
+        },
+        {
+          "romaji": "What can I do, I ask?",
+          "id": "What can I do, I ask?"
+        },
+        {
+          "romaji": "There's nothing left to say",
+          "id": "There's nothing left to say"
+        },
+        {
+          "romaji": "Why am I here?",
+          "id": "Why am I here?"
+        },
+        {
+          "romaji": "Why am I lost?",
+          "id": "Why am I lost?"
+        },
+        {
+          "romaji": "Where is love?",
+          "id": "Where is love?"
+        },
+        {
+          "romaji": "Lead me with your light",
+          "id": "Lead me with your light"
+        },
+        {
+          "romaji": "taiyou e to ude o nobashita inochi no youni",
+          "id": "Bagaikan kehidupan yang mengulurkan tangan ke arah matahari"
+        },
+        {
+          "romaji": "Deep inside I go",
+          "id": "Deep inside I go"
+        },
+        {
+          "romaji": "negai o koe yubi no saki made tsuranuiteku",
+          "id": "Melampaui harapan, menembus hingga ke ujung jari"
+        },
+        {
+          "romaji": "Deep inside I go",
+          "id": "Deep inside I go"
+        },
+        {
+          "romaji": "Spirit dreams inside",
+          "id": "Spirit dreams inside"
+        },
+        {
+          "romaji": "Deep inside I go",
+          "id": "Deep inside I go"
+        },
+        {
+          "romaji": "Deep inside I go",
+          "id": "Deep inside I go"
+        },
+        {
+          "romaji": "Spirit dreams inside",
+          "id": "Spirit dreams inside"
+        }
+      ]
+    },
+    {
+      "track": 5,
+      "title_original": "I Love Rock'n Roll",
+      "title_romaji": "",
+      "year": "2010",
+      "lyrics": [
+        {
+          "romaji": "I saw her dancing there by the record machine",
+          "id": "I saw her dancing there by the record machine"
+        },
+        {
+          "romaji": "I knew she must been about seventeen",
+          "id": "I knew she must been about seventeen"
+        },
+        {
+          "romaji": "The beat was going strong, playing my favorite song",
+          "id": "The beat was going strong, playing my favorite song"
+        },
+        {
+          "romaji": "And I could tell it wouldn't be long",
+          "id": "And I could tell it wouldn't be long"
+        },
+        {
+          "romaji": "Till she was with me, yeah me",
+          "id": "Till she was with me, yeah me"
+        },
+        {
+          "romaji": "And I could tell it wouldn't be long",
+          "id": "And I could tell it wouldn't be long"
+        },
+        {
+          "romaji": "Till she was with me, yeah me, singing",
+          "id": "Till she was with me, yeah me, singing"
+        },
+        {
+          "romaji": "I love rock'n roll So put another dime in the jukebox, baby",
+          "id": "I love rock'n roll So put another dime in the jukebox, baby"
+        },
+        {
+          "romaji": "I love rock'n roll So come on take your time and dance with me",
+          "id": "I love rock'n roll So come on take your time and dance with me"
+        },
+        {
+          "romaji": "She smiled so I got up and asked for her name",
+          "id": "She smiled so I got up and asked for her name"
+        },
+        {
+          "romaji": "That don't matter, she said, if it's all the same",
+          "id": "That don't matter, she said, if it's all the same"
+        },
+        {
+          "romaji": "I said can I take you home, where we can be alone",
+          "id": "I said can I take you home, where we can be alone"
+        },
+        {
+          "romaji": "Next we were moving on",
+          "id": "Next we were moving on"
+        },
+        {
+          "romaji": "And she was with me, yeah me",
+          "id": "And she was with me, yeah me"
+        },
+        {
+          "romaji": "Next we were moving on",
+          "id": "Next we were moving on"
+        },
+        {
+          "romaji": "And she was with me, yeah me, singing",
+          "id": "And she was with me, yeah me, singing"
+        },
+        {
+          "romaji": "I love rock'n roll",
+          "id": "I love rock'n roll"
+        },
+        {
+          "romaji": "So put another dime in the jukebox, baby",
+          "id": "So put another dime in the jukebox, baby"
+        },
+        {
+          "romaji": "I love rock'n roll",
+          "id": "I love rock'n roll"
+        },
+        {
+          "romaji": "So come on take your time and dance with me",
+          "id": "So come on take your time and dance with me"
+        },
+        {
+          "romaji": "I said can I take you home, where we can be alone",
+          "id": "I said can I take you home, where we can be alone"
+        },
+        {
+          "romaji": "Next we were moving on and she was with me, yeah me",
+          "id": "Next we were moving on and she was with me, yeah me"
+        },
+        {
+          "romaji": "And we'll be moving on and singing that same old song,",
+          "id": "And we'll be moving on and singing that same old song,"
+        },
+        {
+          "romaji": "yeah with me, singing",
+          "id": "yeah with me, singing"
+        },
+        {
+          "romaji": "I love rock'n roll",
+          "id": "I love rock'n roll"
+        },
+        {
+          "romaji": "So put another dime in the jukebox, baby",
+          "id": "So put another dime in the jukebox, baby"
+        },
+        {
+          "romaji": "I love rock'n roll",
+          "id": "I love rock'n roll"
+        },
+        {
+          "romaji": "So come on take your time and dance with me",
+          "id": "So come on take your time and dance with me"
+        },
+        {
+          "romaji": "I love rock'n roll",
+          "id": "I love rock'n roll"
+        },
+        {
+          "romaji": "So put another dime in the jukebox, baby",
+          "id": "So put another dime in the jukebox, baby"
+        },
+        {
+          "romaji": "I love rock'n roll",
+          "id": "I love rock'n roll"
+        },
+        {
+          "romaji": "So come on take your time and dance with me",
+          "id": "So come on take your time and dance with me"
+        },
+        {
+          "romaji": "I love rock'n roll",
+          "id": "I love rock'n roll"
+        },
+        {
+          "romaji": "So put another dime in the jukebox, baby",
+          "id": "So put another dime in the jukebox, baby"
+        },
+        {
+          "romaji": "I love rock'n roll",
+          "id": "I love rock'n roll"
+        },
+        {
+          "romaji": "So come on take your time and dance with me",
+          "id": "So come on take your time and dance with me"
+        },
+        {
+          "romaji": "I love rock'n roll",
+          "id": "I love rock'n roll"
+        },
+        {
+          "romaji": "So put another dime in the jukebox, baby",
+          "id": "So put another dime in the jukebox, baby"
+        },
+        {
+          "romaji": "I love rock'n roll",
+          "id": "I love rock'n roll"
+        },
+        {
+          "romaji": "So come on take your time and dance with me",
+          "id": "So come on take your time and dance with me"
+        }
+      ]
+    }
+  ]
+}

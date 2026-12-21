@@ -15,6 +15,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -35,9 +36,9 @@ USER_AGENT = (
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 )
 
-JP_CHAR_RE = re.compile(r"[\u3000-\u303f\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f]")
-JP_TEXT_RE = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f]")
-JP_STRIP_RE = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f]+")
+JP_CHAR_RE = re.compile(r"[\u3000-\u303f\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\uff66-\uff9f]")
+JP_TEXT_RE = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\uff66-\uff9f]")
+JP_STRIP_RE = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\uff66-\uff9f]+")
 LRC_TIME_RE = re.compile(r"^\s*\[\d{1,2}:\d{2}(?:[.:]\d{1,3})?\]\s*")
 EN_PHRASE_RE = re.compile(r"[A-Za-z][A-Za-z0-9'’\-]*(?:[ \t]+[A-Za-z0-9'’\-]+)*")
 
@@ -167,11 +168,14 @@ def score_lrclib_candidate(item: dict, candidate_titles: List[str]) -> float:
         score += 60.0
     # Prefer tracks with substantial Japanese/English lyrics
     score += min(line_count, 60) * 0.2
-    # Slightly prefer non-karaoke / non-hydeless / non-live versions
+    # Slightly prefer non-karaoke / non-hydeless / non-live / matching variant versions
     low_t = track_name.lower()
-    for bad in ("hydeless", "karaoke", "instrumental", "live", "remix", "p'unk", "punk"):
-        if bad in low_t and bad not in " ".join(c.lower() for c in candidate_titles):
+    joined_candidates = " ".join(c.lower() for c in candidate_titles)
+    for bad in ("hydeless", "karaoke", "instrumental", "live", "remix", "p'unk", "punk", "asian version"):
+        if bad in low_t and bad.split()[0] not in joined_candidates:
             score -= 25.0
+    if "another dream" in joined_candidates and "another dream" not in low_t:
+        score -= 40.0
     return score
 
 
@@ -179,6 +183,10 @@ def fetch_from_lrclib(title_orig: str, title_rom: str) -> Optional[str]:
     clean_orig = clean_query_title(title_orig)
     clean_rom = clean_query_title(title_rom) if title_rom else ""
     candidate_titles = [t for t in [clean_orig, clean_rom] if t]
+    if "rock'n roll" in clean_orig.lower():
+        for alt in ("I Love Rock 'N' Roll", "I Love Rock'n'Roll", "I Love Rock and Roll"):
+            if alt not in candidate_titles:
+                candidate_titles.append(alt)
 
     queries = []
     for ct in candidate_titles:
@@ -322,7 +330,7 @@ def romanize_line(line: str) -> str:
     if _KKS is None:
         raise RuntimeError("pykakasi is not installed. Run: pip3 install --user pykakasi")
 
-    normalized = line.translate(FULLWIDTH_PUNCT_MAP)
+    normalized = unicodedata.normalize("NFKC", line.translate(FULLWIDTH_PUNCT_MAP))
     parts: List[str] = []
     pos = 0
     for match in JP_STRIP_RE.finditer(normalized):

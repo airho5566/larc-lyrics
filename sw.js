@@ -1,4 +1,4 @@
-const CACHE_NAME = 'larc-lyrics-v3';
+const CACHE_NAME = 'larc-lyrics-v4';
 
 const PRECACHE_ASSETS = [
   './',
@@ -22,6 +22,8 @@ const PRECACHE_ASSETS = [
   './assets/covers/kiss.webp',
   './assets/covers/butterfly.webp',
   './assets/covers/singles.webp',
+  './assets/covers/cw.webp',
+  './assets/covers/rarities.webp',
   './data/albums.json',
   './data/dune.json',
   './data/tierra.json',
@@ -35,7 +37,9 @@ const PRECACHE_ASSETS = [
   './data/awake.json',
   './data/kiss.json',
   './data/butterfly.json',
-  './data/singles.json'
+  './data/singles.json',
+  './data/cw.json',
+  './data/rarities.json'
 ];
 
 self.addEventListener('install', (event) => {

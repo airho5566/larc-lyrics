@@ -73,6 +73,19 @@ def search_itunes_cover(album_id: str, title: str, year: str) -> Optional[str]:
             ("FOREVER", "album"),
             ("ミライ", "album"),
         ]
+    elif album_id == "cw":
+        queries = [
+            ("The Best of L'Arc-en-Ciel c/w", "album"),
+            ("Best of L'Arc-en-Ciel c/w", "album"),
+        ]
+    elif album_id == "rarities":
+        queries = [
+            ("Floods of tears", "album"),
+            ("Floods of tears", "song"),
+            ("Spirit dreams inside", "album"),
+            ("DUNE 10th Anniversary", "album"),
+            ("I Love Rock'n Roll", "song"),
+        ]
     else:
         queries = [(title, "album")]
 
@@ -118,10 +131,13 @@ def search_itunes_cover(album_id: str, title: str, year: str) -> Optional[str]:
 
                 # Prefer original album era & avoid live/tribute/best/remix
                 low = cname.lower()
-                for bad in ("live", "tribute", "karaoke", "hydeless", "p'unk", "punk", "best", "twenity", "quadrinity", "world tour"):
+                bad_terms = ["live", "tribute", "karaoke", "hydeless", "p'unk", "punk", "twenity", "quadrinity", "world tour"]
+                if album_id != "cw":
+                    bad_terms.append("best")
+                for bad in bad_terms:
                     if bad in low:
                         score -= 40.0
-                if "remaster" in low or "anniversary" in low or "edition" in low:
+                if album_id != "rarities" and ("remaster" in low or "anniversary" in low or "edition" in low):
                     score -= 6.0
 
                 rel_date = item.get("releaseDate") or ""
@@ -144,6 +160,10 @@ def search_itunes_cover(album_id: str, title: str, year: str) -> Optional[str]:
 def search_musicbrainz_cover(album_id: str, title: str, year: str) -> Optional[str]:
     if album_id == "singles":
         candidates = ["総天然色", "YOU GOTTA RUN", "FOREVER", "ミライ"]
+    elif album_id == "cw":
+        candidates = ["The Best of L'Arc-en-Ciel c/w"]
+    elif album_id == "rarities":
+        candidates = ["Floods of tears", "Spirit dreams inside", "DUNE 10th Anniversary Edition"]
     else:
         candidates = [title]
 
