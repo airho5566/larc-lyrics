@@ -1,0 +1,974 @@
+{
+  "id": "dune",
+  "title": "DUNE",
+  "year": "1993",
+  "type": "studio",
+  "tracks": [
+    {
+      "track": 1,
+      "title_original": "Shutting from the sky",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "fusai da me wo tera sareru",
+          "id": "Mataku yang tertutup bersinar"
+        },
+        {
+          "romaji": "ki々kara sasu komorebi ni",
+          "id": "Di bawah sinar matahari yang menyinari pepohonan"
+        },
+        {
+          "romaji": "ude wo hiki michibiku noha dare?",
+          "id": "Siapa yang akan memimpin lenganmu?"
+        },
+        {
+          "romaji": "kobami tsuzuke ta hiroga ru sekai ni tsure dasa re",
+          "id": "Saya dibawa ke dunia berkembang yang terus saya tolak."
+        },
+        {
+          "romaji": "me wo ubawa reru",
+          "id": "terpesona"
+        },
+        {
+          "romaji": "odaya kana emi ni tsutsuma re",
+          "id": "Dikelilingi oleh senyuman lembut"
+        },
+        {
+          "romaji": "kuraku shizumi kon da iro ha",
+          "id": "Warna gelap dan terendam"
+        },
+        {
+          "romaji": "subete nuri kae rarete iku",
+          "id": "Semuanya akan dicat ulang"
+        },
+        {
+          "romaji": "kako ha kuzure te mune no soko ni tsumo ri",
+          "id": "Masa lalu hancur dan menumpuk di lubuk hatiku"
+        },
+        {
+          "romaji": "kage ga hikari ni kesa rete",
+          "id": "Bayangan itu terhapus oleh cahaya"
+        },
+        {
+          "romaji": "Shutting from the sky fallen in to Claustrophobia",
+          "id": "Shutting from the sky fallen in to Claustrophobia"
+        },
+        {
+          "romaji": "michibiku shiroi tega mou",
+          "id": "Tangan putih yang membimbingku sudah ada di sana"
+        },
+        {
+          "romaji": "Shutting from the sky fallen in to Claustrophobia",
+          "id": "Shutting from the sky fallen in to Claustrophobia"
+        },
+        {
+          "romaji": "mie nai youna kiga shite",
+          "id": "Saya merasa seperti saya tidak bisa melihat"
+        },
+        {
+          "romaji": "hajimete toki wo omou",
+          "id": "Memikirkan untuk pertama kalinya"
+        },
+        {
+          "romaji": "kako nimodorenainowo",
+          "id": "Saya tidak bisa kembali ke masa lalu"
+        },
+        {
+          "romaji": "utsuri kawa ru sekai wo",
+          "id": "Dunia yang berubah seiring berjalannya waktu"
+        },
+        {
+          "romaji": "hayaku temokoko chi yoi nagare wo",
+          "id": "Meski masih pagi, arusnya bagus"
+        },
+        {
+          "romaji": "watashi ha kanji ru",
+          "id": "saya merasa"
+        },
+        {
+          "romaji": "subete nuri kae rarete iku",
+          "id": "Semuanya akan dicat ulang"
+        },
+        {
+          "romaji": "kako ha kuzure te mune no soko ni tsumo ri",
+          "id": "Masa lalu hancur dan menumpuk di lubuk hatiku"
+        },
+        {
+          "romaji": "kage ga hikari ni kesa rete",
+          "id": "Bayangan itu terhapus oleh cahaya"
+        },
+        {
+          "romaji": "Shutting from the sky fallen in to Claustrophobia",
+          "id": "Shutting from the sky fallen in to Claustrophobia"
+        },
+        {
+          "romaji": "odaya kana koe gamou",
+          "id": "Suara tenang sudah ada"
+        },
+        {
+          "romaji": "Shutting from the sky fallen in to Claustrophobia",
+          "id": "Shutting from the sky fallen in to Claustrophobia"
+        },
+        {
+          "romaji": "kiko enai youna kiga shite",
+          "id": "Aku merasa seperti aku tidak bisa mendengarmu"
+        },
+        {
+          "romaji": "Shutting from the sky fallen in to Claustrophobia",
+          "id": "Shutting from the sky fallen in to Claustrophobia"
+        },
+        {
+          "romaji": "na kiga shite hajimete",
+          "id": "Untuk pertama kalinya, aku merasa seperti itu"
+        },
+        {
+          "romaji": "Shutting from the sky fallen in to Claustrophobia",
+          "id": "Shutting from the sky fallen in to Claustrophobia"
+        },
+        {
+          "romaji": "modorenainowo",
+          "id": "Saya tidak bisa kembali"
+        },
+        {
+          "romaji": "Shutting from the sky fallen in to Claustrophobia",
+          "id": "Shutting from the sky fallen in to Claustrophobia"
+        },
+        {
+          "romaji": "hayaku temokoko chi yoi nagare wo",
+          "id": "Meski masih pagi, arusnya bagus"
+        },
+        {
+          "romaji": "watashi ha kanji ru",
+          "id": "saya merasa"
+        },
+        {
+          "romaji": "Shutting from the sky fallen in to Claustrophobia",
+          "id": "Shutting from the sky fallen in to Claustrophobia"
+        }
+      ]
+    },
+    {
+      "track": 2,
+      "title_original": "Voice",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "sotto katari kake ru itsumoto chigau koe",
+          "id": "Suara yang berbeda dari biasanya berbicara dengan lembut"
+        },
+        {
+          "romaji": "saegira reteitemo kotoba denakutemo",
+          "id": "Meski diblokir, meski bukan sepatah kata pun"
+        },
+        {
+          "romaji": "watashi no naka de yure teiru",
+          "id": "gemetar di dalam diriku"
+        },
+        {
+          "romaji": "tooku wasure kaketeita omoi ga fukaku hiroga rihajime",
+          "id": "Perasaan yang telah aku lupakan di kejauhan mulai berkembang secara mendalam"
+        },
+        {
+          "romaji": "araware teha touri sugi ru genjitsu wo",
+          "id": "Realitas yang muncul dan berlalu"
+        },
+        {
+          "romaji": "ima ha osore teiru",
+          "id": "Saya takut sekarang"
+        },
+        {
+          "romaji": "konomama kini mo tome zuniiruto",
+          "id": "Jika saya terus seperti ini dan tidak memperhatikannya"
+        },
+        {
+          "romaji": "nanimo kamoga onaji youni kie teshimaukara",
+          "id": "Karena semuanya menghilang dengan cara yang sama"
+        },
+        {
+          "romaji": "todoku made koe wo tsutae te",
+          "id": "Sampaikan suara Anda hingga mencapai Anda"
+        },
+        {
+          "romaji": "menomae no tobira ha kai rakarete",
+          "id": "Pintu di depanku terbuka"
+        },
+        {
+          "romaji": "sukoshi no mirai wo mise teiru",
+          "id": "menunjukkan sedikit masa depan"
+        },
+        {
+          "romaji": "sora yo subete uke ire tesonomamade",
+          "id": "Sky, terima semuanya dan tetap apa adanya"
+        },
+        {
+          "romaji": "tsutsun deite",
+          "id": "terbungkus"
+        },
+        {
+          "romaji": "kie zuniite",
+          "id": "Jangan menghilang"
+        },
+        {
+          "romaji": "Ah sotto katari kake te Ah ite",
+          "id": "Ah Bicaralah kepadaku dengan lembut Ah Hadirlah di sana"
+        },
+        {
+          "romaji": "menomae no tobira ha kai rakarete",
+          "id": "Pintu di depanku terbuka"
+        },
+        {
+          "romaji": "sukoshi no mirai wo mise teiru",
+          "id": "menunjukkan sedikit masa depan"
+        },
+        {
+          "romaji": "sora yo subete uke ire tesonomamade",
+          "id": "Sky, terima semuanya dan tetap apa adanya"
+        },
+        {
+          "romaji": "tsutsun deite",
+          "id": "terbungkus"
+        },
+        {
+          "romaji": "menomae no tobira ha kai rakarete",
+          "id": "Pintu di depanku terbuka"
+        },
+        {
+          "romaji": "sukoshi no mirai wo mise teiru",
+          "id": "menunjukkan sedikit masa depan"
+        },
+        {
+          "romaji": "sora yo subete uke ire tesonomamade",
+          "id": "Sky, terima semuanya dan tetap apa adanya"
+        },
+        {
+          "romaji": "kie zuni aa",
+          "id": "Tanpa menghilang, ah"
+        }
+      ]
+    },
+    {
+      "track": 3,
+      "title_original": "Taste of love",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "sono utsukushiku komaku shinayakana yubi",
+          "id": "Jari-jari yang indah, tipis dan lentur itu"
+        },
+        {
+          "romaji": "yasashiku nameraka na ugoki hamarude chou noyou",
+          "id": "Gerakan lembut dan halus seperti kupu-kupu"
+        },
+        {
+          "romaji": "tatoebaanatano me ga mie nakunareba",
+          "id": "Misalnya, jika Anda kehilangan penglihatan"
+        },
+        {
+          "romaji": "watashi ga me tonari isshou sobani ira rerunoni",
+          "id": "Aku bisa menjadi matamu dan berada di sisimu selamanya"
+        },
+        {
+          "romaji": "You treat me like a dog",
+          "id": "You treat me like a dog"
+        },
+        {
+          "romaji": "sono nioi nihasetsunaku kyoushuu wo yobi oko shi...",
+          "id": "Baunya membangkitkan perasaan nostalgia..."
+        },
+        {
+          "romaji": "aa hebi wo sou wasusono hada ni furete",
+          "id": "Ah, sentuhlah kulit itu yang mengingatkanku pada ular"
+        },
+        {
+          "romaji": "anatano tsumi nara watashi ga batsu wo uke you",
+          "id": "Jika itu dosamu, aku akan menanggung hukumannya."
+        },
+        {
+          "romaji": "dareka wo satsu metehoshikereba satsu meyou",
+          "id": "Jika Anda ingin seseorang terbunuh, bunuhlah mereka."
+        },
+        {
+          "romaji": "You treat me like a dog",
+          "id": "You treat me like a dog"
+        },
+        {
+          "romaji": "kanashimi yori fukaku subete no inochi yori tsuyoku",
+          "id": "Lebih dalam dari kesedihan, lebih kuat dari semua kehidupan"
+        },
+        {
+          "romaji": "itoshi teiru",
+          "id": "aku cinta kamu"
+        },
+        {
+          "romaji": "sono hada wo kanji nemure tanaradonnani... donnani",
+          "id": "Kalau saja aku bisa merasakan kulit itu dan tidur... apapun yang terjadi"
+        },
+        {
+          "romaji": "anatano tsumi nara watashi ga batsu wo uke you",
+          "id": "Jika itu dosamu, aku akan menanggung hukumannya."
+        },
+        {
+          "romaji": "dareka wo satsu metehoshikereba satsu meyou",
+          "id": "Jika Anda ingin seseorang terbunuh, bunuhlah mereka."
+        },
+        {
+          "romaji": "anatagamoshimo naifu wo sashi dase ba",
+          "id": "Jika Anda menjulurkan pisau"
+        },
+        {
+          "romaji": "watashi ha oshi kina ku chi wo nagasu darou",
+          "id": "Aku akan menumpahkan darahku dengan bebas"
+        },
+        {
+          "romaji": "You treat me like a dog",
+          "id": "You treat me like a dog"
+        },
+        {
+          "romaji": "kanashimi yori fukaku subete no inochi yori tsuyoku",
+          "id": "Lebih dalam dari kesedihan, lebih kuat dari semua kehidupan"
+        },
+        {
+          "romaji": "itoshi teiru",
+          "id": "aku cinta kamu"
+        },
+        {
+          "romaji": "sono hada wo kanji nemure tanaradonnani... donnani",
+          "id": "Kalau saja aku bisa merasakan kulit itu dan tidur... apapun yang terjadi"
+        },
+        {
+          "romaji": "kanashimi yori fukaku subete no inochi yori tsuyoku",
+          "id": "Lebih dalam dari kesedihan, lebih kuat dari semua kehidupan"
+        },
+        {
+          "romaji": "itoshi teiru",
+          "id": "aku cinta kamu"
+        },
+        {
+          "romaji": "sono hada wo kanji nemure tanaradonnani... donnani",
+          "id": "Kalau saja aku bisa merasakan kulit itu dan tidur... apapun yang terjadi"
+        }
+      ]
+    },
+    {
+      "track": 4,
+      "title_original": "Entichers",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "Entichers... shinjitsu ga waka ranakutomo",
+          "id": "Entichers... Meskipun Anda tidak mengetahui kebenarannya"
+        },
+        {
+          "romaji": "kawa ranu fuukei wo nagame te arekara ikunen",
+          "id": "Melihat pemandangan yang tidak berubah, berapa tahun telah berlalu sejak itu?"
+        },
+        {
+          "romaji": "kono chiisa na mado hitotsu no kago no naka kara",
+          "id": "Dari dalam sangkar jendela kecil ini"
+        },
+        {
+          "romaji": "kun wo matsu",
+          "id": "menunggumu"
+        },
+        {
+          "romaji": "aki zuni kurikaesu uta kasureta koe de",
+          "id": "Lagu itu aku ulangi tanpa lelah, dengan suara serak"
+        },
+        {
+          "romaji": "mai furu yuki ni awa sete kuuhaku wo ume teyuku",
+          "id": "Isi bagian yang kosong saat salju turun"
+        },
+        {
+          "romaji": "kuruoshii madeni omoi matsu watashi wo",
+          "id": "Aku menunggumu seperti orang gila"
+        },
+        {
+          "romaji": "anataha tabun... sou",
+          "id": "Anda mungkin... ya"
+        },
+        {
+          "romaji": "wasure teirudeshoukedo",
+          "id": "Anda mungkin lupa"
+        },
+        {
+          "romaji": "Entichers... sorega sonzai suru imi",
+          "id": "Entichers... arti keberadaannya"
+        },
+        {
+          "romaji": "Entichers... shinjitsu ga waka ranakutomo",
+          "id": "Entichers... Meskipun Anda tidak mengetahui kebenarannya"
+        },
+        {
+          "romaji": "kyou momata yuki ni awa se kurikaesu",
+          "id": "Ulangi hari ini juga dengan salju"
+        },
+        {
+          "romaji": "uta ga to girerumade",
+          "id": "Sampai lagunya berhenti"
+        }
+      ]
+    },
+    {
+      "track": 5,
+      "title_original": "Floods of tears",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "gareki no atata tazumu mono ha",
+          "id": "Yang berdiri di reruntuhan"
+        },
+        {
+          "romaji": "daremo ga damatsu te sora wo miage teiru",
+          "id": "Semua orang diam dan menatap ke langit"
+        },
+        {
+          "romaji": "kanashii iro no kumo ga ame no otozure wo tsutae",
+          "id": "Awan berwarna sedih mengumumkan datangnya hujan"
+        },
+        {
+          "romaji": "yagate watashi ni furi sosogu",
+          "id": "Pada akhirnya itu akan dicurahkan padaku"
+        },
+        {
+          "romaji": "menomae dekuri kaesu uragiri no kotae",
+          "id": "Jawaban atas pengkhianatan terulang kembali di depan mataku"
+        },
+        {
+          "romaji": "fukaku shizumu joukei ni tachi tsukusu floods of tears",
+          "id": "floods of tears berdiri diam dalam pemandangan yang tenggelam"
+        },
+        {
+          "romaji": "shinji teiru kimochi ga ame ni nagasa resoude",
+          "id": "Aku merasa perasaan imanku akan tersapu oleh hujan"
+        },
+        {
+          "romaji": "omoide ni miwo korosu",
+          "id": "bunuh dirimu dengan kenangan"
+        },
+        {
+          "romaji": "kodomotachi ha kini mo tome zu ame wo shitagae te",
+          "id": "Anak-anak mengikuti hujan tanpa memperhatikannya."
+        },
+        {
+          "romaji": "osore zu ashita wo yumemi teiru",
+          "id": "Memimpikan hari esok tanpa rasa takut"
+        },
+        {
+          "romaji": "menomae dekuri kaesu uragiri no kotae",
+          "id": "Jawaban atas pengkhianatan terulang kembali di depan mataku"
+        },
+        {
+          "romaji": "fukaku shizumu joukei ni tachi tsukusu floods of tears",
+          "id": "floods of tears berdiri diam dalam pemandangan yang tenggelam"
+        },
+        {
+          "romaji": "nanimo mie nai omone ta shinjitsu mo",
+          "id": "Saya tidak dapat melihat apa pun, bahkan kebenaran yang berlapis-lapis"
+        },
+        {
+          "romaji": "nanimo mie nai anata iru nokasae",
+          "id": "Aku tidak bisa melihat apa pun, apakah kamu ada di sana?"
+        },
+        {
+          "romaji": "moumoku nasono omoi ha kuzure te",
+          "id": "Perasaan buta itu hancur"
+        },
+        {
+          "romaji": "munashiku unmei ni kizami tsukeru",
+          "id": "Ukir nasibmu dengan sia-sia"
+        },
+        {
+          "romaji": "menomae dekuri kaesu uragiri no kotae",
+          "id": "Jawaban atas pengkhianatan terulang kembali di depan mataku"
+        },
+        {
+          "romaji": "fukaku shizumu joukei ni tachi tsukusu",
+          "id": "Berdiri diam dalam adegan tenggelamnya yang dalam"
+        },
+        {
+          "romaji": "tachi tsukusu floods of tears",
+          "id": "Berdiri diam floods of tears"
+        },
+        {
+          "romaji": "nanimo mie nai omone ta shinjitsu mo",
+          "id": "Saya tidak dapat melihat apa pun, bahkan kebenaran yang berlapis-lapis"
+        },
+        {
+          "romaji": "nanimo mie nai anata iru nokasae",
+          "id": "Aku tidak bisa melihat apa pun, apakah kamu ada di sana?"
+        },
+        {
+          "romaji": "nanimo mie nai togire ta ito ga doko da",
+          "id": "Saya tidak dapat melihat apa pun, di mana benang yang putus?"
+        },
+        {
+          "romaji": "ame ni furue nagara te saguride sagashi teiru",
+          "id": "Menggigil di tengah hujan, aku mencarinya dengan tanganku"
+        },
+        {
+          "romaji": "moumoku nasono omoi ha kuzure te",
+          "id": "Perasaan buta itu hancur"
+        },
+        {
+          "romaji": "munashiku unmei ni kizami tsukeru",
+          "id": "Ukir nasibmu dengan sia-sia"
+        },
+        {
+          "romaji": "moumoku nasono omoi ha kuzure te",
+          "id": "Perasaan buta itu hancur"
+        },
+        {
+          "romaji": "munashiku unmei ni kizami tsukeru",
+          "id": "Ukir nasibmu dengan sia-sia"
+        }
+      ]
+    },
+    {
+      "track": 6,
+      "title_original": "Dune",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "suna no machi ha kyo woomo yoru ga kuru nowo machi",
+          "id": "Kota pasir adalah kota yang memikirkan kehampaan dan menunggu malam tiba."
+        },
+        {
+          "romaji": "shizuka ni gatsu no moto utage wo hajime ru",
+          "id": "Mulailah perjamuan dengan tenang dengan Tsuki no Mochi"
+        },
+        {
+          "romaji": "yuru sarenu kitsu oi kie te iku ashi noato",
+          "id": "Langkah kakiku yang tak tergoyahkan dan memohon pun menghilang"
+        },
+        {
+          "romaji": "iki wo kira shi hohoemu futari",
+          "id": "Dua orang tersenyum saat mereka menunggu untuk pergi"
+        },
+        {
+          "romaji": "yorokobi no utagoe sakyuu ni hiroga ri",
+          "id": "Suara nyanyian kegembiraan menyebar ke seluruh bukit pasir"
+        },
+        {
+          "romaji": "daremo kizuku kotonashi ku tooku made tsutae ru",
+          "id": "Menyebar jauh dan luas tanpa ada yang membangunnya"
+        },
+        {
+          "romaji": "yuru sarenu kitsu oi kie te iku ashi noato",
+          "id": "Langkah kakiku yang tak tergoyahkan dan memohon pun menghilang"
+        },
+        {
+          "romaji": "iki wo kira shi hohoemu futari",
+          "id": "Dua orang tersenyum saat mereka menunggu untuk pergi"
+        },
+        {
+          "romaji": "gatsu ni tera dare me wo toji tesotto karama ru",
+          "id": "Bulan dan kuil menutup mata mereka dan terjalin dengan lembut"
+        },
+        {
+          "romaji": "katachi wo kae te kuzure iku",
+          "id": "Itu berubah bentuk dan runtuh"
+        },
+        {
+          "romaji": "nemuri ga sasou",
+          "id": "tidur mengundang"
+        },
+        {
+          "romaji": "gatsu ni tera dare me wo toji tesotto karama ru",
+          "id": "Bulan dan kuil menutup mata mereka dan terjalin dengan lembut"
+        },
+        {
+          "romaji": "katachi wo kae te kuzure iku",
+          "id": "Itu berubah bentuk dan runtuh"
+        },
+        {
+          "romaji": "futari ha suna ninaru",
+          "id": "Kami berdua menjadi pasir"
+        },
+        {
+          "romaji": "utagoe moto tae gatsu ha usure hajime",
+          "id": "Suara nyanyiannya bertahan, dan bulan mulai memudar"
+        },
+        {
+          "romaji": "sakyuu nihamoo daremo",
+          "id": "Tidak ada seorang pun di bukit pasir"
+        },
+        {
+          "romaji": "suna no machi ha kyo omo koi wo shiru kotonashi ku",
+          "id": "Kota pasir tidak pernah mengenal cinta"
+        },
+        {
+          "romaji": "shizuka ni gatsu no moto utage wo hajime ru",
+          "id": "Mulailah perjamuan dengan tenang dengan Tsuki no Mochi"
+        },
+        {
+          "romaji": "yuru sarenu kitsu oi kie te iku ashi noato",
+          "id": "Langkah kakiku yang tak tergoyahkan dan memohon pun menghilang"
+        },
+        {
+          "romaji": "iki wo kira shi hohoemu futari",
+          "id": "Dua orang tersenyum saat mereka menunggu untuk pergi"
+        },
+        {
+          "romaji": "gatsu ni tera dare me wo toji tesotto karama ru",
+          "id": "Bulan dan kuil menutup mata mereka dan terjalin dengan lembut"
+        },
+        {
+          "romaji": "katachi wo kae te kuzure iku",
+          "id": "Itu berubah bentuk dan runtuh"
+        },
+        {
+          "romaji": "nemuri ga sasou",
+          "id": "tidur mengundang"
+        },
+        {
+          "romaji": "gatsu ni tera dare me wo toji tesotto karama ru",
+          "id": "Bulan dan kuil menutup mata mereka dan terjalin dengan lembut"
+        },
+        {
+          "romaji": "katachi wo kae te kuzure iku",
+          "id": "Itu berubah bentuk dan runtuh"
+        },
+        {
+          "romaji": "futari ha suna ninaru",
+          "id": "Kami berdua menjadi pasir"
+        },
+        {
+          "romaji": "gatsu ni tera dare kuzure iku",
+          "id": "Kuil siapa yang runtuh di bulan?"
+        }
+      ]
+    },
+    {
+      "track": 7,
+      "title_original": "Be destined",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "kami ga watashi ni iu",
+          "id": "Tuhan berkata kepadaku"
+        },
+        {
+          "romaji": "\"tsuchi no nin yo sono no chuuou niaru",
+          "id": "\"Orang-orang di negeri itu, di tengah-tengah taman"
+        },
+        {
+          "romaji": "zen'aku no ki ni umaru jitsuha tabe nuyou\"to",
+          "id": "\"Janganlah kita memakan buah yang tumbuh pada pohon kebaikan dan kejahatan.\""
+        },
+        {
+          "romaji": "kami ga watashi ni tou",
+          "id": "Tuhan bertanya padaku"
+        },
+        {
+          "romaji": "\"tsuchi no nin yo naze nuno womatou",
+          "id": "\"Hai manusia tanah, mengapa kamu memakai kain?"
+        },
+        {
+          "romaji": "arehodo kinji ta mi wo kuchi nishitanoka\"to",
+          "id": "\"Apakah kamu sudah mencicipi buah terlarang seperti itu?\""
+        },
+        {
+          "romaji": "mou hitori no watashi ha yoru goto sama々na jinsei wo okuru",
+          "id": "Aku yang lain menjalani kehidupan yang berbeda setiap malam"
+        },
+        {
+          "romaji": "ima mou hitori no watashi ha sono wo tsuihou sareta",
+          "id": "Sekarang aku yang lain telah diusir dari taman."
+        },
+        {
+          "romaji": "Be destined dakara konya mo chigau yume wo motome ru",
+          "id": "Be destined Makanya aku juga mencari mimpi yang berbeda malam ini"
+        },
+        {
+          "romaji": "daremo shiru kotono nai kyoufu desae you i",
+          "id": "Bahkan ketakutan yang tidak diketahui siapa pun dapat ditanggung"
+        },
+        {
+          "romaji": "Be destined kono sekai ga sukoshi demo mie naitameni",
+          "id": "Be destined Karena dunia ini tidak bisa dilihat sedikitpun"
+        },
+        {
+          "romaji": "dare nimo kizuka renuyou kami nisae itsuware ru",
+          "id": "Saya bahkan bisa berbohong kepada Tuhan agar tidak ada yang memperhatikan"
+        },
+        {
+          "romaji": "mou hitori no watashi ha yoru goto sama々na jinsei wo okuru",
+          "id": "Aku yang lain menjalani kehidupan yang berbeda setiap malam"
+        },
+        {
+          "romaji": "ima mou hitori no watashi ha juujika ni yaka reta",
+          "id": "Kini aku yang lain dibakar di kayu salib"
+        }
+      ]
+    },
+    {
+      "track": 8,
+      "title_original": "追憶の情景",
+      "title_romaji": "Tsuioku no Joukei",
+      "lyrics": [
+        {
+          "romaji": "daremo ina i midori no nakani ite",
+          "id": "Tetaplah berada di tengah kehijauan tanpa ada orang di sekitarnya"
+        },
+        {
+          "romaji": "kaze ni yure ru nami wo mire ba",
+          "id": "Jika melihat ombak yang bergoyang tertiup angin"
+        },
+        {
+          "romaji": "anatano koe suimen wo tsudai",
+          "id": "suaramu terdengar di air"
+        },
+        {
+          "romaji": "nando mo watashi ni toi kakeru",
+          "id": "tanyaku lagi dan lagi"
+        },
+        {
+          "romaji": "to waku iwo kizuka zuni",
+          "id": "tanpa menyadari kebingungannya"
+        },
+        {
+          "romaji": "omoi sae shirase zuniita",
+          "id": "Aku bahkan tidak memberitahumu perasaanku"
+        },
+        {
+          "romaji": "\"kagayakashii nichi々wonazeano toki",
+          "id": "\"Mengapa hari-hari yang mulia itu?"
+        },
+        {
+          "romaji": "owara setanoka\"to",
+          "id": "Apakah kamu sudah menyelesaikannya?\""
+        },
+        {
+          "romaji": "watashi hamata ki々ni magire te",
+          "id": "Aku tersesat di pepohonan lagi"
+        },
+        {
+          "romaji": "kotoba wo sagashi teiru",
+          "id": "mencari kata-kata"
+        },
+        {
+          "romaji": "to waku iwo kizuka zuni",
+          "id": "tanpa menyadari kebingungannya"
+        },
+        {
+          "romaji": "omoi sae shirase zuniita",
+          "id": "Aku bahkan tidak memberitahumu perasaanku"
+        },
+        {
+          "romaji": "garasu no youna komen ni utsuru watashi wo",
+          "id": "Bayanganku di permukaan danau yang seperti kaca"
+        },
+        {
+          "romaji": "yasashii ame ga minikuku hizume ru",
+          "id": "Hujan yang lembut menjadi jelek dan menyimpang"
+        },
+        {
+          "romaji": "moukuri kaese nai",
+          "id": "Saya tidak bisa mengulanginya lagi"
+        },
+        {
+          "romaji": "tooi nichi ga ima mo nayama shi watashi wo",
+          "id": "Hari-hari yang jauh masih menghantuiku"
+        },
+        {
+          "romaji": "to waku iwo kizuka zuni",
+          "id": "tanpa menyadari kebingungannya"
+        },
+        {
+          "romaji": "omoi sae shirase zuniita",
+          "id": "Aku bahkan tidak memberitahumu perasaanku"
+        },
+        {
+          "romaji": "garasu no youna komen ni utsuru watashi wo",
+          "id": "Bayanganku di permukaan danau yang seperti kaca"
+        },
+        {
+          "romaji": "yasashii ame ga minikuku hizume ru",
+          "id": "Hujan yang lembut menjadi jelek dan menyimpang"
+        },
+        {
+          "romaji": "kasukani kiko eteita",
+          "id": "Samar-samar aku bisa mendengarnya"
+        },
+        {
+          "romaji": "raimei gamousokomade",
+          "id": "Guntur hampir tiba"
+        },
+        {
+          "romaji": "kotae no dase nai",
+          "id": "Saya tidak bisa memberi Anda jawaban"
+        },
+        {
+          "romaji": "watashi hatada obie tebakari",
+          "id": "Aku hanya takut"
+        },
+        {
+          "romaji": "nando mo watashi ni",
+          "id": "kepadaku berkali-kali"
+        }
+      ]
+    },
+    {
+      "track": 9,
+      "title_original": "As if in a dream",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "itoshii yasura giha",
+          "id": "Sayang damai"
+        },
+        {
+          "romaji": "yuu fureto tomoni ushinawa re",
+          "id": "Hilang bersama rahmat"
+        },
+        {
+          "romaji": "shizuka na toki ga kizu ka naka tta",
+          "id": "Saat-saat tenang tidak ada salahnya"
+        },
+        {
+          "romaji": "sukima wo horo geta",
+          "id": "Gali celahnya, geta"
+        },
+        {
+          "romaji": "watashi nihasorega",
+          "id": "bagi saya itu adalah"
+        },
+        {
+          "romaji": "ima ha fusage naikotowo shiru",
+          "id": "Saya tahu saya tidak dapat memblokirnya sekarang"
+        },
+        {
+          "romaji": "hikari no tenmetsu gawo hii te",
+          "id": "Lampu berkedip menarik"
+        },
+        {
+          "romaji": "ushiro he nagare teha kie te yuki",
+          "id": "Salju mengalir mundur dan menghilang"
+        },
+        {
+          "romaji": "anatanotokorokara sukoshi zu toori",
+          "id": "Sebuah buku bergambar kecil dari tempat Anda"
+        },
+        {
+          "romaji": "juu noiteiru no wo oshie ru",
+          "id": "Saya akan memberi tahu Anda ladang tempat sepuluh orang tinggal."
+        },
+        {
+          "romaji": "utsuro namade niwa nanimo dekinai watashi gasokoniita",
+          "id": "Di sanalah aku, merasa hampa dan tidak mampu melakukan apa pun."
+        },
+        {
+          "romaji": "madoromino hogo itsumonoyouni",
+          "id": "Perlindungan tidur seperti biasa"
+        },
+        {
+          "romaji": "sobaniite warau anatano yume wo mita",
+          "id": "Aku memimpikanmu tertawa di sampingku"
+        },
+        {
+          "romaji": "mado no soto wo nagame ru watashi ni",
+          "id": "Bagi saya melihat ke luar jendela"
+        },
+        {
+          "romaji": "hohoemu anatano yume wo... mita",
+          "id": "Aku memimpikanmu tersenyum."
+        },
+        {
+          "romaji": "ashi wo tome temada usu gurai sora wo",
+          "id": "Saya berhenti dan langit masih sebesar mortir."
+        },
+        {
+          "romaji": "nagai kan mite ita",
+          "id": "Saya menontonnya untuk waktu yang lama"
+        },
+        {
+          "romaji": "doushitesou yuu tokini kahi tte",
+          "id": "Kenapa Yuutoki diperbolehkan atau tidak?"
+        },
+        {
+          "romaji": "umaku ie nai no darou",
+          "id": "Sepertinya aku tidak bisa mengatakannya dengan baik."
+        },
+        {
+          "romaji": "madoromino hogo itsumonoyouni",
+          "id": "Perlindungan tidur seperti biasa"
+        },
+        {
+          "romaji": "sobaniite warau anatano yume wo mita",
+          "id": "Aku memimpikanmu tertawa di sampingku"
+        },
+        {
+          "romaji": "mado no soto wo nagame ru watashi ni",
+          "id": "Bagi saya melihat ke luar jendela"
+        },
+        {
+          "romaji": "hohoemu anatano yume... yume wo",
+          "id": "Mimpimu yang tersenyum... mimpi"
+        },
+        {
+          "romaji": "As if in a dream",
+          "id": "As if in a dream"
+        },
+        {
+          "romaji": "kanojo hamada nemutsu teiruda rouka",
+          "id": "Menua dia masih tidur"
+        }
+      ]
+    },
+    {
+      "track": 10,
+      "title_original": "失われた眺め",
+      "title_romaji": "Ushinawareta Nagame",
+      "lyrics": [
+        {
+          "romaji": "arekara kona kunatta hiroba de",
+          "id": "Di alun-alun yang belum pernah saya datangi sejak saat itu"
+        },
+        {
+          "romaji": "kare ha ni gappi wo omou",
+          "id": "Aku memikirkan hari dan bulan di dedaunan yang layu"
+        },
+        {
+          "romaji": "kumotsu ta sora wo mizutori ga watatsu te iku nowo nagame te",
+          "id": "Menyaksikan unggas air bermigrasi melalui langit mendung"
+        },
+        {
+          "romaji": "tomoni sugo shita ikutsu mono omoide ga kokoro wo kake meguru",
+          "id": "Banyak kenangan yang kita habiskan bersama terlintas di benakku."
+        },
+        {
+          "romaji": "kare ha ga kaze ni mawaru youni omoide ga kake meguru",
+          "id": "Kenangan berputar-putar seperti daun-daun mati berputar tertiup angin"
+        },
+        {
+          "romaji": "nando mo kokohe kite ha egai ta",
+          "id": "Saya datang ke sini berkali-kali dan menggambar."
+        },
+        {
+          "romaji": "ano nin nokotoga",
+          "id": "Tentang orang itu"
+        },
+        {
+          "romaji": "tori yo sora yo watashi ha nagame ru tooku no nin",
+          "id": "Burung, langit, aku sedang melihat seseorang dari jauh"
+        },
+        {
+          "romaji": "fumoto kane no oto ochi ta eda namida",
+          "id": "Bunyi lonceng di kaki gunung Air mata ranting-ranting yang tumbang"
+        },
+        {
+          "romaji": "namida ga",
+          "id": "Air mata"
+        },
+        {
+          "romaji": "fuini omowa nu namida gatomedonaku afure te",
+          "id": "Tiba-tiba, air mata yang tak terduga mengalir tanpa henti"
+        },
+        {
+          "romaji": "afure te, afure te",
+          "id": "meluap, meluap"
+        }
+      ]
+    }
+  ]
+}

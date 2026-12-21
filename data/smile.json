@@ -1,0 +1,1206 @@
+{
+  "id": "smile",
+  "title": "SMILE",
+  "year": "2004",
+  "type": "studio",
+  "tracks": [
+    {
+      "track": 1,
+      "title_original": "接吻",
+      "title_romaji": "Kuchizuke",
+      "lyrics": [
+        {
+          "romaji": "kuchi tsuke wo majiwa sou itsuwari wo hazushi",
+          "id": "Mari saling berciuman, hilangkan kebohongan kita"
+        },
+        {
+          "romaji": "And you're burning with desire",
+          "id": "And you're burning with desire"
+        },
+        {
+          "romaji": "Give into me",
+          "id": "Give into me"
+        },
+        {
+          "romaji": "And I feel it, your desire",
+          "id": "And I feel it, your desire"
+        },
+        {
+          "romaji": "Show me now",
+          "id": "Show me now"
+        },
+        {
+          "romaji": "haitoku no aji ni mise rareta hitomi",
+          "id": "Mata terpesona oleh rasa maksiat"
+        },
+        {
+          "romaji": "And you're burning with desire",
+          "id": "And you're burning with desire"
+        },
+        {
+          "romaji": "Give into me",
+          "id": "Give into me"
+        },
+        {
+          "romaji": "And I feel it, your desire",
+          "id": "And I feel it, your desire"
+        },
+        {
+          "romaji": "Show me now",
+          "id": "Show me now"
+        },
+        {
+          "romaji": "shinjitsu he te wo noba se mayowa zu",
+          "id": "Raihlah kebenaran tanpa ragu-ragu"
+        },
+        {
+          "romaji": "yuuwaku no kajitsu heto",
+          "id": "Untuk hasil pencobaan"
+        },
+        {
+          "romaji": "sekai ha you au iro yume no sakini michibii te",
+          "id": "Dunia menjadi warna yang menyatu, membawaku pada akhir mimpi"
+        },
+        {
+          "romaji": "kou meku honoo ha imaso no mune heto daka rete iku",
+          "id": "Kilauan api kini tertahan di dadamu"
+        },
+        {
+          "romaji": "nee kun no ai ga hoshii",
+          "id": "Hei, aku ingin cintamu"
+        },
+        {
+          "romaji": "kanade au tamashii no utagoe",
+          "id": "Suara nyanyian jiwa bermain bersama"
+        },
+        {
+          "romaji": "kodou ga kyoumei suru",
+          "id": "Detak jantungnya bergema"
+        },
+        {
+          "romaji": "sekai ha you au iro yume no sakini michibii te",
+          "id": "Dunia menjadi warna yang menyatu, membawaku pada akhir mimpi"
+        },
+        {
+          "romaji": "anata ga kokoro wo ima tatai teiru maboroshi deii",
+          "id": "Tidak apa-apa jika itu hanya ilusi bahwa kamu sedang menyentuh hatiku saat ini"
+        },
+        {
+          "romaji": "sono mune heto daka rete iku",
+          "id": "Aku ditahan di dadamu"
+        },
+        {
+          "romaji": "mou bokuha nido to kaera nai",
+          "id": "Saya tidak akan pernah kembali lagi"
+        }
+      ]
+    },
+    {
+      "track": 2,
+      "title_original": "READY STEADY GO",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "(Are you ready?)",
+          "id": "(Are you ready?)"
+        },
+        {
+          "romaji": "Ready, steady, can't hold me back",
+          "id": "Ready, steady, can't hold me back"
+        },
+        {
+          "romaji": "Ready, steady, give me good luck",
+          "id": "Ready, steady, give me good luck"
+        },
+        {
+          "romaji": "Ready, steady, never look back",
+          "id": "Ready, steady, never look back"
+        },
+        {
+          "romaji": "Let's get started",
+          "id": "Let's get started"
+        },
+        {
+          "romaji": "Ready, steady, go",
+          "id": "Ready, steady, go"
+        },
+        {
+          "romaji": "fuki ton deyuku fuukei",
+          "id": "Lanskap bertiup kencang"
+        },
+        {
+          "romaji": "koroga ruyouni mae he",
+          "id": "maju seolah-olah berguling"
+        },
+        {
+          "romaji": "kurushi magire demo hyouteki hamou minogasa nai",
+          "id": "Meski sulit, saya tidak akan meleset dari target lagi"
+        },
+        {
+          "romaji": "ateninaranai chizu",
+          "id": "peta yang tidak dapat diandalkan"
+        },
+        {
+          "romaji": "yai teshimaeba yoi sa",
+          "id": "Lebih baik memanggangnya"
+        },
+        {
+          "romaji": "umo reta shinjitsu",
+          "id": "kebenaran yang tersembunyi"
+        },
+        {
+          "romaji": "kono tenohira detsukami toro u",
+          "id": "Ayo ambil dengan telapak tangan ini"
+        },
+        {
+          "romaji": "muchuu de hayaku kake nuke te kita",
+          "id": "Saya gila dan berlari melewatinya dengan cepat"
+        },
+        {
+          "romaji": "urusaikuraini",
+          "id": "Sangat berisik"
+        },
+        {
+          "romaji": "hari sake souna kodou no takanari",
+          "id": "Detak jantungku berdebar kencang seperti mau meledak"
+        },
+        {
+          "romaji": "hibii te yon deiru kun no koe",
+          "id": "Suaramu bergema dan memanggil"
+        },
+        {
+          "romaji": "kokode tachi toma ruyouna",
+          "id": "Sepertinya aku akan berhenti di sini"
+        },
+        {
+          "romaji": "jikan ha nai sa ready, steady, go",
+          "id": "Tidak ada waktu ready, steady, go"
+        },
+        {
+          "romaji": "kazoe kirenai kizu kakae kon deitemo",
+          "id": "Meski aku membawa banyak luka"
+        },
+        {
+          "romaji": "chottoyasottoja",
+          "id": "Sedikit saja"
+        },
+        {
+          "romaji": "tamashii madeha ubawa senai",
+          "id": "Aku tidak akan mengambil jiwamu"
+        },
+        {
+          "romaji": "ano oka no mukou de",
+          "id": "di atas bukit itu"
+        },
+        {
+          "romaji": "kun ni deae tanara",
+          "id": "Jika aku bisa bertemu denganmu"
+        },
+        {
+          "romaji": "nanika ra hanaso u",
+          "id": "Apa yang harus saya mulai bicarakan?"
+        },
+        {
+          "romaji": "sonna koto bakari omou yo",
+          "id": "Hanya itu yang saya pikirkan"
+        },
+        {
+          "romaji": "muchuu de hayaku kake nuke te kita",
+          "id": "Saya gila dan berlari melewatinya dengan cepat"
+        },
+        {
+          "romaji": "urusaikuraini",
+          "id": "Sangat berisik"
+        },
+        {
+          "romaji": "hari sake souna kodou no takanari",
+          "id": "Detak jantungku berdebar kencang seperti mau meledak"
+        },
+        {
+          "romaji": "hibii te yon deiru kun no koe",
+          "id": "Suaramu bergema dan memanggil"
+        },
+        {
+          "romaji": "kokode tachi toma ruyouna",
+          "id": "Sepertinya aku akan berhenti di sini"
+        },
+        {
+          "romaji": "jikan ha nai sa ready, steady, go",
+          "id": "Tidak ada waktu ready, steady, go"
+        },
+        {
+          "romaji": "Are you ready?",
+          "id": "Are you ready?"
+        },
+        {
+          "romaji": "Ready, steady, can't hold me back",
+          "id": "Ready, steady, can't hold me back"
+        },
+        {
+          "romaji": "Ready, steady, give me good luck",
+          "id": "Ready, steady, give me good luck"
+        },
+        {
+          "romaji": "Ready, steady, never look back",
+          "id": "Ready, steady, never look back"
+        },
+        {
+          "romaji": "Let's get started",
+          "id": "Let's get started"
+        },
+        {
+          "romaji": "Ready, steady, go",
+          "id": "Ready, steady, go"
+        },
+        {
+          "romaji": "kokoroha hashiru ano sora no shita",
+          "id": "Hatiku berlari di bawah langit itu"
+        },
+        {
+          "romaji": "karamawari suru kimochi ga",
+          "id": "Perasaan berputar-putar"
+        },
+        {
+          "romaji": "sakebi dasu nowo yamera renai",
+          "id": "Saya tidak bisa berhenti berteriak"
+        },
+        {
+          "romaji": "kun made todoke kitto (kitto) atosukoshi",
+          "id": "Saya pasti akan menghubungi Anda (saya yakin) sebentar lagi"
+        },
+        {
+          "romaji": "atsuku hizashi ga tera sukono michi no mukou",
+          "id": "Di luar jalan ini di mana terik matahari bersinar"
+        },
+        {
+          "romaji": "Ready, steady, go",
+          "id": "Ready, steady, go"
+        },
+        {
+          "romaji": "Ah, please trust me",
+          "id": "Ah, please trust me"
+        }
+      ]
+    },
+    {
+      "track": 3,
+      "title_original": "Lover Boy",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "atsuku me wo sama shite",
+          "id": "Saya bangun dalam keadaan panas"
+        },
+        {
+          "romaji": "kun to ajiwa i hou ou",
+          "id": "Mari kita nikmati bersama Anda"
+        },
+        {
+          "romaji": "Dream on till night, be sailin' on your life",
+          "id": "Dream on till night, be sailin' on your life"
+        },
+        {
+          "romaji": "Tonight want your blood",
+          "id": "Tonight want your blood"
+        },
+        {
+          "romaji": "fukaku kan de ima kaku raeteiruyo",
+          "id": "Saya telah menggigitnya dalam-dalam dan sekarang saya telah menangkapnya."
+        },
+        {
+          "romaji": "daki ai hou ou I'm a lover boy",
+          "id": "Mari saling berpelukan I'm a lover boy"
+        },
+        {
+          "romaji": "kodoku hamayakashi",
+          "id": "Kesepian adalah sebuah kebohongan"
+        },
+        {
+          "romaji": "nagasa rerumamani",
+          "id": "biarkan mengalir"
+        },
+        {
+          "romaji": "Wonder tonight, be getting your jaded heart",
+          "id": "Wonder tonight, be getting your jaded heart"
+        },
+        {
+          "romaji": "Tonight shaking the blood",
+          "id": "Tonight shaking the blood"
+        },
+        {
+          "romaji": "sorou kokyuu kara ima sora madeyukuyo",
+          "id": "Dari nafas kita yang bersatu, kita akan mencapai langit sekarang"
+        },
+        {
+          "romaji": "kowasu hodoni 'cause I'm a lover boy",
+          "id": "' cause I'm a lover boy sampai melanggarnya"
+        },
+        {
+          "romaji": "yasashi ku sasoi dashi te kun nookuheyukou",
+          "id": "Izinkan saya dengan lembut mengundang Anda ke tempat Anda."
+        },
+        {
+          "romaji": "subete mise you I'm a lover boy",
+          "id": "Mari kita tunjukkan semuanya I'm a lover boy"
+        },
+        {
+          "romaji": "Don't be shy, show your love, show your love",
+          "id": "Don't be shy, show your love, show your love"
+        },
+        {
+          "romaji": "Don't be ignorant, show your colors, show your colors",
+          "id": "Don't be ignorant, show your colors, show your colors"
+        },
+        {
+          "romaji": "Don't let me know your lie, your lie",
+          "id": "Don't let me know your lie, your lie"
+        },
+        {
+          "romaji": "Stay tonight till the night, next night",
+          "id": "Stay tonight till the night, next night"
+        },
+        {
+          "romaji": "Tonight shaking",
+          "id": "Tonight shaking"
+        },
+        {
+          "romaji": "Tonight looking for the blood",
+          "id": "Tonight looking for the blood"
+        },
+        {
+          "romaji": "fukaku kan de ima kaku raeteiruyo",
+          "id": "Saya telah menggigitnya dalam-dalam dan sekarang saya telah menangkapnya."
+        },
+        {
+          "romaji": "daki ai sui ou 'cause I'm a lover boy",
+          "id": "Mari berpelukan dan mabuk ' cause I'm a lover boy"
+        },
+        {
+          "romaji": "afure dashi teku boku wo nokosa zu nomihoshi te",
+          "id": "Minumlah tanpa meninggalkanku karena meluap"
+        },
+        {
+          "romaji": "toke teiyou I'm a lover boy",
+          "id": "Mari kita lelehkan I'm a lover boy"
+        },
+        {
+          "romaji": "sorou kokyuu kara ima sora madeyukuyo",
+          "id": "Dari nafas kita yang bersatu, kita akan mencapai langit sekarang"
+        },
+        {
+          "romaji": "kowasu hodoni 'cause I'm a lover boy",
+          "id": "' cause I'm a lover boy sampai melanggarnya"
+        },
+        {
+          "romaji": "yasashi ku sasoi dashi te kun nookuheyukou",
+          "id": "Izinkan saya dengan lembut mengundang Anda ke tempat Anda."
+        },
+        {
+          "romaji": "subete ageyou I'm a lover boy",
+          "id": "Mari kita berikan semuanya I'm a lover boy"
+        }
+      ]
+    },
+    {
+      "track": 4,
+      "title_original": "Feeling Fine",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "Are you feeling fine?",
+          "id": "Are you feeling fine?"
+        },
+        {
+          "romaji": "nemure nai yoru niha kun no maboroshi ga...",
+          "id": "Pada malam-malam tanpa tidur, aku melihat bayanganmu..."
+        },
+        {
+          "romaji": "She said,'Loving you made me happy everyday'",
+          "id": "She said,'Loving you made me happy everyday'"
+        },
+        {
+          "romaji": "ano goro to onaji sa mujaki na kao de hanashi kakenaide",
+          "id": "Sama seperti dulu, jangan bicara padaku dengan wajah polos"
+        },
+        {
+          "romaji": "tsunaga tteitemo yokan shitetakara saisho kara tabun",
+          "id": "Bahkan jika mereka terhubung, saya punya firasat bahwa itu mungkin sejak awal."
+        },
+        {
+          "romaji": "tooi kako no koto sa oshie tekureta wakare no imi",
+          "id": "Arti perpisahan yang mengajarkanku bahwa itu sudah jauh di masa lalu"
+        },
+        {
+          "romaji": "itsuninareba ito wo tachi kiri kun wo norikoe ru?",
+          "id": "Kapan aku akan memotong benang merahnya dan melupakanmu?"
+        },
+        {
+          "romaji": "Are you feeling fine?",
+          "id": "Are you feeling fine?"
+        },
+        {
+          "romaji": "nagai michi no tochuu desayonarano kawari ni",
+          "id": "Daripada mengucapkan selamat tinggal di jalan yang panjang"
+        },
+        {
+          "romaji": "She said,'Loving you made me happy everyday'",
+          "id": "She said,'Loving you made me happy everyday'"
+        },
+        {
+          "romaji": "nanigoto mo nai kanoyou sekai ha mawaru boku wo nokoshi te",
+          "id": "Dunia terus berputar seolah tidak terjadi apa-apa, meninggalkanku."
+        },
+        {
+          "romaji": "kagirinaku jiyuu... tsukae naikurai jikan ha kotogotoki nai",
+          "id": "Kebebasan tanpa akhir... Saya punya banyak waktu sehingga saya tidak bisa menggunakannya lagi."
+        },
+        {
+          "romaji": "hare wataru nichi々ni toza shiteitemo jiyuu dakedo",
+          "id": "Saya bebas bahkan jika saya menutup diri pada hari-hari cerah"
+        },
+        {
+          "romaji": "ude wo nobashi doa wo hirai te wasure kaketanoni...",
+          "id": "Aku mengulurkan tanganku dan membuka pintu, tapi aku hampir lupa..."
+        },
+        {
+          "romaji": "Are you feeling fine?",
+          "id": "Are you feeling fine?"
+        },
+        {
+          "romaji": "nemure nai yoru niha kun no maboroshi ga...",
+          "id": "Pada malam-malam tanpa tidur, aku melihat bayanganmu..."
+        },
+        {
+          "romaji": "She said,'Loving you made me happy everyday'",
+          "id": "She said,'Loving you made me happy everyday'"
+        },
+        {
+          "romaji": "ano goro to onaji sa mujaki na kao de hanashi kakenaide",
+          "id": "Sama seperti dulu, jangan bicara padaku dengan wajah polos"
+        },
+        {
+          "romaji": "binetsu karuku doko ka kun wo...",
+          "id": "Aku sedikit demam dan aku merasakan sesuatu padamu..."
+        },
+        {
+          "romaji": "imagoro kitto kini mo tome zuni kun ha yume no naka",
+          "id": "Saat ini Anda mungkin berada dalam mimpi tanpa memperhatikan"
+        },
+        {
+          "romaji": "Are you feeling fine?",
+          "id": "Are you feeling fine?"
+        },
+        {
+          "romaji": "muda na teikou hayamete ashita heto muka ou",
+          "id": "Mari kita hentikan perlawanan yang sia-sia dan bergerak menuju hari esok."
+        },
+        {
+          "romaji": "She said,'Loving you made me happy everyday'",
+          "id": "She said,'Loving you made me happy everyday'"
+        },
+        {
+          "romaji": "itsuno mani ka nemuri ni to kirete kie ta egao nomamade",
+          "id": "Sebelum aku menyadarinya, aku terputus oleh tidur dan senyuman yang hilang tetap ada."
+        }
+      ]
+    },
+    {
+      "track": 5,
+      "title_original": "Time goes on",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "anozawamekimada kiko eru?",
+          "id": "Masih bisakah kamu mendengar suara itu?"
+        },
+        {
+          "romaji": "imako nomamakono toki to tome takute",
+          "id": "Aku ingin menghentikan momen seperti ini sekarang juga"
+        },
+        {
+          "romaji": "yawara kana nichi々tsutsuma rete subete ga mabushisu gita",
+          "id": "Dibungkus dalam hari-hari yang lembut, semuanya terlalu mempesona"
+        },
+        {
+          "romaji": "hajimekara wakatsu tetahazunanoni",
+          "id": "Seharusnya aku sudah mengetahuinya sejak awal"
+        },
+        {
+          "romaji": "toritomenonai kotoba dakega munashi ku hibiku",
+          "id": "Hanya kata-kataku yang bertele-tele yang bergema hampa"
+        },
+        {
+          "romaji": "mada nemutsu tekono yumemi tsuzuketai",
+          "id": "Aku ingin tetap tertidur dan melanjutkan mimpi ini"
+        },
+        {
+          "romaji": "ano kaze ni mau kareha tachi kokoro ni ori tsumo tte",
+          "id": "Daun-daun mati yang menari tertiup angin menumpuk di hatiku"
+        },
+        {
+          "romaji": "itsumademoanataga kie nakute",
+          "id": "Anda tidak akan pernah menghilang"
+        },
+        {
+          "romaji": "hiki tome naiyo imako kokara subete ga kawa ru",
+          "id": "Aku tidak akan menahanmu, semuanya akan berubah mulai saat ini"
+        },
+        {
+          "romaji": "kitto kun ga erabu michi no sakini hamadayui hikari ga afure teiru",
+          "id": "Aku yakin jalan yang kamu pilih masih dipenuhi cahaya terang."
+        },
+        {
+          "romaji": "kun notamenara doukeshi ninatte arui te iku yo",
+          "id": "Jika itu untukmu, aku akan berubah menjadi badut dan pergi"
+        },
+        {
+          "romaji": "sono egao kesa naide",
+          "id": "Jangan hapus senyuman itu"
+        },
+        {
+          "romaji": "hajimekara wakatsu tetahazunanoni",
+          "id": "Seharusnya aku sudah mengetahuinya sejak awal"
+        },
+        {
+          "romaji": "tomadoi ha kisetsu wo toza sukara",
+          "id": "Kebingungan menutup musim"
+        },
+        {
+          "romaji": "yumemi tetanoha boku nohousa",
+          "id": "Akulah yang bermimpi"
+        },
+        {
+          "romaji": "subete ha shiroi awa noyouni uka nde kie ta",
+          "id": "Semuanya melayang seperti gelembung putih dan menghilang."
+        }
+      ]
+    },
+    {
+      "track": 6,
+      "title_original": "Coming Closer",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "Coming closer",
+          "id": "Coming closer"
+        },
+        {
+          "romaji": "Hurry on, hurry on time It's going so fast",
+          "id": "Hurry on, hurry on time It's going so fast"
+        },
+        {
+          "romaji": "Hurry on, I can't save you",
+          "id": "Hurry on, I can't save you"
+        },
+        {
+          "romaji": "Can't slow it down You know this is your fate",
+          "id": "Can't slow it down You know this is your fate"
+        },
+        {
+          "romaji": "Are you feeling lonely? So lonely, lonely",
+          "id": "Are you feeling lonely? So lonely, lonely"
+        },
+        {
+          "romaji": "Cry to the wind",
+          "id": "Cry to the wind"
+        },
+        {
+          "romaji": "ori sosogu hikari wo abi te wo noba sudokomademo takaku",
+          "id": "Berjemur di bawah cahaya yang jatuh, aku mengulurkan tanganku setinggi mungkin"
+        },
+        {
+          "romaji": "tada kun ha kaze ni yura rete mitsu meteha bou ku hohoemu",
+          "id": "Tapi kau terombang-ambing ditiup angin, menatapku dan tersenyum sekilas"
+        },
+        {
+          "romaji": "nemuri no toki wo shitte runo?",
+          "id": "Tahukah Anda kapan waktunya tidur?"
+        },
+        {
+          "romaji": "Coming closer",
+          "id": "Coming closer"
+        },
+        {
+          "romaji": "Hurry on, hurry on time It's going so fast",
+          "id": "Hurry on, hurry on time It's going so fast"
+        },
+        {
+          "romaji": "Hurry on, I can't save you",
+          "id": "Hurry on, I can't save you"
+        },
+        {
+          "romaji": "Can't slow it down You know this is your fate",
+          "id": "Can't slow it down You know this is your fate"
+        },
+        {
+          "romaji": "Are you feeling lonely? So lonely, lonely",
+          "id": "Are you feeling lonely? So lonely, lonely"
+        },
+        {
+          "romaji": "Cry to the wind",
+          "id": "Cry to the wind"
+        },
+        {
+          "romaji": "me wo toji ta kun ga kirei de unmei ni bokuha saken da",
+          "id": "Kamu cantik dengan mata tertutup, dan aku berteriak pada takdir"
+        },
+        {
+          "romaji": "afure dasu nagare ni noma re tachi tsukusu nasu jutsu mo naku te",
+          "id": "Tertelan arus yang meluap, tak ada yang bisa kulakukan untuk berdiam diri"
+        },
+        {
+          "romaji": "kono te ha kun wo iyase nai?",
+          "id": "Tidak bisakah tangan ini menyembuhkanmu?"
+        },
+        {
+          "romaji": "Coming closer",
+          "id": "Coming closer"
+        },
+        {
+          "romaji": "Hurry on, hurry on time It's going so fast",
+          "id": "Hurry on, hurry on time It's going so fast"
+        },
+        {
+          "romaji": "Hurry on, I can't save you",
+          "id": "Hurry on, I can't save you"
+        },
+        {
+          "romaji": "Can't slow it down You know this is your fate",
+          "id": "Can't slow it down You know this is your fate"
+        },
+        {
+          "romaji": "Are you feeling lonely? so lonely, lonely",
+          "id": "Are you feeling lonely? so lonely, lonely"
+        },
+        {
+          "romaji": "Cry to the wind",
+          "id": "Cry to the wind"
+        },
+        {
+          "romaji": "Cry to the wind",
+          "id": "Cry to the wind"
+        },
+        {
+          "romaji": "I can save you",
+          "id": "I can save you"
+        },
+        {
+          "romaji": "isoi deikeba haha naru kun ni",
+          "id": "Jika kamu terburu-buru, kamu ibu"
+        },
+        {
+          "romaji": "Coming closer",
+          "id": "Coming closer"
+        },
+        {
+          "romaji": "Hurry on, hurry on time It's going so fast",
+          "id": "Hurry on, hurry on time It's going so fast"
+        },
+        {
+          "romaji": "Hurry on, I can't save you",
+          "id": "Hurry on, I can't save you"
+        },
+        {
+          "romaji": "Can't slow it down You know this is your fate",
+          "id": "Can't slow it down You know this is your fate"
+        },
+        {
+          "romaji": "Are you feeling lonely? so lonely, lonely, lonely",
+          "id": "Are you feeling lonely? so lonely, lonely, lonely"
+        },
+        {
+          "romaji": "No one hears, no one hears you",
+          "id": "No one hears, no one hears you"
+        },
+        {
+          "romaji": "No one cares what you do",
+          "id": "No one cares what you do"
+        },
+        {
+          "romaji": "Can't slow it down You know this is your fate",
+          "id": "Can't slow it down You know this is your fate"
+        },
+        {
+          "romaji": "Are you feeling lonely? So lonely, lonely",
+          "id": "Are you feeling lonely? So lonely, lonely"
+        },
+        {
+          "romaji": "Cry to the wind",
+          "id": "Cry to the wind"
+        }
+      ]
+    },
+    {
+      "track": 7,
+      "title_original": "永遠",
+      "title_romaji": "Eien",
+      "lyrics": [
+        {
+          "romaji": "nami gayoseteha kaesu ko no ashimoto ni",
+          "id": "Ombaknya datang dan pergi di kaki anak itu"
+        },
+        {
+          "romaji": "tooku gatsu tohashagu kun no obune ha",
+          "id": "Perahumu bermain-main dengan bulan di kejauhan"
+        },
+        {
+          "romaji": "sotto yura meite boku no hou heto",
+          "id": "Dengan lembut berayun ke arahku"
+        },
+        {
+          "romaji": "setsunai kurai kanji temonaze?",
+          "id": "Mengapa rasanya sangat menyedihkan?"
+        },
+        {
+          "romaji": "koe ninaranai itoshi sayo",
+          "id": "Cinta yang tidak bisa diungkapkan"
+        },
+        {
+          "romaji": "kitto eien no omoi",
+          "id": "Pastinya sebuah perasaan yang abadi"
+        },
+        {
+          "romaji": "amai hada nifurete chiga nagare komu",
+          "id": "Darahku mengalir saat aku menyentuh kulit manismu"
+        },
+        {
+          "romaji": "soreha yawara kana netsu wo obi de",
+          "id": "Ini memiliki panas yang lembut"
+        },
+        {
+          "romaji": "kono mune no soko wo mita shitekuyo",
+          "id": "Aku akan mengisi lubuk hati ini"
+        },
+        {
+          "romaji": "kun nihaitsumo takusan no ai",
+          "id": "Selalu banyak cinta untukmu"
+        },
+        {
+          "romaji": "sosogi kon deagetaiyo",
+          "id": "Aku ingin menuangkannya padamu"
+        },
+        {
+          "romaji": "ima, eien wo negau",
+          "id": "Saya berharap untuk selamanya sekarang"
+        },
+        {
+          "romaji": "hoshizora shukufuku shite deai wo tera suyo",
+          "id": "Aku akan memberkati langit berbintang dan menerangi pertemuan kita"
+        },
+        {
+          "romaji": "...totemo kiresa",
+          "id": "...sangat cantik"
+        },
+        {
+          "romaji": "uzumaki ku hoshi no michibiki ha mahou",
+          "id": "Bimbingan bintang yang berputar-putar itu ajaib"
+        },
+        {
+          "romaji": "dare ni kanshasu rebaii?",
+          "id": "Kepada siapa saya harus berterima kasih?"
+        },
+        {
+          "romaji": "zuttokono koi wo kun ni",
+          "id": "Aku akan selalu memberimu cinta ini"
+        },
+        {
+          "romaji": "eien wo sasage you",
+          "id": "Mari kita berikan keabadian"
+        },
+        {
+          "romaji": "sasage you",
+          "id": "Mari kita dedikasikan"
+        }
+      ]
+    },
+    {
+      "track": 8,
+      "title_original": "REVELATION",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "42 ka gatsu no eien ni kansha",
+          "id": "42 bulan rasa syukur abadi"
+        },
+        {
+          "romaji": "jiyuu wo yurusu yasashi sa",
+          "id": "kebaikan yang memungkinkan kebebasan"
+        },
+        {
+          "romaji": "shinjitsu wo atae yume wo itadako u",
+          "id": "Beri aku kebenaran dan biarkan aku bermimpi"
+        },
+        {
+          "romaji": "kindan no ajiwo shiri tai?",
+          "id": "Ingin tahu rasa terlarangnya?"
+        },
+        {
+          "romaji": "yuigadokuson revelation kara wo nuga se",
+          "id": "Yuigadokuson revelation Lepaskan cangkangmu"
+        },
+        {
+          "romaji": "yuigadokuson revelation kara wo nuga se",
+          "id": "Yuigadokuson revelation Lepaskan cangkangmu"
+        },
+        {
+          "romaji": "aimai na risou risou wo naku se",
+          "id": "Cita-cita yang tidak jelas, singkirkan cita-cita"
+        },
+        {
+          "romaji": "ai wo shimese shimese imasu gu",
+          "id": "Tunjukkan cintamu, tunjukkan sekarang"
+        },
+        {
+          "romaji": "kowaga ranaide uso hatsukanai",
+          "id": "Jangan takut, jangan berbohong"
+        },
+        {
+          "romaji": "juu no oukan wo mise you",
+          "id": "Mari kita pamerkan sepuluh mahkota"
+        },
+        {
+          "romaji": "shinji ru mono yo subete yudanete",
+          "id": "Mereka yang beriman, menyerahkan segalanya"
+        },
+        {
+          "romaji": "koe wo age ru toki da",
+          "id": "Saatnya untuk berbicara"
+        },
+        {
+          "romaji": "yuigadokuson revelation kara wo nuga se",
+          "id": "Yuigadokuson revelation Lepaskan cangkangmu"
+        },
+        {
+          "romaji": "yuigadokuson revelation kara wo nuga se",
+          "id": "Yuigadokuson revelation Lepaskan cangkangmu"
+        },
+        {
+          "romaji": "aimai na risou risou wo naku se",
+          "id": "Cita-cita yang tidak jelas, singkirkan cita-cita"
+        },
+        {
+          "romaji": "ai wo shimese shimese imasu gu",
+          "id": "Tunjukkan cintamu, tunjukkan sekarang"
+        },
+        {
+          "romaji": "yuigadokuson revelation meizu mamani",
+          "id": "Yuiga Doson revelation Sesuai perintah"
+        },
+        {
+          "romaji": "yuigadokuson revelation meizu mamani",
+          "id": "Yuiga Doson revelation Sesuai perintah"
+        },
+        {
+          "romaji": "yuigadokuson revelation kara wo nuga se",
+          "id": "Yuigadokuson revelation Lepaskan cangkangmu"
+        },
+        {
+          "romaji": "yuigadokuson revelation kara wo nuga se",
+          "id": "Yuigadokuson revelation Lepaskan cangkangmu"
+        },
+        {
+          "romaji": "aimai na risou risou wo naku se",
+          "id": "Cita-cita yang tidak jelas, singkirkan cita-cita"
+        },
+        {
+          "romaji": "ai wo shimese shimese imasu gu",
+          "id": "Tunjukkan cintamu, tunjukkan sekarang"
+        },
+        {
+          "romaji": "aimai na risou risou wo naku se",
+          "id": "Cita-cita yang tidak jelas, singkirkan cita-cita"
+        },
+        {
+          "romaji": "ai wo shimese shimese imasu gu",
+          "id": "Tunjukkan cintamu, tunjukkan sekarang"
+        }
+      ]
+    },
+    {
+      "track": 9,
+      "title_original": "瞳の住人",
+      "title_romaji": "Hitomi no Juunin",
+      "lyrics": [
+        {
+          "romaji": "kazoe kirenai... demo sukoshi no saigetsu ha nagare",
+          "id": "Saya tidak dapat menghitungnya...tetapi beberapa tahun telah berlalu"
+        },
+        {
+          "romaji": "ittai kun no koto wodorekuraiwakatterunokana",
+          "id": "Seberapa banyak yang sebenarnya saya ketahui tentang Anda?"
+        },
+        {
+          "romaji": "yubisaki de chizu tadoruyounihaumakuikanaine",
+          "id": "Ini tidak berfungsi sebaik menelusuri peta dengan ujung jari Anda."
+        },
+        {
+          "romaji": "kizu iteiruyo fuan souna kao kakushi terukurai",
+          "id": "Aku menyadarinya, meski aku menyembunyikan wajah cemasku"
+        },
+        {
+          "romaji": "isogiashi no ashita heto teikou suruyouni",
+          "id": "Seolah menolak kesibukan hari esok"
+        },
+        {
+          "romaji": "kake mawatsu teitemo fushigi nakurai... kono mune ha kun wo egaku yo",
+          "id": "Meskipun aku berlarian, ini aneh... Peti ini menarikmu."
+        },
+        {
+          "romaji": "miage reba kagayaki ha iro asezu afure teita",
+          "id": "Saat aku melihat ke atas, cahayanya meluap tanpa memudar."
+        },
+        {
+          "romaji": "donna toki mo tera shiteruano taiyou noyouninattanara",
+          "id": "Andai saja aku bisa menjadi seperti matahari yang bersinar setiap saat"
+        },
+        {
+          "romaji": "mou sukoshi dake kun no nioi ni... daka reteitaina",
+          "id": "Aku ingin berada dalam aromamu sedikit lebih lama lagi."
+        },
+        {
+          "romaji": "soto no kuuki ni kubiwa wo hika re bokuha se wo muke ta",
+          "id": "Udara luar menarik kerah bajuku dan aku berbalik."
+        },
+        {
+          "romaji": "shiroku shin nda tameiki ni shira sareru toki wo",
+          "id": "Saat ketika aku diberitahu oleh desahan putih"
+        },
+        {
+          "romaji": "kurikaeshi nakarafuto omou nosa... naze bokuha kokoni iru ndarou?",
+          "id": "Ini sangat berulang sehingga tiba-tiba aku bertanya-tanya... kenapa aku ada di sini?"
+        },
+        {
+          "romaji": "sobaniitezutto kun no egao wo mitsu meteitai",
+          "id": "Aku ingin berada di sisimu dan menatap senyummu selamanya"
+        },
+        {
+          "romaji": "utsuri iku shunkan wosono hitomi ni sun deitai",
+          "id": "Saya ingin hidup di mata itu saat momen berubah"
+        },
+        {
+          "romaji": "dokomademo odaya kana shikisai niirodorareta",
+          "id": "Diwarnai dengan warna-warna tenang dimana-mana"
+        },
+        {
+          "romaji": "hitotsu no fuukeiga no naka yori sou youni toki wotometehoshii eien ni",
+          "id": "Aku ingin waktu berhenti, seolah-olah berada dalam lukisan pemandangan, selamanya."
+        },
+        {
+          "romaji": "sobaniitezutto kun no egao wo mitsu meteitai",
+          "id": "Aku ingin berada di sisimu dan menatap senyummu selamanya"
+        },
+        {
+          "romaji": "utsuri iku shunkan wosono hitomi ni sun deitai",
+          "id": "Saya ingin hidup di mata itu saat momen berubah"
+        },
+        {
+          "romaji": "itsuno nichi ka sen yakana kisetsu heto tsure dase tara",
+          "id": "Jika suatu hari nanti aku bisa membawamu pergi ke musim yang cerah"
+        },
+        {
+          "romaji": "yuki noyouni sora ni saku hana nomotohe... hana nomotohe",
+          "id": "Kepada bunga-bunga yang mekar di langit bagaikan salju... Kepada bunga-bunga"
+        }
+      ]
+    },
+    {
+      "track": 10,
+      "title_original": "Spirit dreams inside",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "I wake from a nightmare now",
+          "id": "I wake from a nightmare now"
+        },
+        {
+          "romaji": "In the day it haunts me",
+          "id": "In the day it haunts me"
+        },
+        {
+          "romaji": "It slowly tears me apart",
+          "id": "It slowly tears me apart"
+        },
+        {
+          "romaji": "With dreams of a distant love",
+          "id": "With dreams of a distant love"
+        },
+        {
+          "romaji": "I'm a wandering satellite",
+          "id": "I'm a wandering satellite"
+        },
+        {
+          "romaji": "Somewhere in the wasteland",
+          "id": "Somewhere in the wasteland"
+        },
+        {
+          "romaji": "I see you smiling at me",
+          "id": "I see you smiling at me"
+        },
+        {
+          "romaji": "A vision out of my dreams",
+          "id": "A vision out of my dreams"
+        },
+        {
+          "romaji": "Will everything change?",
+          "id": "Will everything change?"
+        },
+        {
+          "romaji": "Take the pain away",
+          "id": "Take the pain away"
+        },
+        {
+          "romaji": "Lead me with your light",
+          "id": "Lead me with your light"
+        },
+        {
+          "romaji": "Heading for the sun",
+          "id": "Heading for the sun"
+        },
+        {
+          "romaji": "Leave the sadness behind",
+          "id": "Leave the sadness behind"
+        },
+        {
+          "romaji": "Crossing oceans dry, yeah",
+          "id": "Crossing oceans dry, yeah"
+        },
+        {
+          "romaji": "My world spinning out of time",
+          "id": "My world spinning out of time"
+        },
+        {
+          "romaji": "Won't somebody stop me?",
+          "id": "Won't somebody stop me?"
+        },
+        {
+          "romaji": "I may be losing my way",
+          "id": "I may be losing my way"
+        },
+        {
+          "romaji": "Will you make it right?",
+          "id": "Will you make it right?"
+        },
+        {
+          "romaji": "Take the pain away",
+          "id": "Take the pain away"
+        },
+        {
+          "romaji": "Hear me as I cry",
+          "id": "Hear me as I cry"
+        },
+        {
+          "romaji": "Heading for the sun",
+          "id": "Heading for the sun"
+        },
+        {
+          "romaji": "Leave the sadness behind",
+          "id": "Leave the sadness behind"
+        },
+        {
+          "romaji": "Crossing oceans dry",
+          "id": "Crossing oceans dry"
+        },
+        {
+          "romaji": "Deep inside I go",
+          "id": "Deep inside I go"
+        },
+        {
+          "romaji": "Spirit dreams inside (the spirit dreams)",
+          "id": "Spirit dreams inside (the spirit dreams)"
+        },
+        {
+          "romaji": "Spirit dreams inside (inside)",
+          "id": "Spirit dreams inside (inside)"
+        },
+        {
+          "romaji": "What can I do, I ask?",
+          "id": "What can I do, I ask?"
+        },
+        {
+          "romaji": "There's nothing left to say",
+          "id": "There's nothing left to say"
+        },
+        {
+          "romaji": "What can I do, I ask?",
+          "id": "What can I do, I ask?"
+        },
+        {
+          "romaji": "There's nothing left to say",
+          "id": "There's nothing left to say"
+        },
+        {
+          "romaji": "Why am I here?",
+          "id": "Why am I here?"
+        },
+        {
+          "romaji": "Why am I lost?",
+          "id": "Why am I lost?"
+        },
+        {
+          "romaji": "Where is love?",
+          "id": "Where is love?"
+        },
+        {
+          "romaji": "Lead me with your light",
+          "id": "Lead me with your light"
+        },
+        {
+          "romaji": "Heading for the sun",
+          "id": "Heading for the sun"
+        },
+        {
+          "romaji": "Leave the sadness behind",
+          "id": "Leave the sadness behind"
+        },
+        {
+          "romaji": "Crossing oceans dry",
+          "id": "Crossing oceans dry"
+        },
+        {
+          "romaji": "Deep inside I go",
+          "id": "Deep inside I go"
+        },
+        {
+          "romaji": "Heading for the sun",
+          "id": "Heading for the sun"
+        },
+        {
+          "romaji": "Leave the sadness behind",
+          "id": "Leave the sadness behind"
+        },
+        {
+          "romaji": "Crossing oceans dry",
+          "id": "Crossing oceans dry"
+        },
+        {
+          "romaji": "Deep inside I go",
+          "id": "Deep inside I go"
+        },
+        {
+          "romaji": "Spirit dreams inside",
+          "id": "Spirit dreams inside"
+        },
+        {
+          "romaji": "Spirit dreams inside",
+          "id": "Spirit dreams inside"
+        },
+        {
+          "romaji": "Spirit dreams inside (deep inside I go)",
+          "id": "Spirit dreams inside (deep inside I go)"
+        },
+        {
+          "romaji": "Spirit dreams inside (deep inside I go)",
+          "id": "Spirit dreams inside (deep inside I go)"
+        },
+        {
+          "romaji": "Spirit dreams inside",
+          "id": "Spirit dreams inside"
+        },
+        {
+          "romaji": "Spirit dreams inside",
+          "id": "Spirit dreams inside"
+        }
+      ]
+    }
+  ]
+}

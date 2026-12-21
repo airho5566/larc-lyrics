@@ -1,0 +1,171 @@
+[
+  {
+    "id": "dune",
+    "title": "DUNE",
+    "year": "1993",
+    "type": "studio",
+    "track_count": 10,
+    "accent": [
+      "#c8a97e",
+      "#3d2c2e"
+    ],
+    "data_file": "./data/dune.json",
+    "cover": "./assets/covers/dune.webp"
+  },
+  {
+    "id": "tierra",
+    "title": "Tierra",
+    "year": "1994",
+    "type": "studio",
+    "track_count": 10,
+    "accent": [
+      "#d97757",
+      "#1e3a5f"
+    ],
+    "data_file": "./data/tierra.json",
+    "cover": "./assets/covers/tierra.webp"
+  },
+  {
+    "id": "heavenly",
+    "title": "heavenly",
+    "year": "1995",
+    "type": "studio",
+    "track_count": 10,
+    "accent": [
+      "#60a5fa",
+      "#1e293b"
+    ],
+    "data_file": "./data/heavenly.json",
+    "cover": "./assets/covers/heavenly.webp"
+  },
+  {
+    "id": "true",
+    "title": "True",
+    "year": "1996",
+    "type": "studio",
+    "track_count": 10,
+    "accent": [
+      "#38bdf8",
+      "#0f172a"
+    ],
+    "data_file": "./data/true.json",
+    "cover": "./assets/covers/true.webp"
+  },
+  {
+    "id": "heart",
+    "title": "HEART",
+    "year": "1998",
+    "type": "studio",
+    "track_count": 10,
+    "accent": [
+      "#f43f5e",
+      "#1c1917"
+    ],
+    "data_file": "./data/heart.json",
+    "cover": "./assets/covers/heart.webp"
+  },
+  {
+    "id": "ark",
+    "title": "ark",
+    "year": "1999",
+    "type": "studio",
+    "track_count": 11,
+    "accent": [
+      "#fb923c",
+      "#1e1b4b"
+    ],
+    "data_file": "./data/ark.json",
+    "cover": "./assets/covers/ark.webp"
+  },
+  {
+    "id": "ray",
+    "title": "ray",
+    "year": "1999",
+    "type": "studio",
+    "track_count": 11,
+    "accent": [
+      "#a855f7",
+      "#0f172a"
+    ],
+    "data_file": "./data/ray.json",
+    "cover": "./assets/covers/ray.webp"
+  },
+  {
+    "id": "real",
+    "title": "REAL",
+    "year": "2000",
+    "type": "studio",
+    "track_count": 11,
+    "accent": [
+      "#34d399",
+      "#064e3b"
+    ],
+    "data_file": "./data/real.json",
+    "cover": "./assets/covers/real.webp"
+  },
+  {
+    "id": "smile",
+    "title": "SMILE",
+    "year": "2004",
+    "type": "studio",
+    "track_count": 10,
+    "accent": [
+      "#facc15",
+      "#1f2937"
+    ],
+    "data_file": "./data/smile.json",
+    "cover": "./assets/covers/smile.webp"
+  },
+  {
+    "id": "awake",
+    "title": "AWAKE",
+    "year": "2005",
+    "type": "studio",
+    "track_count": 12,
+    "accent": [
+      "#e2e8f0",
+      "#334155"
+    ],
+    "data_file": "./data/awake.json",
+    "cover": "./assets/covers/awake.webp"
+  },
+  {
+    "id": "kiss",
+    "title": "KISS",
+    "year": "2007",
+    "type": "studio",
+    "track_count": 12,
+    "accent": [
+      "#ec4899",
+      "#1e1b4b"
+    ],
+    "data_file": "./data/kiss.json",
+    "cover": "./assets/covers/kiss.webp"
+  },
+  {
+    "id": "butterfly",
+    "title": "BUTTERFLY",
+    "year": "2012",
+    "type": "studio",
+    "track_count": 11,
+    "accent": [
+      "#22d3ee",
+      "#3b0764"
+    ],
+    "data_file": "./data/butterfly.json",
+    "cover": "./assets/covers/butterfly.webp"
+  },
+  {
+    "id": "singles",
+    "title": "Non-Album Singles",
+    "year": "2014–2026",
+    "type": "singles",
+    "track_count": 7,
+    "accent": [
+      "#ff4d6d",
+      "#4ea8de"
+    ],
+    "data_file": "./data/singles.json",
+    "cover": "./assets/covers/singles.webp"
+  }
+]

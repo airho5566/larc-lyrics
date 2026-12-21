@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#090d1a" />
+  <meta name="description" content="Koleksi offline diskografi lengkap dan lirik L'Arc~en~Ciel (Romaji & terjemahan Bahasa Indonesia)." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="L'Arc Lyrics" />
+  <title>L'Arc~en~Ciel — Lyrics Archive</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <div id="prismBg" class="prism-bg" aria-hidden="true">
+    <div class="prism-orb orb-1"></div>
+    <div class="prism-orb orb-2"></div>
+    <div class="prism-orb orb-3"></div>
+    <div class="prism-orb orb-4"></div>
+    <div class="prism-beams"></div>
+    <div id="hoverAura" class="hover-aura"></div>
+    <div class="prism-noise"></div>
+  </div>
+  <div id="ambientBg" class="ambient-bg" aria-hidden="true">
+    <div id="ambientBgImage" class="ambient-bg-image"></div>
+    <div class="ambient-bg-overlay"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button id="brandBtn" class="brand" type="button" aria-label="Kembali ke beranda">
+        <img src="./icons/icon.svg" alt="" class="brand-icon" width="34" height="34" />
+        <span class="brand-text">
+          <span class="brand-name">L'Arc~en~Ciel</span>
+          <span class="brand-sub">LYRICS ARCHIVE</span>
+        </span>
+      </button>
+
+      <div class="topbar-actions">
+        <span id="offlineStatus" class="status-pill" title="Status penyimpanan offline">
+          <span class="status-dot"></span>
+          <span class="status-label">Memuat...</span>
+        </span>
+        <button id="favFilterBtn" class="icon-btn" type="button" aria-pressed="false" title="Tampilkan lagu favorit">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+          <span id="favCount" class="fav-badge" hidden>0</span>
+        </button>
+        <button id="backupBtn" class="icon-btn" type="button" title="Backup &amp; Edit Lirik (Export / Import JSON)" aria-haspopup="dialog" aria-controls="backupModal">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+          </svg>
+          <span id="editsBadge" class="fav-badge edits-badge" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HOME VIEW -->
+    <section id="homeView" class="view active" aria-label="Diskografi L'Arc~en~Ciel">
+      <div class="hero">
+        <h1 class="hero-title">
+          Discography <span class="rainbow-text">&amp; Lyrics</span>
+        </h1>
+        <p class="hero-desc">
+          12 Album Studio &amp; Non-Album Singles (1993–2026) dengan lirik Romaji &amp; terjemahan Bahasa Indonesia. 100% offline-ready.
+        </p>
+
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input
+            id="searchInput"
+            type="search"
+            class="search-input"
+            placeholder="Cari album, judul lagu, atau lirik..."
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button id="clearSearchBtn" class="clear-search" type="button" hidden aria-label="Hapus pencarian">✕</button>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Kategori diskografi">
+          <button class="tab-btn active" type="button" data-filter="all" role="tab" aria-selected="true">Semua</button>
+          <button class="tab-btn" type="button" data-filter="studio" role="tab" aria-selected="false">Album Studio (12)</button>
+          <button class="tab-btn" type="button" data-filter="singles" role="tab" aria-selected="false">Non-Album Singles</button>
+          <button class="tab-btn" type="button" data-filter="favorites" role="tab" aria-selected="false">Favorit</button>
+        </div>
+      </div>
+
+      <div id="searchResultsSection" class="section-block" hidden>
+        <div class="section-head">
+          <h2 id="searchResultsTitle" class="section-title">Hasil Pencarian</h2>
+          <span id="searchResultsCount" class="section-meta"></span>
+        </div>
+        <div id="searchResultsList" class="track-list"></div>
+      </div>
+
+      <div id="favoritesSection" class="section-block" hidden>
+        <div class="section-head">
+          <h2 class="section-title">Lagu Favorit</h2>
+          <span id="favoritesMeta" class="section-meta"></span>
+        </div>
+        <div id="favoritesList" class="track-list"></div>
+      </div>
+
+      <div id="studioSection" class="section-block">
+        <div class="section-head">
+          <h2 class="section-title">Studio Albums</h2>
+          <span class="section-meta">1993–2012 · 12 Album</span>
+        </div>
+        <div id="studioGrid" class="album-grid"></div>
+      </div>
+
+      <div id="singlesSection" class="section-block">
+        <div class="section-head">
+          <h2 class="section-title">Non-Album Singles</h2>
+          <span class="section-meta">2014–2026</span>
+        </div>
+        <div id="singlesGrid" class="album-grid singles-grid"></div>
+      </div>
+    </section>
+
+    <!-- ALBUM VIEW -->
+    <section id="albumView" class="view" aria-label="Daftar lagu album" hidden>
+      <button id="backToHomeBtn" class="back-btn" type="button">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6"/>
+        </svg>
+        <span>Semua Diskografi</span>
+      </button>
+
+      <div id="albumHero" class="album-hero"></div>
+
+      <div class="section-block">
+        <div class="section-head">
+          <h2 class="section-title">Daftar Lagu</h2>
+          <span id="albumTrackMeta" class="section-meta"></span>
+        </div>
+        <div id="albumTrackList" class="track-list"></div>
+      </div>
+    </section>
+
+    <!-- LYRICS VIEW -->
+    <section id="lyricsView" class="view" aria-label="Pembaca lirik" hidden>
+      <div class="reader-nav">
+        <button id="backToAlbumBtn" class="back-btn" type="button">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"/>
+          </svg>
+          <span id="backToAlbumLabel">Kembali ke Album</span>
+        </button>
+
+        <button id="lyricFavBtn" class="fav-toggle-btn" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+          <span id="lyricFavLabel">Favorit</span>
+        </button>
+      </div>
+
+      <article class="lyrics-card">
+        <header id="lyricsHeader" class="lyrics-header"></header>
+
+        <div class="reader-toolbar" role="toolbar" aria-label="Kontrol tampilan lirik">
+          <div class="toolbar-left">
+            <button id="toggleTranslationBtn" class="toolbar-btn active" type="button" aria-pressed="true">
+              <span>Terjemahan ID</span>
+            </button>
+            <button id="editLyricsBtn" class="toolbar-btn edit-trigger-btn" type="button" aria-pressed="false">
+              <span>Edit Lirik</span>
+            </button>
+          </div>
+          <div class="font-controls" aria-label="Ukuran huruf">
+            <button id="fontDownBtn" class="toolbar-btn" type="button" title="Perkecil huruf">A−</button>
+            <span id="fontSizeLabel" class="font-size-label">100%</span>
+            <button id="fontUpBtn" class="toolbar-btn" type="button" title="Perbesar huruf">A+</button>
+          </div>
+        </div>
+
+        <div id="editBar" class="edit-bar" hidden>
+          <div class="edit-bar-info">
+            Mode edit aktif — perubahan disimpan lokal di perangkat (<code>localStorage</code>).
+          </div>
+          <div class="edit-bar-actions">
+            <button id="addLineBtn" class="toolbar-btn" type="button">+ Baris</button>
+            <button id="resetEditsBtn" class="toolbar-btn danger-btn" type="button">Reset ke Default</button>
+            <button id="cancelEditsBtn" class="toolbar-btn" type="button">Batal</button>
+            <button id="saveEditsBtn" class="toolbar-btn primary-btn" type="button">Simpan</button>
+          </div>
+        </div>
+
+        <div id="lyricsBody" class="lyrics-body"></div>
+
+        <footer class="track-pager">
+          <button id="prevTrackBtn" class="pager-btn" type="button">
+            <span class="pager-dir">← Sebelumnya</span>
+            <span id="prevTrackTitle" class="pager-title">—</span>
+          </button>
+          <button id="nextTrackBtn" class="pager-btn pager-next" type="button">
+            <span class="pager-dir">Berikutnya →</span>
+            <span id="nextTrackTitle" class="pager-title">—</span>
+          </button>
+        </footer>
+      </article>
+    </section>
+  </main>
+
+  <!-- Backup / Settings Modal -->
+  <div id="backupModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="backupModalTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="backupModalTitle" class="modal-title">Pengaturan &amp; Backup Koreksi Lirik</h2>
+        <button id="closeBackupModalBtn" class="modal-close" type="button" aria-label="Tutup">✕</button>
+      </div>
+      <p class="modal-desc">
+        Semua koreksi lirik tersimpan secara offline di perangkat ini. Gunakan tombol di bawah untuk memindahkan atau mencadangkan koreksi antar perangkat.
+      </p>
+      <div class="modal-stat">
+        <span>Lagu yang telah dikoreksi:</span>
+        <strong id="editedSongsCount">0 lagu</strong>
+      </div>
+      <div class="modal-actions">
+        <button id="exportEditsBtn" class="modal-btn primary" type="button">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>Export Edits (JSON)</span>
+        </button>
+        <button id="importEditsBtn" class="modal-btn" type="button">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="17 8 12 3 7 8"/>
+            <line x1="12" y1="3" x2="12" y2="15"/>
+          </svg>
+          <span>Import Edits (JSON)</span>
+        </button>
+        <input id="importFileInput" type="file" accept=".json,application/json" hidden />
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <footer class="site-footer">
+    <p>L'Arc~en~Ciel Lyrics Archive · PWA Offline-Ready</p>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

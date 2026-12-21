@@ -1,0 +1,1342 @@
+{
+  "id": "tierra",
+  "title": "Tierra",
+  "year": "1994",
+  "type": "studio",
+  "tracks": [
+    {
+      "track": 1,
+      "title_original": "In the Air",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "me wo toji ta kun ha",
+          "id": "Anda menutup mata Anda"
+        },
+        {
+          "romaji": "se ni sasa tta naifu wo hane ni nise",
+          "id": "Pisau yang tertancap di punggungku menyerupai bulu"
+        },
+        {
+          "romaji": "ima, daichi wo keru",
+          "id": "tendang bumi sekarang"
+        },
+        {
+          "romaji": "sora ha hate shinaku sumi kitta ao wotataeru",
+          "id": "Langit berwarna biru jernih tanpa henti"
+        },
+        {
+          "romaji": "hate shinaku... hate shinaku",
+          "id": "Tanpa henti... Tanpa henti"
+        },
+        {
+          "romaji": "kun wo nando mohizamazukaseta",
+          "id": "Aku membuatmu berlutut berkali-kali"
+        },
+        {
+          "romaji": "kono daichi ni kuchizuke shite",
+          "id": "cium bumi ini"
+        },
+        {
+          "romaji": "zawamekini fusai da mimi wosumaseba",
+          "id": "Jika aku menutup telinga terhadap kebisingan,"
+        },
+        {
+          "romaji": "wakaru darou subeteno mono no kokyuu ga",
+          "id": "Anda akan memahami bahwa pernapasan adalah segala sesuatu"
+        },
+        {
+          "romaji": "sora ha hate shinaku sumi kitta ao wotataeru",
+          "id": "Langit berwarna biru jernih tanpa henti"
+        },
+        {
+          "romaji": "hate shinaku... hate shinaku",
+          "id": "Tanpa henti... Tanpa henti"
+        },
+        {
+          "romaji": "You fly over the earth",
+          "id": "You fly over the earth"
+        },
+        {
+          "romaji": "sorewotada mitsu meteru",
+          "id": "hanya menatapnya"
+        },
+        {
+          "romaji": "You fly over the earth",
+          "id": "You fly over the earth"
+        },
+        {
+          "romaji": "Can't you see I am tied to the ground",
+          "id": "Can't you see I am tied to the ground"
+        },
+        {
+          "romaji": "sora he ochi te iku",
+          "id": "jatuh ke langit"
+        },
+        {
+          "romaji": "soko nashi no sora heto fukaku ochi te iku",
+          "id": "Jatuh jauh ke langit tanpa dasar"
+        },
+        {
+          "romaji": "soshite kumo wo kun ha tsukamu... tsukamu!",
+          "id": "Dan Anda ambil awan itu... Ambillah!"
+        },
+        {
+          "romaji": "You fly over the earth",
+          "id": "You fly over the earth"
+        },
+        {
+          "romaji": "sorewotada mitsu meteru",
+          "id": "hanya menatapnya"
+        },
+        {
+          "romaji": "You fly over the earth",
+          "id": "You fly over the earth"
+        },
+        {
+          "romaji": "Can't you see I am tied to the ground",
+          "id": "Can't you see I am tied to the ground"
+        },
+        {
+          "romaji": "You fly over the earth",
+          "id": "You fly over the earth"
+        },
+        {
+          "romaji": "yagate sora ni toke teku",
+          "id": "Itu akan segera larut ke langit"
+        },
+        {
+          "romaji": "You're floating in the air",
+          "id": "You're floating in the air"
+        },
+        {
+          "romaji": "bokuha sorewotada mitsu metamama",
+          "id": "Aku hanya menatapnya"
+        },
+        {
+          "romaji": "tachi tsukushiteiru",
+          "id": "berdiri diam"
+        }
+      ]
+    },
+    {
+      "track": 2,
+      "title_original": "All Dead",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "It's time to fall",
+          "id": "It's time to fall"
+        },
+        {
+          "romaji": "It's time to say goodbye",
+          "id": "It's time to say goodbye"
+        },
+        {
+          "romaji": "I wish you're gone",
+          "id": "I wish you're gone"
+        },
+        {
+          "romaji": "I wish you're all dead",
+          "id": "I wish you're all dead"
+        },
+        {
+          "romaji": "kie nai omoi",
+          "id": "Perasaan yang tidak akan hilang"
+        },
+        {
+          "romaji": "I wish you're all dead",
+          "id": "I wish you're all dead"
+        },
+        {
+          "romaji": "It's time to fall",
+          "id": "It's time to fall"
+        },
+        {
+          "romaji": "It's time to say goodbye",
+          "id": "It's time to say goodbye"
+        },
+        {
+          "romaji": "I wish you're gone",
+          "id": "I wish you're gone"
+        },
+        {
+          "romaji": "I wish you're all dead",
+          "id": "I wish you're all dead"
+        },
+        {
+          "romaji": "onaji kizuato wotsuke onaji kutsuu wo",
+          "id": "Bekas luka yang sama, rasa sakit yang sama"
+        },
+        {
+          "romaji": "kare nimo atae teagetai",
+          "id": "Aku ingin memberikannya juga padanya"
+        },
+        {
+          "romaji": "nuke dase nai akumu wo imasu gu",
+          "id": "Mimpi buruk yang tidak bisa aku hindari saat ini"
+        },
+        {
+          "romaji": "kare nimo atae teagetai",
+          "id": "Aku ingin memberikannya juga padanya"
+        },
+        {
+          "romaji": "kuruisouna kyoufu wo nando mo",
+          "id": "Seringkali saya merasa seperti saya akan takut"
+        },
+        {
+          "romaji": "kanawa nu negai",
+          "id": "Sebuah keinginan yang tidak terpenuhi"
+        },
+        {
+          "romaji": "Say so long",
+          "id": "Say so long"
+        },
+        {
+          "romaji": "jiyuu wo ubatsu ta anata ni",
+          "id": "Untukmu yang merampas kebebasanku"
+        },
+        {
+          "romaji": "sukoshi mo kie nai itami ha",
+          "id": "Rasa sakit yang tidak kunjung hilang sama sekali"
+        },
+        {
+          "romaji": "itsumade tsuzuku noka oshie te",
+          "id": "beritahu saya berapa lama itu akan bertahan"
+        },
+        {
+          "romaji": "sukoshi mo kie nai satsui ni",
+          "id": "Niat membunuh tidak akan hilang sedikit pun"
+        },
+        {
+          "romaji": "nayama sareteiruto tsutae te",
+          "id": "katakan padaku kamu merasa terganggu"
+        },
+        {
+          "romaji": "It's time to fall",
+          "id": "It's time to fall"
+        },
+        {
+          "romaji": "It's time to say goodbye",
+          "id": "It's time to say goodbye"
+        },
+        {
+          "romaji": "I wish you're gone",
+          "id": "I wish you're gone"
+        },
+        {
+          "romaji": "I wish you're all dead",
+          "id": "I wish you're all dead"
+        },
+        {
+          "romaji": "All",
+          "id": "All"
+        },
+        {
+          "romaji": "All",
+          "id": "All"
+        },
+        {
+          "romaji": "Dead",
+          "id": "Dead"
+        },
+        {
+          "romaji": "Dead",
+          "id": "Dead"
+        },
+        {
+          "romaji": "All dead",
+          "id": "All dead"
+        }
+      ]
+    },
+    {
+      "track": 3,
+      "title_original": "Blame",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "mou ichido ano futatsu ni wakare ta michi he",
+          "id": "Sekali lagi di jalan dua arah itu"
+        },
+        {
+          "romaji": "modore rutoshite kun ni",
+          "id": "Kepadamu jika aku bisa kembali"
+        },
+        {
+          "romaji": "furena ide mayowa zukono michi wo erabe ruka",
+          "id": "Bisakah kamu memilih jalan ini tanpa ragu-ragu tanpa menyentuhku?"
+        },
+        {
+          "romaji": "wakara naikeredo",
+          "id": "Meskipun saya tidak mengerti"
+        },
+        {
+          "romaji": "boku ga okashi ta tsumi ha hada wo kiru yori",
+          "id": "Kejahatan yang saya lakukan lebih dari sekedar memotong kulit saya."
+        },
+        {
+          "romaji": "fukai ato wo nokoshita",
+          "id": "meninggalkan bekas yang mendalam"
+        },
+        {
+          "romaji": "dakedo kami deare seme sasehashinai",
+          "id": "Tapi Tuhan pun tidak akan membiarkanku menyalahkanmu."
+        },
+        {
+          "romaji": "ano tokino youni",
+          "id": "seperti saat itu"
+        },
+        {
+          "romaji": "mune no oku ni tsuki sasa ttamamano",
+          "id": "Itu menempel jauh di dadaku"
+        },
+        {
+          "romaji": "joukei ga nuke nai",
+          "id": "Saya tidak bisa melupakan kejadian itu"
+        },
+        {
+          "romaji": "iki ga dekizu ikuramogaitemitemo",
+          "id": "Aku tidak bisa bernapas, sekeras apa pun aku berusaha"
+        },
+        {
+          "romaji": "Please don't blame it on me",
+          "id": "Please don't blame it on me"
+        },
+        {
+          "romaji": "soreha boku nokono sokuseki wotadoreba daremo ga wakaru darou",
+          "id": "Siapa pun yang mengikuti jejak saya akan memahami hal itu."
+        },
+        {
+          "romaji": "hate nai kutsuu ni hizuma reta",
+          "id": "Dipelintir oleh rasa sakit yang tak ada habisnya"
+        },
+        {
+          "romaji": "sokuseki wotadoreba",
+          "id": "Jika Anda mengikuti jejaknya"
+        },
+        {
+          "romaji": "kun wo ima mo omou nichi々ga",
+          "id": "Hari-hari ketika aku masih memikirkanmu"
+        },
+        {
+          "romaji": "boku no subete datoshitemo",
+          "id": "Meski itu segalanya bagiku"
+        },
+        {
+          "romaji": "itsuka toki ga hiza wo kakae ta",
+          "id": "Suatu hari nanti, waktu terus berjalan"
+        },
+        {
+          "romaji": "boku wo tsure teyukuyo",
+          "id": "kamu akan membawaku"
+        },
+        {
+          "romaji": "mune no oku ni tsuki sasa ttamamano",
+          "id": "Itu menempel jauh di dadaku"
+        },
+        {
+          "romaji": "joukei ga nuke nai",
+          "id": "Saya tidak bisa melupakan kejadian itu"
+        },
+        {
+          "romaji": "iki ga dekizu ikuramogaitemitemo",
+          "id": "Aku tidak bisa bernapas, sekeras apa pun aku berusaha"
+        },
+        {
+          "romaji": "Please don't blame it on me",
+          "id": "Please don't blame it on me"
+        },
+        {
+          "romaji": "kun wo ima mo omou nichi々ga",
+          "id": "Hari-hari ketika aku masih memikirkanmu"
+        },
+        {
+          "romaji": "boku no subete datoshitemo",
+          "id": "Meski itu segalanya bagiku"
+        },
+        {
+          "romaji": "itsuka toki ga hiza wo kakae ta",
+          "id": "Suatu hari nanti, waktu terus berjalan"
+        },
+        {
+          "romaji": "boku wo tsure teyukuyo",
+          "id": "kamu akan membawaku"
+        },
+        {
+          "romaji": "tsumi wo kazoe kura su nichi々ga",
+          "id": "Hari-hari yang kujalani menghitung dosa-dosaku"
+        },
+        {
+          "romaji": "boku no subete datoshitemo",
+          "id": "Meski itu segalanya bagiku"
+        },
+        {
+          "romaji": "yoru wo odori tsuzuke rudarou",
+          "id": "Aku akan terus menari sepanjang malam"
+        }
+      ]
+    },
+    {
+      "track": 4,
+      "title_original": "Wind of Gold",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "minare ta machinami mi tasogare kagayaku",
+          "id": "Pemandangan kota yang familiar bersinar di senja hari"
+        },
+        {
+          "romaji": "kuchibue kaze ni nose te todoke yo anata nomotohe",
+          "id": "Memberikannya kepadamu dengan angin bersiul"
+        },
+        {
+          "romaji": "tooku de kuroku takaku kemuri wo age teita",
+          "id": "Asap hitam membubung tinggi di kejauhan."
+        },
+        {
+          "romaji": "honoo ha moe tsuki taiyou ga anata wo tsure tekuru",
+          "id": "Nyala api padam dan matahari membawamu"
+        },
+        {
+          "romaji": "haruka na ieji mo yurarete takanaru mune",
+          "id": "Bahkan dalam perjalanan jauh pulang, jantungku berdebar kencang"
+        },
+        {
+          "romaji": "Wind of gold hoo wo nade te",
+          "id": "Wind of gold Usap pipiku"
+        },
+        {
+          "romaji": "hayaku ashita ninare",
+          "id": "Cepatlah besok"
+        },
+        {
+          "romaji": "yuuhi ni tera sarete kage hatotemo nagaku",
+          "id": "Diterangi matahari terbenam, bayangannya sangat panjang"
+        },
+        {
+          "romaji": "ikutsumo kasanari yoru ha otozure ru",
+          "id": "Banyak hal yang tumpang tindih dan malam pun tiba"
+        },
+        {
+          "romaji": "tokei wo hayame tai anata ni ae rumade",
+          "id": "Aku ingin mempercepat waktu sampai aku bisa bertemu denganmu"
+        },
+        {
+          "romaji": "daichi yomaware sukoshi demo hayaku",
+          "id": "Bumi yang terkasih, sesegera mungkin"
+        },
+        {
+          "romaji": "yomigaeru ano natsu no nichi",
+          "id": "Hari musim panas itu hidup kembali"
+        },
+        {
+          "romaji": "tooku hanare te iku nagai anata no kage",
+          "id": "Bayangan panjangmu pergi jauh"
+        },
+        {
+          "romaji": "naki nagaraitsumademo mitsu meteita",
+          "id": "Aku menatapmu selamanya sambil menangis"
+        },
+        {
+          "romaji": "tokei wo hayame tai anata ni ae rumade",
+          "id": "Aku ingin mempercepat waktu sampai aku bisa bertemu denganmu"
+        },
+        {
+          "romaji": "daichi yomaware sukoshi demo hayaku",
+          "id": "Bumi yang terkasih, sesegera mungkin"
+        },
+        {
+          "romaji": "...honoo ha moe tsuki",
+          "id": "...apinya padam"
+        },
+        {
+          "romaji": "minare ta machinami mi tasogare kagayaku",
+          "id": "Pemandangan kota yang familiar bersinar di senja hari"
+        },
+        {
+          "romaji": "Wind of gold...",
+          "id": "Wind of gold..."
+        },
+        {
+          "romaji": "Wind of gold...",
+          "id": "Wind of gold..."
+        }
+      ]
+    },
+    {
+      "track": 5,
+      "title_original": "Blurry Eyes",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "tooku no kaze wo",
+          "id": "angin yang jauh"
+        },
+        {
+          "romaji": "mini matou",
+          "id": "memakainya"
+        },
+        {
+          "romaji": "anata niha",
+          "id": "Untukmu"
+        },
+        {
+          "romaji": "todoka nai",
+          "id": "Itu tidak mencapai"
+        },
+        {
+          "romaji": "kotoba nabete mitemo",
+          "id": "Bahkan jika aku menyusun kata-katanya"
+        },
+        {
+          "romaji": "mata shisen ha doko ka",
+          "id": "Dimana pandanganmu lagi?"
+        },
+        {
+          "romaji": "mado no mukou",
+          "id": "di luar jendela"
+        },
+        {
+          "romaji": "kawa ranai",
+          "id": "Tidak berubah"
+        },
+        {
+          "romaji": "rai e ha",
+          "id": "Yorie adalah"
+        },
+        {
+          "romaji": "tsuzui teiru",
+          "id": "berlanjut"
+        },
+        {
+          "romaji": "ano nichi々sae",
+          "id": "Bahkan pada hari-hari itu"
+        },
+        {
+          "romaji": "kumotsu te...",
+          "id": "mendung..."
+        },
+        {
+          "romaji": "kago no nakano",
+          "id": "di dalam kandang"
+        },
+        {
+          "romaji": "tori noyouna",
+          "id": "seperti burung"
+        },
+        {
+          "romaji": "utsuro na meni",
+          "id": "Dengan mata kosong"
+        },
+        {
+          "romaji": "furete iru gogo no",
+          "id": "sore hari yang menyentuh"
+        },
+        {
+          "romaji": "hizashi hamarude",
+          "id": "Sinar matahari itu seperti"
+        },
+        {
+          "romaji": "anata wo soto he",
+          "id": "membawamu keluar"
+        },
+        {
+          "romaji": "sasou",
+          "id": "mengundang"
+        },
+        {
+          "romaji": "hikari",
+          "id": "ringan"
+        },
+        {
+          "romaji": "kawa ranai",
+          "id": "Tidak berubah"
+        },
+        {
+          "romaji": "rai e ha",
+          "id": "Yorie adalah"
+        },
+        {
+          "romaji": "tsuzui teiru",
+          "id": "berlanjut"
+        },
+        {
+          "romaji": "ano nichi々sae",
+          "id": "Bahkan pada hari-hari itu"
+        },
+        {
+          "romaji": "kumotsu te",
+          "id": "Cuacanya mendung"
+        },
+        {
+          "romaji": "shimau",
+          "id": "Singkirkan itu"
+        },
+        {
+          "romaji": "meguri kuru tokini",
+          "id": "Ketika saya datang"
+        },
+        {
+          "romaji": "yakusoku wo ubawa resou",
+          "id": "Aku merasa janjiku akan diingkari"
+        },
+        {
+          "romaji": "kono ryoute sashi nobetemo",
+          "id": "Meski aku mengulurkan kedua tanganku"
+        },
+        {
+          "romaji": "kokoroha hanare te",
+          "id": "Hatiku jauh"
+        },
+        {
+          "romaji": "Why do you stare at the sky",
+          "id": "Why do you stare at the sky"
+        },
+        {
+          "romaji": "With your blurry eyes?",
+          "id": "With your blurry eyes?"
+        },
+        {
+          "romaji": "meguri kuru kisetsu ni",
+          "id": "Di musim-musim mendatang"
+        },
+        {
+          "romaji": "yakusoku wo ubawa resou",
+          "id": "Aku merasa janjiku akan diingkari"
+        },
+        {
+          "romaji": "kono ryoute sashi nobetemo",
+          "id": "Meski aku mengulurkan kedua tanganku"
+        },
+        {
+          "romaji": "kokoroha hanare te",
+          "id": "Hatiku jauh"
+        },
+        {
+          "romaji": "meguri kuru kisetsu ni",
+          "id": "Di musim-musim mendatang"
+        },
+        {
+          "romaji": "taisetsu na nin hamou...",
+          "id": "Orang penting sudah..."
+        },
+        {
+          "romaji": "furimui tasono hitomi ni",
+          "id": "Ke mata itu ketika aku berbalik"
+        },
+        {
+          "romaji": "chiisa na tameiki",
+          "id": "desahan kecil"
+        },
+        {
+          "romaji": "(Your blurry eyes) your blurry eyes",
+          "id": "(Your blurry eyes) your blurry eyes"
+        },
+        {
+          "romaji": "(Your blurry eyes) kokoroha",
+          "id": "(Your blurry eyes) Hatinya"
+        },
+        {
+          "romaji": "(Your blurry eyes) hanare te",
+          "id": "(Your blurry eyes) Jauh"
+        },
+        {
+          "romaji": "(Your blurry eyes) yuku",
+          "id": "(Your blurry eyes) Ayo"
+        }
+      ]
+    },
+    {
+      "track": 6,
+      "title_original": "Inner Core",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "The soul says \"welcome to the inner core\"",
+          "id": "The soul says \"welcome to the inner core\""
+        },
+        {
+          "romaji": "\"Inner core\"",
+          "id": "\"Inner core\""
+        },
+        {
+          "romaji": "The soul says \"welcome to the inner core\"",
+          "id": "The soul says \"welcome to the inner core\""
+        },
+        {
+          "romaji": "\"Inner core of myself\"",
+          "id": "\"Inner core of myself\""
+        },
+        {
+          "romaji": "(kun niha hajimari mo owari monai",
+          "id": "(Anda tidak memiliki awal dan akhir."
+        },
+        {
+          "romaji": "shi ha nama deari nama ha shi da",
+          "id": "kematian adalah hidup dan hidup adalah kematian"
+        },
+        {
+          "romaji": "kun ga mita kotomonai ai wo shinji ruyouni",
+          "id": "Seperti mempercayai cinta yang belum pernah Anda lihat"
+        },
+        {
+          "romaji": "ishiki ha sonzai suru",
+          "id": "kesadaran itu ada"
+        },
+        {
+          "romaji": "eien ni)",
+          "id": "selamanya)"
+        },
+        {
+          "romaji": "hizume rarete fuyuu suru gensei okasu sono koe ni",
+          "id": "Terhadap suara terdistorsi dan melayang yang menyerang dunia ini"
+        },
+        {
+          "romaji": "kakuse nu tomadoi wo warau kareha watashi nanoka",
+          "id": "Apakah aku yang menertawakan kebingunganku yang tidak kusembunyikan?"
+        },
+        {
+          "romaji": "Oh, where is my body, where is it?",
+          "id": "Oh, where is my body, where is it?"
+        },
+        {
+          "romaji": "shinji teta sekai no kara ga haga sareru",
+          "id": "Cangkang dunia yang saya yakini telah terkelupas"
+        },
+        {
+          "romaji": "sen oku no sokuseki ga menomae ni hiroga ru",
+          "id": "Seratus miliar jejak kaki tersebar di depan mataku"
+        },
+        {
+          "romaji": "The real truth I realize",
+          "id": "The real truth I realize"
+        },
+        {
+          "romaji": "soreha kotoba wo koe ta",
+          "id": "itu melampaui kata-kata"
+        },
+        {
+          "romaji": "I realize",
+          "id": "I realize"
+        },
+        {
+          "romaji": "\"nanika\"wo imi suru",
+          "id": "berarti \"sesuatu\""
+        },
+        {
+          "romaji": "The real truth I realize",
+          "id": "The real truth I realize"
+        },
+        {
+          "romaji": "soreha ryouiki wo koe ta",
+          "id": "itu melampaui batasnya"
+        },
+        {
+          "romaji": "I realize",
+          "id": "I realize"
+        },
+        {
+          "romaji": "\"jiko\"wo imi suru",
+          "id": "berarti \"diri\""
+        },
+        {
+          "romaji": "Where is my body, where is it?",
+          "id": "Where is my body, where is it?"
+        },
+        {
+          "romaji": "karui gen'un noato tadayou karadani",
+          "id": "Tubuhku melayang setelah sedikit pusing."
+        },
+        {
+          "romaji": "kioku no kouzui ga chokusetsu nagare komu",
+          "id": "Banjir kenangan mengalir langsung ke dalam diriku."
+        },
+        {
+          "romaji": "The real truth I realize",
+          "id": "The real truth I realize"
+        },
+        {
+          "romaji": "soreha kotoba wo koe ta",
+          "id": "itu melampaui kata-kata"
+        },
+        {
+          "romaji": "I realize",
+          "id": "I realize"
+        },
+        {
+          "romaji": "\"nanika\"wo imi suru",
+          "id": "berarti \"sesuatu\""
+        },
+        {
+          "romaji": "The real truth I realize",
+          "id": "The real truth I realize"
+        },
+        {
+          "romaji": "soreha ryouiki wo koe ta",
+          "id": "itu melampaui batasnya"
+        },
+        {
+          "romaji": "I realize",
+          "id": "I realize"
+        },
+        {
+          "romaji": "\"jiko\"wo imi suru",
+          "id": "berarti \"diri\""
+        },
+        {
+          "romaji": "Oh, my body is unnecessary",
+          "id": "Oh, my body is unnecessary"
+        },
+        {
+          "romaji": "I realize",
+          "id": "I realize"
+        },
+        {
+          "romaji": "My soul says",
+          "id": "My soul says"
+        },
+        {
+          "romaji": "My soul says",
+          "id": "My soul says"
+        },
+        {
+          "romaji": "(kun niha hajimari mo owari monai",
+          "id": "(Anda tidak memiliki awal dan akhir."
+        },
+        {
+          "romaji": "shi ha nama deari nama ha shi da",
+          "id": "kematian adalah hidup dan hidup adalah kematian"
+        },
+        {
+          "romaji": "mirai mo kako mo imi womotanai",
+          "id": "Masa depan dan masa lalu tidak ada artinya"
+        },
+        {
+          "romaji": "kun ga mita kotomonai ai wo shinji ruyouni",
+          "id": "Seperti mempercayai cinta yang belum pernah Anda lihat"
+        },
+        {
+          "romaji": "ishiki ha sonzai suru",
+          "id": "kesadaran itu ada"
+        },
+        {
+          "romaji": "eien ni)",
+          "id": "selamanya)"
+        }
+      ]
+    },
+    {
+      "track": 7,
+      "title_original": "眠りによせて",
+      "title_romaji": "Nemuri ni Yosete",
+      "lyrics": [
+        {
+          "romaji": "mezame ha hizashi no itazura",
+          "id": "Bangun adalah lelucon dari sinar matahari"
+        },
+        {
+          "romaji": "kioku ga mado kara sotto suri yotsu te kita kara",
+          "id": "Kenangan dengan lembut merayap masuk melalui jendela"
+        },
+        {
+          "romaji": "mata me wo toji ta",
+          "id": "Aku menutup mataku lagi"
+        },
+        {
+          "romaji": "odaya kana nami ni mamora rete nemuru watashi ha",
+          "id": "Saya tidur dilindungi oleh ombak yang lembut"
+        },
+        {
+          "romaji": "yuri kago niyurariyurarete tadayotsu teiru",
+          "id": "Mengambang dalam buaian"
+        },
+        {
+          "romaji": "hikari wonazeka machi nagara",
+          "id": "Sambil entah bagaimana menunggu lampu menyala"
+        },
+        {
+          "romaji": "toumei na yume ni nemuru",
+          "id": "tidur dalam mimpi transparan"
+        },
+        {
+          "romaji": "Pulling back the hands of time",
+          "id": "Pulling back the hands of time"
+        },
+        {
+          "romaji": "koware teshimatta watashi ha yume ni nemuru",
+          "id": "Aku hancur dan tidur dalam mimpi"
+        },
+        {
+          "romaji": "To the land of the purest",
+          "id": "To the land of the purest"
+        },
+        {
+          "romaji": "itami ga yawara gumade oko sanaide",
+          "id": "Jangan bangunkan aku sampai rasa sakitnya mereda"
+        },
+        {
+          "romaji": "aa taema nakutsuzuku kodou ni",
+          "id": "Ah, detak jantung yang konstan"
+        },
+        {
+          "romaji": "yasashiku daka reteiru",
+          "id": "dipegang dengan lembut"
+        },
+        {
+          "romaji": "sono komoriuta ha yagate hayama ri",
+          "id": "Lagu pengantar tidur itu akan segera menjadi lebih cepat"
+        },
+        {
+          "romaji": "zawameku nami no naka",
+          "id": "Dalam gemerisik ombak"
+        },
+        {
+          "romaji": "tooku de watashi wo yobu koe ga kiko eta",
+          "id": "Aku mendengar suara memanggilku dari kejauhan"
+        },
+        {
+          "romaji": "toumei na yume ni nemuru",
+          "id": "tidur dalam mimpi transparan"
+        },
+        {
+          "romaji": "Pulling back the hands of time",
+          "id": "Pulling back the hands of time"
+        },
+        {
+          "romaji": "koware teshimatta watashi ha yume ni nemuru",
+          "id": "Aku hancur dan tidur dalam mimpi"
+        },
+        {
+          "romaji": "To the land of the purest",
+          "id": "To the land of the purest"
+        },
+        {
+          "romaji": "omoidashi takunaikara ima hamou",
+          "id": "Aku tidak ingin mengingatnya sekarang"
+        },
+        {
+          "romaji": "dare nimo fureta kunai",
+          "id": "Saya tidak ingin menyentuh siapa pun"
+        },
+        {
+          "romaji": "kowasa retakunaikara",
+          "id": "Karena aku tidak ingin itu rusak"
+        },
+        {
+          "romaji": "mezame zu konomama",
+          "id": "Jangan bangun, tetaplah seperti ini"
+        },
+        {
+          "romaji": "nemutsu teitahougaiinda",
+          "id": "Aku lebih baik tertidur"
+        },
+        {
+          "romaji": "toumei na yume ni nemuru",
+          "id": "tidur dalam mimpi transparan"
+        },
+        {
+          "romaji": "Pulling back the hands of time",
+          "id": "Pulling back the hands of time"
+        },
+        {
+          "romaji": "koware teshimatta watashi ha yume ni nemuru",
+          "id": "Aku hancur dan tidur dalam mimpi"
+        },
+        {
+          "romaji": "To the land of the purest",
+          "id": "To the land of the purest"
+        },
+        {
+          "romaji": "dare yorimo tooi basho",
+          "id": "Tempat yang lebih jauh dari siapa pun"
+        },
+        {
+          "romaji": "toumei na yume ni nemuru",
+          "id": "tidur dalam mimpi transparan"
+        },
+        {
+          "romaji": "Pulling back the hands of time",
+          "id": "Pulling back the hands of time"
+        },
+        {
+          "romaji": "koware teshimatta watashi ha yume ni nemuru",
+          "id": "Aku hancur dan tidur dalam mimpi"
+        },
+        {
+          "romaji": "To the land of the purest",
+          "id": "To the land of the purest"
+        },
+        {
+          "romaji": "itami ga yawara gumade oko sanaide",
+          "id": "Jangan bangunkan aku sampai rasa sakitnya mereda"
+        },
+        {
+          "romaji": "aa hikari ga watashi wotsurete iku",
+          "id": "Oh, cahaya membawaku"
+        },
+        {
+          "romaji": "itsuka mata kaetsu tekorerukana",
+          "id": "Apakah saya bisa kembali lagi suatu hari nanti?"
+        }
+      ]
+    },
+    {
+      "track": 8,
+      "title_original": "風の行方",
+      "title_romaji": "Kaze no Yukue",
+      "lyrics": [
+        {
+          "romaji": "rei rakana sora ni sasowa re",
+          "id": "Diundang oleh langit yang indah"
+        },
+        {
+          "romaji": "sukoshi mado woaketa kyuujitsu",
+          "id": "Liburan dengan jendela kecil terbuka"
+        },
+        {
+          "romaji": "hoo zuewotsuita watashi ni todoku kaze ha",
+          "id": "Angin yang menerpaku dengan daguku yang bertumpu"
+        },
+        {
+          "romaji": "tsugini dare wo tazune runodarou",
+          "id": "Siapa yang akan saya kunjungi selanjutnya?"
+        },
+        {
+          "romaji": "awatadashiku sugi yuku mainichi mo",
+          "id": "Setiap hari berlalu dengan tergesa-gesa"
+        },
+        {
+          "romaji": "konnichiha sukoshi dake odaya kani",
+          "id": "Sedikit lebih tenang hari ini"
+        },
+        {
+          "romaji": "taikutsu de teni shita hon kara ochi tanoha",
+          "id": "Saya terjatuh dari buku yang saya ambil karena saya bosan."
+        },
+        {
+          "romaji": "ano toki kara toma ttamamano egao",
+          "id": "Senyuman yang tak pernah berhenti sejak saat itu"
+        },
+        {
+          "romaji": "anatatoita sen yakana kioku ga yomigaeru",
+          "id": "Kenangan indah saat bersamamu kembali"
+        },
+        {
+          "romaji": "tsugino kaze wo matsu kono madobe ni",
+          "id": "Di dekat jendela, menunggu angin berikutnya"
+        },
+        {
+          "romaji": "ika naide sobaniitehoshii",
+          "id": "Jangan pergi, aku ingin kamu tetap di sisiku"
+        },
+        {
+          "romaji": "furue ta koe gakono shintai ni hibii te",
+          "id": "Suara gemetarku bergema di seluruh tubuh ini"
+        },
+        {
+          "romaji": "iki ga dekina kunaru",
+          "id": "Saya tidak bisa bernapas"
+        },
+        {
+          "romaji": "sono namida ni owari hanaino?",
+          "id": "Apakah air mata itu tidak ada habisnya?"
+        },
+        {
+          "romaji": "anatatoita sen yakana kioku ga yomigaeru",
+          "id": "Kenangan indah saat bersamamu kembali"
+        },
+        {
+          "romaji": "ano nagai natsu no owari nianatahamarude",
+          "id": "Di akhir musim panas yang panjang itu, Anda seperti itu"
+        },
+        {
+          "romaji": "maigo noyouna nakigao de watashi ni...",
+          "id": "Dengan wajah menangis seperti anak hilang..."
+        },
+        {
+          "romaji": "setsunakute daki yosetakunaru",
+          "id": "Aku merasa sangat sedih karena aku ingin memelukmu erat"
+        },
+        {
+          "romaji": "kono omoi ha nani?",
+          "id": "Perasaan apa ini?"
+        },
+        {
+          "romaji": "mou komara senaikara kono heya nioite ika naide",
+          "id": "Aku tidak akan mengganggumu lagi, jadi tolong tinggalkan aku di ruangan ini dan jangan pergi."
+        },
+        {
+          "romaji": "hitori nishinaide",
+          "id": "jangan tinggalkan aku sendiri"
+        },
+        {
+          "romaji": "ima momadasono koe gakodamashiteiru",
+          "id": "Bahkan sampai sekarang, suara itu masih bergema"
+        },
+        {
+          "romaji": "ima mo...",
+          "id": "Bahkan sekarang..."
+        }
+      ]
+    },
+    {
+      "track": 9,
+      "title_original": "瞳に映るもの",
+      "title_romaji": "Hitomi ni Utsuru Mono",
+      "lyrics": [
+        {
+          "romaji": "kono watashi no hitomi no naka",
+          "id": "di dalam mataku"
+        },
+        {
+          "romaji": "aki no iro ni some rareta",
+          "id": "diwarnai dengan warna musim gugur"
+        },
+        {
+          "romaji": "tori to sora toanatagairu",
+          "id": "Ada burung, langit, dan kamu"
+        },
+        {
+          "romaji": "akai kareha toanataga...",
+          "id": "Daun merah dan kamu..."
+        },
+        {
+          "romaji": "setsunaiano gorono",
+          "id": "Hari-hari yang menyakitkan itu"
+        },
+        {
+          "romaji": "tokimekiha mou",
+          "id": "Kegembiraannya sudah"
+        },
+        {
+          "romaji": "usure te yuruya kana yasura gini kawa ru",
+          "id": "Itu memudar dan berubah menjadi kedamaian yang lembut"
+        },
+        {
+          "romaji": "anatano suki nakono hiroba ni",
+          "id": "Di alun-alun ini yang Anda suka"
+        },
+        {
+          "romaji": "toiki shiroku yori sou",
+          "id": "Aku meringkuk di dekatmu sambil mendesah putih"
+        },
+        {
+          "romaji": "kareha hayagate yuki ni kawari yukukedo",
+          "id": "Daun-daun yang mati akan segera berubah menjadi salju, tapi"
+        },
+        {
+          "romaji": "itsuno nichi mokokohe kite sonomamadeite",
+          "id": "Datang ke sini dan tinggal di sini kapan saja"
+        },
+        {
+          "romaji": "hitomi no naka kono watashi no hitomi no naka",
+          "id": "Di dalam mataku Di dalam mataku"
+        },
+        {
+          "romaji": "aki no iro ni some rareta",
+          "id": "diwarnai dengan warna musim gugur"
+        },
+        {
+          "romaji": "tori to sora toanatagairu",
+          "id": "Ada burung, langit, dan kamu"
+        },
+        {
+          "romaji": "akai kareha toanataga...",
+          "id": "Daun merah dan kamu..."
+        },
+        {
+          "romaji": "setsunaiano gorono",
+          "id": "Hari-hari yang menyakitkan itu"
+        },
+        {
+          "romaji": "tokimekiha mou",
+          "id": "Kegembiraannya sudah"
+        },
+        {
+          "romaji": "usure te yuruya kana yasura gini kawa ru",
+          "id": "Itu memudar dan berubah menjadi kedamaian yang lembut"
+        },
+        {
+          "romaji": "anatano suki nakono hiroba ni",
+          "id": "Di alun-alun ini yang Anda suka"
+        },
+        {
+          "romaji": "toiki shiroku yori sou",
+          "id": "Aku meringkuk di dekatmu sambil mendesah putih"
+        },
+        {
+          "romaji": "kareha hayagate yuki ni kawari yukukedo",
+          "id": "Daun-daun yang mati akan segera berubah menjadi salju, tapi"
+        },
+        {
+          "romaji": "itsuno nichi mokokohe kite sonomamadeite",
+          "id": "Datang ke sini dan tinggal di sini kapan saja"
+        },
+        {
+          "romaji": "hitomi no nakani",
+          "id": "di matamu"
+        }
+      ]
+    },
+    {
+      "track": 10,
+      "title_original": "White Feathers",
+      "title_romaji": "",
+      "lyrics": [
+        {
+          "romaji": "shiroi hane ga mai ochiru heya no naka de kareha e wo egaku",
+          "id": "Dia melukis di sebuah ruangan di mana bulu-bulu putih berjatuhan"
+        },
+        {
+          "romaji": "nagame no yoi mado ha toza shitamama tori no e wo",
+          "id": "Biarkan jendela dengan pemandangan indah tertutup dan buatlah gambar seekor burung."
+        },
+        {
+          "romaji": "heya no sumi niha ashi wotsunagareta tori ga hisshi ni hane bataki",
+          "id": "Di sudut ruangan, seekor burung dengan kaki tertambat mengepakkan sayapnya dengan panik."
+        },
+        {
+          "romaji": "kareha sorewo kanashi geni mitsu meteha",
+          "id": "dia melihatnya dengan sedih"
+        },
+        {
+          "romaji": "kanojo ni omoi wo hase te",
+          "id": "pikirkan dia"
+        },
+        {
+          "romaji": "Will you",
+          "id": "Will you"
+        },
+        {
+          "romaji": "Please tell me the way to the sky",
+          "id": "Please tell me the way to the sky"
+        },
+        {
+          "romaji": "sugusobani imai runoni",
+          "id": "Meskipun aku tepat di sebelahmu"
+        },
+        {
+          "romaji": "Will you",
+          "id": "Will you"
+        },
+        {
+          "romaji": "Please tell me the way to the sky",
+          "id": "Please tell me the way to the sky"
+        },
+        {
+          "romaji": "higashino iteyuku todoka naimotto takaku",
+          "id": "Higashino melangkah lebih tinggi dari yang bisa saya capai"
+        },
+        {
+          "romaji": "(A strong will makes wings up...)",
+          "id": "(A strong will makes wings up...)"
+        },
+        {
+          "romaji": "ima ga hiru nanoka yoru nanokasae",
+          "id": "Apakah siang atau malam?"
+        },
+        {
+          "romaji": "(I can't fly, without the sky)",
+          "id": "(I can't fly, without the sky)"
+        },
+        {
+          "romaji": "wakaranai",
+          "id": "Saya tidak mengerti"
+        },
+        {
+          "romaji": "ikutsumono yoru wo koe te fui ni kareha omoi mado wo hirake ta",
+          "id": "Setelah beberapa malam, dia tiba-tiba berpikir dan membuka jendela."
+        },
+        {
+          "romaji": "taiyou to kaze ga heya ni hiroga ri",
+          "id": "Matahari dan angin menyebar ke dalam ruangan"
+        },
+        {
+          "romaji": "kare wo soto e tsure satsu ta",
+          "id": "Saya membawanya pergi"
+        },
+        {
+          "romaji": "Will you",
+          "id": "Will you"
+        },
+        {
+          "romaji": "Please tell me the way to the sky",
+          "id": "Please tell me the way to the sky"
+        },
+        {
+          "romaji": "mai aga ru kaze no naka",
+          "id": "Dalam angin yang bertiup kencang"
+        },
+        {
+          "romaji": "Will you",
+          "id": "Will you"
+        },
+        {
+          "romaji": "Please tell me the way to the sky",
+          "id": "Please tell me the way to the sky"
+        },
+        {
+          "romaji": "toza shitamama hane ha hiroga razu ochi teyuku",
+          "id": "Sayapnya tetap tertutup dan jatuh tanpa melebar."
+        },
+        {
+          "romaji": "It look like white feathers",
+          "id": "It look like white feathers"
+        },
+        {
+          "romaji": "sukoshi no hizumi no nochini subete wo shiru kanawa nukotowo",
+          "id": "Setelah sedikit distorsi, saya akan mengetahui segalanya tentang hal yang mustahil"
+        },
+        {
+          "romaji": "Will you",
+          "id": "Will you"
+        },
+        {
+          "romaji": "Please tell me the way to the sky",
+          "id": "Please tell me the way to the sky"
+        },
+        {
+          "romaji": "sugusobani iu noni",
+          "id": "Aku akan memberitahumu tepat di sebelahku"
+        },
+        {
+          "romaji": "Will you",
+          "id": "Will you"
+        },
+        {
+          "romaji": "Please tell me the way to the sky",
+          "id": "Please tell me the way to the sky"
+        },
+        {
+          "romaji": "yubi sake sae furera renai",
+          "id": "Aku bahkan tidak bisa menyentuh sakenya"
+        },
+        {
+          "romaji": "Will you",
+          "id": "Will you"
+        },
+        {
+          "romaji": "Please tell me the way to the sky",
+          "id": "Please tell me the way to the sky"
+        },
+        {
+          "romaji": "ano tori noyounikono chi ni tsunagareteiru",
+          "id": "Aku terikat pada tanah ini seperti burung itu."
+        },
+        {
+          "romaji": "Will you",
+          "id": "Will you"
+        },
+        {
+          "romaji": "Please tell me the way to the sky",
+          "id": "Please tell me the way to the sky"
+        },
+        {
+          "romaji": "aa sora ha nanimo kawa razu sokoniita",
+          "id": "Ah, tidak ada yang berubah di langit, ia ada di sana"
+        }
+      ]
+    }
+  ]
+}
