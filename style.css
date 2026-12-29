@@ -1039,6 +1039,22 @@ button {
   color: #e0f2fe;
 }
 
+.spotify-btn {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(29, 185, 84, 0.16);
+  border-color: rgba(29, 185, 84, 0.44);
+  color: #86efac;
+}
+
+.spotify-btn:hover {
+  background: rgba(29, 185, 84, 0.28);
+  border-color: rgba(29, 185, 84, 0.72);
+  color: #dcfce7;
+}
+
 .toolbar-btn.primary-btn {
   background: rgba(52, 211, 153, 0.2);
   border-color: rgba(52, 211, 153, 0.55);

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'larc-lyrics-v4';
+const CACHE_NAME = 'larc-lyrics-v5';
 
 const PRECACHE_ASSETS = [
   './',

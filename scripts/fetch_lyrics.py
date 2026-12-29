@@ -46,7 +46,7 @@ VERSION_SUFFIX_RE = re.compile(
     r"""(?ix)
     \s*(?:
         \(\s*(?:album\s+version|["'“”]?true["'“”]?\s+mix|ark\s+mix|ray\s+mix|butterfly\s+ver\.?|single\s+version)\s*\)
-        |-\s*(?:kiss\s+mix|butterfly\s+ver\.?|asian\s+version)\s*-
+        |-\s*(?:kiss\s+mix|butterfly\s+ver\.?)\s*-
         |\s*-\s*(?:remastered\s+\d{4}|\d{4})
     )\s*$
     """
@@ -67,6 +67,7 @@ FULLWIDTH_PUNCT_MAP = str.maketrans({
     "，": ", ",
     "、": ", ",
     "。": ". ",
+    "．": ".",
     "・": " ",
     "：": ": ",
     "；": "; ",
@@ -126,7 +127,7 @@ def strip_lrc_timestamps(synced: str) -> str:
 
 def is_larc_artist(name: str) -> bool:
     n = normalize_match_text(name)
-    return ("larc" in n and "ciel" in n) or n == "larcenciel"
+    return ("larc" in n and "ciel" in n) or n in ("larcenciel", "laruku")
 
 
 def score_lrclib_candidate(item: dict, candidate_titles: List[str]) -> float:
@@ -163,18 +164,50 @@ def score_lrclib_candidate(item: dict, candidate_titles: List[str]) -> float:
     score = best_title_score
     if plain:
         score += 10.0
-    # Prefer authentic Japanese-script lyrics over pre-romanized duplicates
-    if JP_TEXT_RE.search(lyrics_text):
-        score += 60.0
+
+    low_t = track_name.lower()
+    joined_candidates = " ".join(c.lower() for c in candidate_titles)
+
+    # Reward authentic candidates whose lyrics actually contain Latin title keywords
+    # (prevents mislabeled LRCLIB uploads like Himawari no Yakusoku under Shinshoku)
+    low_lyrics = lyrics_text.lower()
+    title_kw_groups = []
+    for ct in candidate_titles:
+        # Extract meaningful ASCII words (>=3 chars, excluding generic tags)
+        words = [
+            w for w in re.findall(r"[a-z]{3,}", ct.lower())
+            if w not in ("the", "and", "mix", "ver", "version", "album", "single", "asian", "true", "ark", "ray", "kiss", "butterfly", "remastered")
+        ]
+        if words:
+            title_kw_groups.append(words)
+    # Match against romaji-free English subtitle words / full Latin titles
+    matched_kw = 0
+    checked_kw = 0
+    for words in title_kw_groups:
+        for w in words:
+            if w in ("shinshoku", "shinjitsu", "gensou", "hitomi", "juunin", "kaze", "natsu", "yuuutsu", "shizuka", "umi", "garasu", "dama", "nemuri", "yukue", "tsuioku", "joukei", "ushinawareta", "nagame", "niji", "anata", "kasou", "ibara", "namida", "kuchizuke", "eien", "jojoushi", "jiyuu", "shoutai", "hoshizora", "sunadokei", "umibe", "yuki", "ashiato", "mirai", "sekai", "soutennenshoku", "sayounara", "yasouka", "yokan", "nagerareta"):
+                continue
+            checked_kw += 1
+            if w in low_lyrics:
+                matched_kw += 1
+    if checked_kw > 0 and matched_kw == checked_kw:
+        score += 50.0
+    elif checked_kw > 0 and matched_kw > 0:
+        score += 25.0 * (matched_kw / checked_kw)
+
+    # Prefer authentic Japanese-script lyrics over pre-romanized duplicates,
+    # except for explicitly English variants like "-asian version-".
+    if JP_TEXT_RE.search(lyrics_text) and "asian version" not in joined_candidates:
+        score += 25.0
     # Prefer tracks with substantial Japanese/English lyrics
     score += min(line_count, 60) * 0.2
     # Slightly prefer non-karaoke / non-hydeless / non-live / matching variant versions
-    low_t = track_name.lower()
-    joined_candidates = " ".join(c.lower() for c in candidate_titles)
     for bad in ("hydeless", "karaoke", "instrumental", "live", "remix", "p'unk", "punk", "asian version"):
         if bad in low_t and bad.split()[0] not in joined_candidates:
             score -= 25.0
     if "another dream" in joined_candidates and "another dream" not in low_t:
+        score -= 40.0
+    if "asian version" in joined_candidates and "asian" not in low_t:
         score -= 40.0
     return score
 
@@ -219,7 +252,7 @@ def fetch_from_lrclib(title_orig: str, title_rom: str) -> Optional[str]:
                     synced = (item.get("syncedLyrics") or "").strip()
                     best_lyrics = plain if plain else strip_lrc_timestamps(synced)
                     best_score = s
-            if best_score >= 165.0:
+            if best_score >= 185.0:
                 break
         except (urllib.error.URLError, urllib.error.HTTPError, json.JSONDecodeError, TimeoutError):
             continue
@@ -330,6 +363,8 @@ def romanize_line(line: str) -> str:
     if _KKS is None:
         raise RuntimeError("pykakasi is not installed. Run: pip3 install --user pykakasi")
 
+    # Normalize CJK iteration mark 々 before pykakasi conversion when possible
+    # (pykakasi expands some compounds better when 々 stays attached, so expand leftovers after)
     normalized = unicodedata.normalize("NFKC", line.translate(FULLWIDTH_PUNCT_MAP))
     parts: List[str] = []
     pos = 0

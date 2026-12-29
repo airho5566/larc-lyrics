@@ -72,6 +72,7 @@
     lyricsHeader: document.getElementById('lyricsHeader'),
     toggleTranslationBtn: document.getElementById('toggleTranslationBtn'),
     editLyricsBtn: document.getElementById('editLyricsBtn'),
+    spotifyBtn: document.getElementById('spotifyBtn'),
     fontDownBtn: document.getElementById('fontDownBtn'),
     fontUpBtn: document.getElementById('fontUpBtn'),
     fontSizeLabel: document.getElementById('fontSizeLabel'),
@@ -424,9 +425,42 @@
     return btn;
   }
 
+  function normalizeSearchText(str) {
+    return String(str || '')
+      .normalize('NFKC')
+      .toLowerCase()
+      .replace(/[〜~–—\-'"’‘“”!?.,()[\]{}/:;_+]+/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function matchesSongTitle(track, normalizedQuery) {
+    if (!normalizedQuery) return false;
+    const origNorm = normalizeSearchText(track.title_original);
+    const romNorm = normalizeSearchText(track.title_romaji);
+    const combinedNorm = `${origNorm} ${romNorm}`.trim();
+    if (
+      origNorm.includes(normalizedQuery) ||
+      romNorm.includes(normalizedQuery) ||
+      combinedNorm.includes(normalizedQuery)
+    ) {
+      return true;
+    }
+    const queryCompact = normalizedQuery.replace(/\s+/g, '');
+    if (queryCompact) {
+      return (
+        origNorm.replace(/\s+/g, '').includes(queryCompact) ||
+        romNorm.replace(/\s+/g, '').includes(queryCompact) ||
+        combinedNorm.replace(/\s+/g, '').includes(queryCompact)
+      );
+    }
+    return false;
+  }
+
   function renderHome() {
-    const query = state.searchQuery.trim().toLowerCase();
-    const isSearching = query.length > 0;
+    const rawQuery = state.searchQuery.trim();
+    const normQuery = normalizeSearchText(rawQuery);
+    const isSearching = normQuery.length > 0;
 
     el.tabBtns.forEach((btn) => {
       const active = btn.dataset.filter === state.filter;
@@ -436,22 +470,12 @@
     el.favFilterBtn.setAttribute('aria-pressed', String(state.filter === 'favorites'));
 
     if (isSearching) {
-      const matchedTracks = state.allTracks.filter(({ album, track }) => {
-        const hay = `${album.title} ${track.title_original} ${track.title_romaji}`.toLowerCase();
-        if (hay.includes(query)) return true;
-        if (query.length >= 3) {
-          const lyrics = getEffectiveLyrics(album.id, track);
-          return lyrics.some(
-            (l) =>
-              (l.romaji && l.romaji.toLowerCase().includes(query)) ||
-              (l.id && l.id.toLowerCase().includes(query))
-          );
-        }
-        return false;
-      });
+      const matchedTracks = state.allTracks.filter(({ track }) =>
+        matchesSongTitle(track, normQuery)
+      );
 
       el.searchResultsSection.hidden = false;
-      el.searchResultsTitle.textContent = `Hasil untuk "${state.searchQuery.trim()}"`;
+      el.searchResultsTitle.textContent = `Hasil untuk "${rawQuery}"`;
       el.searchResultsCount.textContent = `${matchedTracks.length} lagu`;
       el.searchResultsList.innerHTML = '';
 
@@ -459,7 +483,7 @@
         el.searchResultsList.innerHTML = `
           <div class="empty-state">
             <strong>Tidak ditemukan lagu yang cocok</strong>
-            Coba kata kunci lain seperti judul romaji, kanji, atau potongan lirik.
+            Coba cari berdasarkan judul lagu dalam Kanji, Romaji, atau Bahasa Inggris.
           </div>
         `;
       } else {
@@ -497,40 +521,30 @@
     const extraMetas = state.albumsIndex.filter((a) => a.type === 'cw' || a.type === 'rarities');
     const singleMetas = state.albumsIndex.filter((a) => a.type === 'singles');
 
-    const filteredStudio = isSearching
-      ? studioMetas.filter((a) => a.title.toLowerCase().includes(query) || a.year.includes(query))
-      : studioMetas;
-    const filteredExtras = isSearching
-      ? extraMetas.filter((a) => a.title.toLowerCase().includes(query) || a.year.includes(query) || a.type.includes(query))
-      : extraMetas;
-    const filteredSingles = isSearching
-      ? singleMetas.filter((a) => a.title.toLowerCase().includes(query) || a.year.includes(query))
-      : singleMetas;
-
     el.studioSection.hidden =
+      isSearching ||
       state.filter === 'extras' ||
       state.filter === 'singles' ||
-      state.filter === 'favorites' ||
-      (isSearching && filteredStudio.length === 0);
+      state.filter === 'favorites';
     el.extrasSection.hidden =
+      isSearching ||
       state.filter === 'studio' ||
       state.filter === 'singles' ||
-      state.filter === 'favorites' ||
-      (isSearching && filteredExtras.length === 0);
+      state.filter === 'favorites';
     el.singlesSection.hidden =
+      isSearching ||
       state.filter === 'studio' ||
       state.filter === 'extras' ||
-      state.filter === 'favorites' ||
-      (isSearching && filteredSingles.length === 0);
+      state.filter === 'favorites';
 
     el.studioGrid.innerHTML = '';
-    filteredStudio.forEach((meta) => el.studioGrid.appendChild(buildAlbumCard(meta)));
+    studioMetas.forEach((meta) => el.studioGrid.appendChild(buildAlbumCard(meta)));
 
     el.extrasGrid.innerHTML = '';
-    filteredExtras.forEach((meta) => el.extrasGrid.appendChild(buildAlbumCard(meta)));
+    extraMetas.forEach((meta) => el.extrasGrid.appendChild(buildAlbumCard(meta)));
 
     el.singlesGrid.innerHTML = '';
-    filteredSingles.forEach((meta) => el.singlesGrid.appendChild(buildAlbumCard(meta)));
+    singleMetas.forEach((meta) => el.singlesGrid.appendChild(buildAlbumCard(meta)));
   }
 
   function renderAlbumView(album) {
@@ -604,6 +618,10 @@
     const fav = isFavorite(album.id, track.track);
     el.lyricFavBtn.setAttribute('aria-pressed', String(fav));
     el.lyricFavLabel.textContent = fav ? 'Difavoritkan' : 'Favorit';
+    if (el.spotifyBtn) {
+      const spotifyQuery = `L'Arc-en-Ciel ${track.title_original}`;
+      el.spotifyBtn.href = `https://open.spotify.com/search/${encodeURIComponent(spotifyQuery)}`;
+    }
 
     el.lyricsHeader.innerHTML = `
       ${meta.cover ? `<img src="${escapeHtml(meta.cover)}" alt="" class="lyrics-mini-cover" />` : ''}

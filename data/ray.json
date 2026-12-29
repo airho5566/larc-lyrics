@@ -399,7 +399,7 @@
           "id": "Mari kita berjemur"
         },
         {
-          "romaji": "sonnakudaranai nichi々ni daka rete",
+          "romaji": "sonnakudaranai hibi ni daka rete",
           "id": "Dirangkul oleh hari-hari yang membosankan itu"
         },
         {
@@ -550,7 +550,7 @@
           "id": "berwarna diam-diam"
         },
         {
-          "romaji": "toritachi no hane batakiga nin々no utagoe ga",
+          "romaji": "toritachi no hane batakiga hitobito no utagoe ga",
           "id": "Kepakan sayap burung, suara nyanyian orang"
         },
         {
@@ -811,148 +811,104 @@
       "title_romaji": "Shinshoku ~lose control~",
       "lyrics": [
         {
-          "romaji": "doushite kun ga naku no",
-          "id": "kenapa kamu menangis"
+          "romaji": "I lose control",
+          "id": "I lose control"
         },
         {
-          "romaji": "mada boku mo nai teinainoni",
-          "id": "Aku juga belum menangis."
+          "romaji": "togireta kokoro sotto kaze nisarawarete bokuha ten wo aogu",
+          "id": "Hatiku yang patah perlahan terbawa angin dan aku menengadah ke langit"
         },
         {
-          "romaji": "jibun yori kanashi mukara",
-          "id": "Karena aku merasa lebih sedih dari diriku sendiri"
+          "romaji": "I lose control",
+          "id": "I lose control"
         },
         {
-          "romaji": "tsurainogadotchika wakaranakunaruyo",
-          "id": "Saya tidak tahu mana yang lebih sulit"
+          "romaji": "fusagareteyuku anatasae kizuka zuni kowashi teshimaisou",
+          "id": "Itu semakin diblokir, saya merasa seperti saya akan memecahkannya tanpa Anda sadari"
         },
         {
-          "romaji": "garakuta dattahazuno kyou ga",
-          "id": "Hari ini seharusnya menjadi sampah, tapi"
+          "romaji": "Good‐morning Mr.Fear",
+          "id": "Good‐morning Mr.Fear"
         },
         {
-          "romaji": "futarinara takaramono ninaru",
-          "id": "Kami berdua akan menjadi harta karun"
+          "romaji": "kakusei saretanoha naku shiteta kizuato",
+          "id": "Yang terbangun adalah bekas luka yang telah hilang"
         },
         {
-          "romaji": "sobaniitaiyo kun notameni dekiru kotoga",
-          "id": "Aku ingin berada di sisimu, apa yang bisa aku lakukan untukmu"
+          "romaji": "kono shintai ga ubawa reteku",
+          "id": "Tubuh ini diambil"
         },
         {
-          "romaji": "boku niarukana",
-          "id": "Saya ingin tahu apakah saya memilikinya?"
+          "romaji": "yaki tsukusu taiyou kage wo kuroku some ru",
+          "id": "Matahari yang terik mewarnai bayangan menjadi hitam"
         },
         {
-          "romaji": "itsumo kun ni zutto kun ni",
-          "id": "Selalu untukmu, selalu untukmu"
+          "romaji": "mou toma ranai hanasa naide",
+          "id": "Aku tidak bisa berhenti sekarang, jangan biarkan aku pergi"
         },
         {
-          "romaji": "waratsu teitehoshikute",
-          "id": "Aku ingin kamu tersenyum"
+          "romaji": "I lose control",
+          "id": "I lose control"
         },
         {
-          "romaji": "himawarinoyouna massugunasono yasashi sawo",
-          "id": "Kelembutan yang lurus seperti bunga matahari"
+          "romaji": "I lose control",
+          "id": "I lose control"
         },
         {
-          "romaji": "atatamo riwo zenbu",
-          "id": "Semua kehangatan"
+          "romaji": "I lose control",
+          "id": "I lose control"
         },
         {
-          "romaji": "korekaraha boku mo todoke teikitai",
-          "id": "Mulai sekarang, saya ingin menyampaikannya juga."
+          "romaji": "haru meku kisetsu ni mada osanai hitomi ha shuumaku wo osore ta",
+          "id": "Di musim semi, mata mudaku takut akan akhir."
         },
         {
-          "romaji": "kokoniaru shiawase ni kizu itakara",
-          "id": "Karena aku menyadari kebahagiaan yang ada disini"
+          "romaji": "I lose control",
+          "id": "I lose control"
         },
         {
-          "romaji": "tooku de akaru mirai",
-          "id": "Masa depan bersinar di kejauhan"
+          "romaji": "hirahira uka bu chouchou ha tsukama erare hari tsukeraretetane",
+          "id": "Kupu-kupu yang beterbangan ditangkap dan ditempel"
         },
         {
-          "romaji": "moshimo bokura ga hanare temo",
-          "id": "Sekalipun kita terpisah"
+          "romaji": "Good‐morning Mr.Fear",
+          "id": "Good‐morning Mr.Fear"
         },
         {
-          "romaji": "sorezore arui teiku",
-          "id": "berjalan masing-masing"
+          "romaji": "kakusei saretanoha naku shiteta kizuato",
+          "id": "Yang terbangun adalah bekas luka yang telah hilang"
         },
         {
-          "romaji": "sono saki de mata deae ruto shinji te",
-          "id": "Saya yakin kita akan bertemu lagi setelah itu"
+          "romaji": "osae rarenaikono ude sae",
+          "id": "Bahkan lengan ini tidak bisa kukendalikan"
         },
         {
-          "romaji": "chiguhagudattahazuno hohaba",
-          "id": "Panjang langkah yang seharusnya tidak konsisten"
+          "romaji": "yaki tsukusu taiyou kage wo kuroku some ru",
+          "id": "Matahari yang terik mewarnai bayangan menjadi hitam"
         },
         {
-          "romaji": "hitotsunoyouni ima omona ru",
-          "id": "Sekarang kita tumpang tindih seperti satu"
+          "romaji": "sou kizuke ba waratsu teita",
+          "id": "Sebelum saya menyadarinya, saya tertawa"
         },
         {
-          "romaji": "sobaniirukoto nanigena ikono shunkan mo",
-          "id": "Berada di sisiku, bahkan di momen santai ini"
+          "romaji": "I died then my instinct was born",
+          "id": "I died then my instinct was born"
         },
         {
-          "romaji": "wasure hashinaiyo",
-          "id": "saya tidak akan lupa"
+          "romaji": "I died then my instinct was born",
+          "id": "I died then my instinct was born"
         },
         {
-          "romaji": "tabidachi no nichi te wo furu toki",
-          "id": "Pada hari keberangkatan, saat saya melambaikan tangan"
+          "romaji": "I died then my instinct was born",
+          "id": "I died then my instinct was born"
         },
         {
-          "romaji": "egao deirareruyouni",
-          "id": "Agar kamu bisa tersenyum"
+          "romaji": "I died then my instinct was born",
+          "id": "I died then my instinct was born"
         },
         {
-          "romaji": "himawarinoyouna",
-          "id": "seperti bunga matahari"
-        },
-        {
-          "romaji": "massugunasono yasashi sawo atatamo riwo zenbu",
-          "id": "Semua kebaikan dan kehangatan yang tulus"
-        },
-        {
-          "romaji": "kaeshi taikeredo kun nokotodakara",
-          "id": "Aku ingin mengembalikannya, tapi ini tentangmu"
-        },
-        {
-          "romaji": "mou juubun dayotte kitto iu kana",
-          "id": "Saya yakin Anda akan mengatakan itu sudah cukup"
-        },
-        {
-          "romaji": "sobaniitaiyo kun notameni dekiru kotoga",
-          "id": "Aku ingin berada di sisimu, apa yang bisa aku lakukan untukmu"
-        },
-        {
-          "romaji": "boku niarukana",
-          "id": "Saya ingin tahu apakah saya memilikinya?"
-        },
-        {
-          "romaji": "itsumo kun ni zutto kun ni",
-          "id": "Selalu untukmu, selalu untukmu"
-        },
-        {
-          "romaji": "waratsu teitehoshikute",
-          "id": "Aku ingin kamu tersenyum"
-        },
-        {
-          "romaji": "himawarinoyouna massugunasono yasashi sawo",
-          "id": "Kelembutan yang lurus seperti bunga matahari"
-        },
-        {
-          "romaji": "atatamo riwo zenbu",
-          "id": "Semua kehangatan"
-        },
-        {
-          "romaji": "korekaraha boku mo todoke teikitai",
-          "id": "Mulai sekarang, saya ingin menyampaikannya juga."
-        },
-        {
-          "romaji": "hontou no shiawase no imi wo mitsu ketakara",
-          "id": "Karena aku menemukan arti kebahagiaan yang sesungguhnya"
+          "romaji": "Instinct was born",
+          "id": "Instinct was born"
         }
       ]
     },
