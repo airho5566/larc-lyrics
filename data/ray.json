@@ -22,7 +22,7 @@
           "id": "Apakah Anda ingin menjadi raja di reruntuhan?"
         },
         {
-          "romaji": "Destruct dorewo shinji ru?",
+          "romaji": "Destruct dore wo shinji ru?",
           "id": "Destruct Yang mana yang kamu percaya?"
         },
         {
@@ -30,11 +30,11 @@
           "id": "Yang saya butuhkan hanyalah anestesi dan Anda"
         },
         {
-          "romaji": "mirai ha dare no motoni mo byoudou ni osoi kakarunosa reigai naku",
+          "romaji": "mirai wa dare no motoni mo byoudou ni osoi kakarunosa reigai naku",
           "id": "Masa depan akan menyerang semua orang secara setara, tanpa kecuali."
         },
         {
-          "romaji": "yume noyouni kun wo michibiku kagayaki ga ori sosoge baiikedo...",
+          "romaji": "yume no you ni kun wo michibiku kagayaki ga ori sosoge baiikedo...",
           "id": "Kuharap cahaya yang menuntunmu jatuh seperti mimpi..."
         },
         {
@@ -42,7 +42,7 @@
           "id": "Abu kematian atau apa? Mari bertaruh kita akan diselamatkan pada saat yang menentukan."
         },
         {
-          "romaji": "saigo ni warau noha dareka",
+          "romaji": "saigo ni warau no wa dareka",
           "id": "Siapa yang akan tertawa terakhir?"
         },
         {
@@ -66,11 +66,11 @@
           "id": "Abu kematian atau apa? Mari bertaruh kita akan diselamatkan pada saat yang menentukan."
         },
         {
-          "romaji": "saigo ni warau noha dareka",
+          "romaji": "saigo ni warau no wa dareka",
           "id": "Siapa yang akan tertawa terakhir?"
         },
         {
-          "romaji": "saigo ni warau noha dareka",
+          "romaji": "saigo ni warau no wa dareka",
           "id": "Siapa yang akan tertawa terakhir?"
         }
       ]
@@ -85,7 +85,7 @@
           "id": "Sekarang pergilah ke bagasi itu."
         },
         {
-          "romaji": "daisuki namonowo",
+          "romaji": "daisuki namono wo",
           "id": "apa yang kamu sukai"
         },
         {
@@ -145,11 +145,11 @@
           "id": "I'll say good luck"
         },
         {
-          "romaji": "minami heto muke te",
+          "romaji": "minami e to muke te",
           "id": "menuju selatan"
         },
         {
-          "romaji": "tooku he toba shite",
+          "romaji": "tooku e toba shite",
           "id": "terbang jauh"
         },
         {
@@ -177,11 +177,11 @@
           "id": "I'll say good luck"
         },
         {
-          "romaji": "minami heto muke te",
+          "romaji": "minami e to muke te",
           "id": "menuju selatan"
         },
         {
-          "romaji": "tooku he toba shite",
+          "romaji": "tooku e toba shite",
           "id": "terbang jauh"
         },
         {
@@ -216,7 +216,7 @@
           "id": "Sejak dahulu kala ketika saya masih muda"
         },
         {
-          "romaji": "ima mo iroase tasono keshiki ha",
+          "romaji": "ima mo iroase tasono keshiki wa",
           "id": "Bahkan sekarang, pemandangan itu sudah memudar"
         },
         {
@@ -224,11 +224,11 @@
           "id": "Itu dipajang di dinding putih bersih"
         },
         {
-          "romaji": "kawaita kaze wokaramase",
+          "romaji": "kawaita kaze wo karamase",
           "id": "Libatkan angin kering"
         },
         {
-          "romaji": "anatawo tsure tekunosa",
+          "romaji": "anata wo tsure tekunosa",
           "id": "Aku akan membawamu bersamaku"
         },
         {
@@ -252,15 +252,15 @@
           "id": "Aku tidak bisa menghilangkan rasa sakit yang mendalam"
         },
         {
-          "romaji": "sonna kanashii me woshinaide",
+          "romaji": "sonna kanashii me wo shinaide",
           "id": "Jangan beri aku mata sedih itu"
         },
         {
-          "romaji": "kawaita kaze wokaramase",
+          "romaji": "kawaita kaze wo karamase",
           "id": "Libatkan angin kering"
         },
         {
-          "romaji": "anatawo tsure tekunosa",
+          "romaji": "anata wo tsure tekunosa",
           "id": "Aku akan membawamu bersamaku"
         },
         {
@@ -284,11 +284,11 @@
           "id": "Manis, manis, aku ingin melebur ke dalam senyumanmu"
         },
         {
-          "romaji": "unmei ga boku wotsukande",
+          "romaji": "unmei ga boku wo tsukande",
           "id": "takdir menangkapku"
         },
         {
-          "romaji": "atarihakasundekukedo",
+          "romaji": "atari wa kasundeku kedo",
           "id": "Tapi itu kabur"
         },
         {
@@ -300,11 +300,11 @@
           "id": "Tempat itu memanggil"
         },
         {
-          "romaji": "kawaita kaze wokaramase",
+          "romaji": "kawaita kaze wo karamase",
           "id": "Libatkan angin kering"
         },
         {
-          "romaji": "anatawo tsure tekunosa",
+          "romaji": "anata wo tsure tekunosa",
           "id": "Aku akan membawamu bersamaku"
         },
         {
@@ -347,11 +347,11 @@
           "id": "Jika keinginan Anda menjadi kenyataan"
         },
         {
-          "romaji": "taisetsu na kun wosaratte",
+          "romaji": "taisetsu na kun wo saratte",
           "id": "Menculik kamu yang berharga"
         },
         {
-          "romaji": "tooi machi he iko u",
+          "romaji": "tooi machi e iko u",
           "id": "Ayo pergi ke kota yang jauh"
         },
         {
@@ -359,7 +359,7 @@
           "id": "Dan haruskah saya memandu Anda ke mana saja?"
         },
         {
-          "romaji": "osanaikoro noyouni",
+          "romaji": "osanaikoro no you ni",
           "id": "seperti saat aku masih muda"
         },
         {
@@ -379,11 +379,11 @@
           "id": "Seperti biasa di labirin"
         },
         {
-          "romaji": "toumei na tsubasa wohabatakasete",
+          "romaji": "toumei na tsubasa wo habatakasete",
           "id": "Mengepakkan sayap transparanmu"
         },
         {
-          "romaji": "setsunai hitomi ha kun wo sagasu",
+          "romaji": "setsunai hitomi wa kun wo sagasu",
           "id": "Mata sedih mencarimu"
         },
         {
@@ -407,7 +407,7 @@
           "id": "Mari kita buang semuanya"
         },
         {
-          "romaji": "te wo nobashi te te wo nobashi te tsukan damonoha",
+          "romaji": "te wo nobashi te te wo nobashi te tsukan da mono wa",
           "id": "Apa yang saya raih dan raih"
         },
         {
@@ -423,7 +423,7 @@
           "id": "terikat pada kebebasan"
         },
         {
-          "romaji": "toumei na tsubasa wohabatakasete",
+          "romaji": "toumei na tsubasa wo habatakasete",
           "id": "Mengepakkan sayap transparanmu"
         },
         {
@@ -443,11 +443,11 @@
           "id": "Seperti biasa di labirin"
         },
         {
-          "romaji": "toumei na tsubasa wohabatakasete",
+          "romaji": "toumei na tsubasa wo habatakasete",
           "id": "Mengepakkan sayap transparanmu"
         },
         {
-          "romaji": "setsunai hitomi ha kun wo sagasu",
+          "romaji": "setsunai hitomi wa kun wo sagasu",
           "id": "Mata sedih mencarimu"
         },
         {
@@ -459,7 +459,7 @@
           "id": "I always see you in my dream"
         },
         {
-          "romaji": "bokuha sakasa ni ochi te",
+          "romaji": "boku wa sakasa ni ochi te",
           "id": "Saya terjatuh terbalik"
         },
         {
@@ -467,11 +467,11 @@
           "id": "Walaupun aku terbangun dari tidurku yang singkat"
         },
         {
-          "romaji": "ano nichi noyouni",
+          "romaji": "ano nichi no you ni",
           "id": "seperti hari itu"
         },
         {
-          "romaji": "kun gasobaniitekuretara",
+          "romaji": "kun ga soba ni ite kuretara",
           "id": "Jika kamu berada di sisiku"
         }
       ]
@@ -482,7 +482,7 @@
       "title_romaji": "",
       "lyrics": [
         {
-          "romaji": "toumei na shizuku haanata karen na mizu no oto",
+          "romaji": "toumei na shizuku wa anata karen na mizu no oto",
           "id": "Tetesan transparan apakah kamu, suara air yang cantik"
         },
         {
@@ -490,7 +490,7 @@
           "id": "bergoyang seperti berkilau"
         },
         {
-          "romaji": "hamon ha haru no yokan mezame no jumon",
+          "romaji": "hamon wa haru no yokan mezame no jumon",
           "id": "Riak adalah pertanda musim semi, mantra kebangkitan"
         },
         {
@@ -498,7 +498,7 @@
           "id": "Tumpukannya berantakan"
         },
         {
-          "romaji": "bouheki no mukou deha",
+          "romaji": "bouheki no mukou de wa",
           "id": "di sisi lain dinding"
         },
         {
@@ -538,11 +538,11 @@
           "id": "Saya tidak bisa melepaskan ikatannya"
         },
         {
-          "romaji": "zujou no kumo ha sake te",
+          "romaji": "zujou no kumo wa sake te",
           "id": "Awan di atas kepalaku terkoyak"
         },
         {
-          "romaji": "koori tsuku daichi niha",
+          "romaji": "koori tsuku daichi ni wa",
           "id": "Di bumi yang beku"
         },
         {
@@ -582,7 +582,7 @@
           "id": "Hari esok yang cerah telah dimulai"
         },
         {
-          "romaji": "unmei ha fushigi dane",
+          "romaji": "unmei wa fushigi dane",
           "id": "Nasib itu aneh"
         },
         {
@@ -692,7 +692,7 @@
       "title_romaji": "Kasou",
       "lyrics": [
         {
-          "romaji": "barabaranichirabaru hanabira shizuku ha kurenai",
+          "romaji": "barabara ni chirabaru hanabira shizuku wa kurenai",
           "id": "Kelopaknya berserakan, tetesannya berwarna merah"
         },
         {
@@ -704,7 +704,7 @@
           "id": "Mata terbuka, tubuh membusuk"
         },
         {
-          "romaji": "azayakani ushinawa reru kono ishiki dakewo nokoshi te",
+          "romaji": "azayakani ushinawa reru kono ishiki dake wo nokoshi te",
           "id": "Hanya menyisakan kesadaran yang hilang dengan jelas"
         },
         {
@@ -712,7 +712,7 @@
           "id": "Tidak sabar menunggu musim semi"
         },
         {
-          "romaji": "itoshii anata hatada sotto tsumetaku natte",
+          "romaji": "itoshii anata wa tada sotto tsumetaku natte",
           "id": "Kamu, sayangku, menjadi lebih dingin"
         },
         {
@@ -728,7 +728,7 @@
           "id": "Di malam saat bunga bermekaran, melodi jiwa yang tak bisa tidur"
         },
         {
-          "romaji": "yami ni uka bu hana ha semetemono sen",
+          "romaji": "yami ni uka bu hana wa semetemono sen",
           "id": "Bunga yang mengambang di kegelapan setidaknya merupakan hadiah"
         },
         {
@@ -768,7 +768,7 @@
           "id": "dunia mati"
         },
         {
-          "romaji": "barabaranichirabaru hanabira shizuku ha kurenai",
+          "romaji": "barabara ni chirabaru hanabira shizuku wa kurenai",
           "id": "Kelopaknya berserakan, tetesannya berwarna merah"
         },
         {
@@ -776,7 +776,7 @@
           "id": "Bulan memudarnya berputar, menangkap cinta abadi"
         },
         {
-          "romaji": "koyoi ha mou yume utsutsu",
+          "romaji": "koyoi wa mou yume utsutsu",
           "id": "Aku sudah bermimpi malam ini"
         },
         {
@@ -788,11 +788,11 @@
           "id": "Melodi jiwa yang tak bisa tidur di malam yang mekar cerah"
         },
         {
-          "romaji": "yami ni uka bu hana ha semetemono sen",
+          "romaji": "yami ni uka bu hana wa semetemono sen",
           "id": "Bunga yang mengambang di kegelapan setidaknya merupakan hadiah"
         },
         {
-          "romaji": "barabaranichirabaru hanabira shizuku ha kurenai",
+          "romaji": "barabara ni chirabaru hanabira shizuku wa kurenai",
           "id": "Kelopaknya berserakan, tetesannya berwarna merah"
         },
         {
@@ -815,7 +815,7 @@
           "id": "I lose control"
         },
         {
-          "romaji": "togireta kokoro sotto kaze nisarawarete bokuha ten wo aogu",
+          "romaji": "togireta kokoro sotto kaze nisarawarete boku wa ten wo aogu",
           "id": "Hatiku yang patah perlahan terbawa angin dan aku menengadah ke langit"
         },
         {
@@ -831,7 +831,7 @@
           "id": "Good‐morning Mr.Fear"
         },
         {
-          "romaji": "kakusei saretanoha naku shiteta kizuato",
+          "romaji": "kakusei sareta no wa naku shiteta kizuato",
           "id": "Yang terbangun adalah bekas luka yang telah hilang"
         },
         {
@@ -859,7 +859,7 @@
           "id": "I lose control"
         },
         {
-          "romaji": "haru meku kisetsu ni mada osanai hitomi ha shuumaku wo osore ta",
+          "romaji": "haru meku kisetsu ni mada osanai hitomi wa shuumaku wo osore ta",
           "id": "Di musim semi, mata mudaku takut akan akhir."
         },
         {
@@ -867,7 +867,7 @@
           "id": "I lose control"
         },
         {
-          "romaji": "hirahira uka bu chouchou ha tsukama erare hari tsukeraretetane",
+          "romaji": "hirahira uka bu chouchou wa tsukama erare hari tsukeraretetane",
           "id": "Kupu-kupu yang beterbangan ditangkap dan ditempel"
         },
         {
@@ -875,7 +875,7 @@
           "id": "Good‐morning Mr.Fear"
         },
         {
-          "romaji": "kakusei saretanoha naku shiteta kizuato",
+          "romaji": "kakusei sareta no wa naku shiteta kizuato",
           "id": "Yang terbangun adalah bekas luka yang telah hilang"
         },
         {
@@ -1125,7 +1125,7 @@
       "title_romaji": "Ibara no Namida",
       "lyrics": [
         {
-          "romaji": "nozomi naku shitayouna shimetsu ta sora heto",
+          "romaji": "nozomi naku shitayouna shimetsu ta sora e to",
           "id": "Menuju langit lembap yang seakan kehilangan segala harapan"
         },
         {
@@ -1133,7 +1133,7 @@
           "id": "Saya mengungkapkan sumpah yang tersembunyi jauh di lubuk hati saya"
         },
         {
-          "romaji": "kawasu kotoba ha mina ihou no nin noyoude",
+          "romaji": "kawasu kotoba wa mina ihou no nin noyoude",
           "id": "Semua kata-kata yang Anda ucapkan seperti orang asing."
         },
         {
@@ -1141,7 +1141,7 @@
           "id": "Dinding kastil menjulang tinggi seiring berjalannya waktu"
         },
         {
-          "romaji": "oo shinji ru tamashii wo eien he michibii te",
+          "romaji": "oo shinji ru tamashii wo eien e michibii te",
           "id": "Oh, tuntunlah jiwa yang beriman menuju kekekalan"
         },
         {
@@ -1157,7 +1157,7 @@
           "id": "Sekalipun darah yang berlumuran duri ini mengering"
         },
         {
-          "romaji": "anata heno kokoro wo dai te",
+          "romaji": "anata e no kokoro wo dai te",
           "id": "Dengan hatiku untukmu"
         },
         {
@@ -1169,7 +1169,7 @@
           "id": "Mari kita bangkitkan cinta yang terpendam dalam ilusi"
         },
         {
-          "romaji": "oo sasagu inori womo ubau shihaisha yo",
+          "romaji": "oo sasagu inori wo mo ubau shihaisha yo",
           "id": "Wahai penguasa yang bahkan merampas doa yang kupanjatkan"
         },
         {
@@ -1185,7 +1185,7 @@
           "id": "Sekalipun darah yang berlumuran duri ini mengering"
         },
         {
-          "romaji": "anata heno kokoro wo dai te",
+          "romaji": "anata e no kokoro wo dai te",
           "id": "Dengan hatiku untukmu"
         },
         {
@@ -1201,7 +1201,7 @@
           "id": "Cinta bengkok yang tidak bisa dibunuh"
         },
         {
-          "romaji": "moe yuku shintai ha hai ninatte ubawa retemo",
+          "romaji": "moe yuku shintai wa hai ninatte ubawa retemo",
           "id": "Biarpun tubuhku yang terbakar berubah menjadi abu dan dibawa pergi"
         },
         {
@@ -1209,7 +1209,7 @@
           "id": "Jika tidak kotor"
         },
         {
-          "romaji": "sono toki ha anata ga tsure te itte",
+          "romaji": "sono toki wa anata ga tsure te itte",
           "id": "Pada saat itu, kamu akan membawaku"
         },
         {

@@ -50,19 +50,19 @@
           "id": "Show me now"
         },
         {
-          "romaji": "shinjitsu he te wo noba se mayowa zu",
+          "romaji": "shinjitsu e te wo noba se mayowa zu",
           "id": "Raihlah kebenaran tanpa ragu-ragu"
         },
         {
-          "romaji": "yuuwaku no kajitsu heto",
+          "romaji": "yuuwaku no kajitsu e to",
           "id": "Untuk hasil pencobaan"
         },
         {
-          "romaji": "sekai ha you au iro yume no sakini michibii te",
+          "romaji": "sekai wa you au iro yume no sakini michibii te",
           "id": "Dunia menjadi warna yang menyatu, membawaku pada akhir mimpi"
         },
         {
-          "romaji": "kou meku honoo ha imaso no mune heto daka rete iku",
+          "romaji": "kou meku honoo wa imaso no mune e to daka rete iku",
           "id": "Kilauan api kini tertahan di dadamu"
         },
         {
@@ -78,7 +78,7 @@
           "id": "Detak jantungnya bergema"
         },
         {
-          "romaji": "sekai ha you au iro yume no sakini michibii te",
+          "romaji": "sekai wa you au iro yume no sakini michibii te",
           "id": "Dunia menjadi warna yang menyatu, membawaku pada akhir mimpi"
         },
         {
@@ -86,11 +86,11 @@
           "id": "Tidak apa-apa jika itu hanya ilusi bahwa kamu sedang menyentuh hatiku saat ini"
         },
         {
-          "romaji": "sono mune heto daka rete iku",
+          "romaji": "sono mune e to daka rete iku",
           "id": "Aku ditahan di dadamu"
         },
         {
-          "romaji": "mou bokuha nido to kaera nai",
+          "romaji": "mou boku wa nido to kaera nai",
           "id": "Saya tidak akan pernah kembali lagi"
         }
       ]
@@ -129,11 +129,11 @@
           "id": "Lanskap bertiup kencang"
         },
         {
-          "romaji": "koroga ruyouni mae he",
+          "romaji": "koroga ruyouni mae e",
           "id": "maju seolah-olah berguling"
         },
         {
-          "romaji": "kurushi magire demo hyouteki hamou minogasa nai",
+          "romaji": "kurushi magire demo hyouteki wa mou minogasa nai",
           "id": "Meski sulit, saya tidak akan meleset dari target lagi"
         },
         {
@@ -173,7 +173,7 @@
           "id": "Sepertinya aku akan berhenti di sini"
         },
         {
-          "romaji": "jikan ha nai sa ready, steady, go",
+          "romaji": "jikan wa nai sa ready, steady, go",
           "id": "Tidak ada waktu ready, steady, go"
         },
         {
@@ -185,7 +185,7 @@
           "id": "Sedikit saja"
         },
         {
-          "romaji": "tamashii madeha ubawa senai",
+          "romaji": "tamashii made wa ubawa senai",
           "id": "Aku tidak akan mengambil jiwamu"
         },
         {
@@ -225,7 +225,7 @@
           "id": "Sepertinya aku akan berhenti di sini"
         },
         {
-          "romaji": "jikan ha nai sa ready, steady, go",
+          "romaji": "jikan wa nai sa ready, steady, go",
           "id": "Tidak ada waktu ready, steady, go"
         },
         {
@@ -253,7 +253,7 @@
           "id": "Ready, steady, go"
         },
         {
-          "romaji": "kokoroha hashiru ano sora no shita",
+          "romaji": "kokoro wa hashiru ano sora no shita",
           "id": "Hatiku berlari di bawah langit itu"
         },
         {
@@ -261,7 +261,7 @@
           "id": "Perasaan berputar-putar"
         },
         {
-          "romaji": "sakebi dasu nowo yamera renai",
+          "romaji": "sakebi dasu no wo yamera renai",
           "id": "Saya tidak bisa berhenti berteriak"
         },
         {
@@ -411,7 +411,7 @@
           "id": "Are you feeling fine?"
         },
         {
-          "romaji": "nemure nai yoru niha kun no maboroshi ga...",
+          "romaji": "nemure nai yoru ni wa kun no maboroshi ga...",
           "id": "Pada malam-malam tanpa tidur, aku melihat bayanganmu..."
         },
         {
@@ -447,11 +447,11 @@
           "id": "She said,'Loving you made me happy everyday'"
         },
         {
-          "romaji": "nanigoto mo nai kanoyou sekai ha mawaru boku wo nokoshi te",
+          "romaji": "nanigoto mo nai kanoyou sekai wa mawaru boku wo nokoshi te",
           "id": "Dunia terus berputar seolah tidak terjadi apa-apa, meninggalkanku."
         },
         {
-          "romaji": "kagirinaku jiyuu... tsukae naikurai jikan ha kotogotoki nai",
+          "romaji": "kagirinaku jiyuu... tsukae naikurai jikan wa kotogotoki nai",
           "id": "Kebebasan tanpa akhir... Saya punya banyak waktu sehingga saya tidak bisa menggunakannya lagi."
         },
         {
@@ -467,7 +467,7 @@
           "id": "Are you feeling fine?"
         },
         {
-          "romaji": "nemure nai yoru niha kun no maboroshi ga...",
+          "romaji": "nemure nai yoru ni wa kun no maboroshi ga...",
           "id": "Pada malam-malam tanpa tidur, aku melihat bayanganmu..."
         },
         {
@@ -483,7 +483,7 @@
           "id": "Aku sedikit demam dan aku merasakan sesuatu padamu..."
         },
         {
-          "romaji": "imagoro kitto kini mo tome zuni kun ha yume no naka",
+          "romaji": "imagoro kitto kini mo tome zuni kun wa yume no naka",
           "id": "Saat ini Anda mungkin berada dalam mimpi tanpa memperhatikan"
         },
         {
@@ -491,7 +491,7 @@
           "id": "Are you feeling fine?"
         },
         {
-          "romaji": "muda na teikou hayamete ashita heto muka ou",
+          "romaji": "muda na teikou hayamete ashita e to muka ou",
           "id": "Mari kita hentikan perlawanan yang sia-sia dan bergerak menuju hari esok."
         },
         {
@@ -499,7 +499,7 @@
           "id": "She said,'Loving you made me happy everyday'"
         },
         {
-          "romaji": "itsuno mani ka nemuri ni to kirete kie ta egao nomamade",
+          "romaji": "itsuno mani ka nemuri ni to kirete kie ta egao no mama de",
           "id": "Sebelum aku menyadarinya, aku terputus oleh tidur dan senyuman yang hilang tetap ada."
         }
       ]
@@ -538,7 +538,7 @@
           "id": "Daun-daun mati yang menari tertiup angin menumpuk di hatiku"
         },
         {
-          "romaji": "itsumademoanataga kie nakute",
+          "romaji": "itsumademo anata ga kie nakute",
           "id": "Anda tidak akan pernah menghilang"
         },
         {
@@ -562,15 +562,15 @@
           "id": "Seharusnya aku sudah mengetahuinya sejak awal"
         },
         {
-          "romaji": "tomadoi ha kisetsu wo toza sukara",
+          "romaji": "tomadoi wa kisetsu wo toza sukara",
           "id": "Kebingungan menutup musim"
         },
         {
-          "romaji": "yumemi tetanoha boku nohousa",
+          "romaji": "yumemi teta no wa boku nohousa",
           "id": "Akulah yang bermimpi"
         },
         {
-          "romaji": "subete ha shiroi awa noyouni uka nde kie ta",
+          "romaji": "subete wa shiroi awa no you ni uka nde kie ta",
           "id": "Semuanya melayang seperti gelembung putih dan menghilang."
         }
       ]
@@ -609,7 +609,7 @@
           "id": "Berjemur di bawah cahaya yang jatuh, aku mengulurkan tanganku setinggi mungkin"
         },
         {
-          "romaji": "tada kun ha kaze ni yura rete mitsu meteha bou ku hohoemu",
+          "romaji": "tada kun wa kaze ni yura rete mitsu mete wa bou ku hohoemu",
           "id": "Tapi kau terombang-ambing ditiup angin, menatapku dan tersenyum sekilas"
         },
         {
@@ -641,7 +641,7 @@
           "id": "Cry to the wind"
         },
         {
-          "romaji": "me wo toji ta kun ga kirei de unmei ni bokuha saken da",
+          "romaji": "me wo toji ta kun ga kirei de unmei ni boku wa saken da",
           "id": "Kamu cantik dengan mata tertutup, dan aku berteriak pada takdir"
         },
         {
@@ -649,7 +649,7 @@
           "id": "Tertelan arus yang meluap, tak ada yang bisa kulakukan untuk berdiam diri"
         },
         {
-          "romaji": "kono te ha kun wo iyase nai?",
+          "romaji": "kono te wa kun wo iyase nai?",
           "id": "Tidak bisakah tangan ini menyembuhkanmu?"
         },
         {
@@ -736,15 +736,15 @@
       "title_romaji": "Eien",
       "lyrics": [
         {
-          "romaji": "nami gayoseteha kaesu ko no ashimoto ni",
+          "romaji": "nami ga yosete wa kaesu ko no ashimoto ni",
           "id": "Ombaknya datang dan pergi di kaki anak itu"
         },
         {
-          "romaji": "tooku gatsu tohashagu kun no obune ha",
+          "romaji": "tooku gatsu tohashagu kun no obune wa",
           "id": "Perahumu bermain-main dengan bulan di kejauhan"
         },
         {
-          "romaji": "sotto yura meite boku no hou heto",
+          "romaji": "sotto yura meite boku no hou e to",
           "id": "Dengan lembut berayun ke arahku"
         },
         {
@@ -764,7 +764,7 @@
           "id": "Darahku mengalir saat aku menyentuh kulit manismu"
         },
         {
-          "romaji": "soreha yawara kana netsu wo obi de",
+          "romaji": "sore wa yawara kana netsu wo obi de",
           "id": "Ini memiliki panas yang lembut"
         },
         {
@@ -792,7 +792,7 @@
           "id": "...sangat cantik"
         },
         {
-          "romaji": "uzumaki ku hoshi no michibiki ha mahou",
+          "romaji": "uzumaki ku hoshi no michibiki wa mahou",
           "id": "Bimbingan bintang yang berputar-putar itu ajaib"
         },
         {
@@ -831,7 +831,7 @@
           "id": "Beri aku kebenaran dan biarkan aku bermimpi"
         },
         {
-          "romaji": "kindan no ajiwo shiri tai?",
+          "romaji": "kindan no aji wo shiri tai?",
           "id": "Ingin tahu rasa terlarangnya?"
         },
         {
@@ -851,7 +851,7 @@
           "id": "Tunjukkan cintamu, tunjukkan sekarang"
         },
         {
-          "romaji": "kowaga ranaide uso hatsukanai",
+          "romaji": "kowaga ranaide uso wa tsukanai",
           "id": "Jangan takut, jangan berbohong"
         },
         {
@@ -922,15 +922,15 @@
       "title_romaji": "Hitomi no Juunin",
       "lyrics": [
         {
-          "romaji": "kazoe kirenai... demo sukoshi no saigetsu ha nagare",
+          "romaji": "kazoe kirenai... demo sukoshi no saigetsu wa nagare",
           "id": "Saya tidak dapat menghitungnya...tetapi beberapa tahun telah berlalu"
         },
         {
-          "romaji": "ittai kun no koto wodorekuraiwakatterunokana",
+          "romaji": "ittai kun no koto wo dore kurai wakatteru no kana",
           "id": "Seberapa banyak yang sebenarnya saya ketahui tentang Anda?"
         },
         {
-          "romaji": "yubisaki de chizu tadoruyounihaumakuikanaine",
+          "romaji": "yubisaki de chizu tadoru you ni wa umaku ikanai ne",
           "id": "Ini tidak berfungsi sebaik menelusuri peta dengan ujung jari Anda."
         },
         {
@@ -938,19 +938,19 @@
           "id": "Aku menyadarinya, meski aku menyembunyikan wajah cemasku"
         },
         {
-          "romaji": "isogiashi no ashita heto teikou suruyouni",
+          "romaji": "isogiashi no ashita e to teikou suruyouni",
           "id": "Seolah menolak kesibukan hari esok"
         },
         {
-          "romaji": "kake mawatsu teitemo fushigi nakurai... kono mune ha kun wo egaku yo",
+          "romaji": "kake mawatsu teitemo fushigi nakurai... kono mune wa kun wo egaku yo",
           "id": "Meskipun aku berlarian, ini aneh... Peti ini menarikmu."
         },
         {
-          "romaji": "miage reba kagayaki ha iro asezu afure teita",
+          "romaji": "miage reba kagayaki wa iro asezu afure teita",
           "id": "Saat aku melihat ke atas, cahayanya meluap tanpa memudar."
         },
         {
-          "romaji": "donna toki mo tera shiteruano taiyou noyouninattanara",
+          "romaji": "donna toki mo tera shiteruano taiyou no you ni natta nara",
           "id": "Andai saja aku bisa menjadi seperti matahari yang bersinar setiap saat"
         },
         {
@@ -958,7 +958,7 @@
           "id": "Aku ingin berada dalam aromamu sedikit lebih lama lagi."
         },
         {
-          "romaji": "soto no kuuki ni kubiwa wo hika re bokuha se wo muke ta",
+          "romaji": "soto no kuuki ni kubiwa wo hika re boku wa se wo muke ta",
           "id": "Udara luar menarik kerah bajuku dan aku berbalik."
         },
         {
@@ -966,7 +966,7 @@
           "id": "Saat ketika aku diberitahu oleh desahan putih"
         },
         {
-          "romaji": "kurikaeshi nakarafuto omou nosa... naze bokuha kokoni iru ndarou?",
+          "romaji": "kurikaeshi nakarafuto omou nosa... naze boku wa kokoni iru ndarou?",
           "id": "Ini sangat berulang sehingga tiba-tiba aku bertanya-tanya... kenapa aku ada di sini?"
         },
         {
@@ -974,7 +974,7 @@
           "id": "Aku ingin berada di sisimu dan menatap senyummu selamanya"
         },
         {
-          "romaji": "utsuri iku shunkan wosono hitomi ni sun deitai",
+          "romaji": "utsuri iku shunkan wo sono hitomi ni sun deitai",
           "id": "Saya ingin hidup di mata itu saat momen berubah"
         },
         {
@@ -982,7 +982,7 @@
           "id": "Diwarnai dengan warna-warna tenang dimana-mana"
         },
         {
-          "romaji": "hitotsu no fuukeiga no naka yori sou youni toki wotometehoshii eien ni",
+          "romaji": "hitotsu no fuukeiga no naka yori sou youni toki wo tometehoshii eien ni",
           "id": "Aku ingin waktu berhenti, seolah-olah berada dalam lukisan pemandangan, selamanya."
         },
         {
@@ -990,15 +990,15 @@
           "id": "Aku ingin berada di sisimu dan menatap senyummu selamanya"
         },
         {
-          "romaji": "utsuri iku shunkan wosono hitomi ni sun deitai",
+          "romaji": "utsuri iku shunkan wo sono hitomi ni sun deitai",
           "id": "Saya ingin hidup di mata itu saat momen berubah"
         },
         {
-          "romaji": "itsuno nichi ka sen yakana kisetsu heto tsure dase tara",
+          "romaji": "itsuno nichi ka sen yakana kisetsu e to tsure dase tara",
           "id": "Jika suatu hari nanti aku bisa membawamu pergi ke musim yang cerah"
         },
         {
-          "romaji": "yuki noyouni sora ni saku hana nomotohe... hana nomotohe",
+          "romaji": "yuki no you ni sora ni saku hana no moto e... hana no moto e",
           "id": "Kepada bunga-bunga yang mekar di langit bagaikan salju... Kepada bunga-bunga"
         }
       ]
